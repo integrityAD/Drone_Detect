@@ -1,0 +1,881 @@
+[2026-03-20 13:38:39] [Info] [main] file=./video/test.mp4 sdl_video_driver=auto sdl_render_driver=auto yolo26_cfg=assets/configs/yolo26.json nanotrack_cfg=assets/configs/nanotrack.json sink=autovideosink
+[2026-03-20 13:38:39] [Info] [file_src_0] file=./video/test.mp4 cycle=1 pace=1 decode_only=1 nv12_output=1
+[2026-03-20 13:38:39] [Info] [] NanoTrack node initialized (state=SEARCHING, target_class=-1, selection_conf=0.50, exit_conf=0.30, iou_threshold=0.30, max_no_detect=30)
+[2026-03-20 13:38:39] [Info] [screen_des_0] [appsrc ! videoconvert ! videoscale ! textoverlay text=screen_des_0 halignment=left valignment=top font-desc='Sans,16' shaded-background=true ! timeoverlay halignment=right valignment=top font-desc='Sans,16' shaded-background=true ! queue ! fpsdisplaysink video-sink=UAV_Tracking sync=false]
+[2026-03-20 13:38:39] [Info] [video_des_0] [appsrc ! videoconvert ! %s bitrate=%d ! mp4mux ! filesink location=%s]
+[2026-03-20 13:38:39] [Info] [file_src_0] demux ready w=1280 h=720 fps=30 codec=16777220
+[2026-03-20 13:38:39] [Info] [nanotrack_0] TRACKING started: bbox=[463.0, 246.0, 26.0, 18.0]
+[2026-03-20 13:38:39] [Info] [screen_des_0] open screen writer success: [appsrc ! videoconvert ! queue ! autovideosink], fps=30.00, size=1280x720
+[2026-03-20 13:38:40] [Info] [file_src_0] [dispatch] process_fps=23.58
+[2026-03-20 13:38:40] [Info] [yolo26_pre_0] [handle] process_fps=23.21
+[2026-03-20 13:38:40] [Info] [yolo26_0] [handle] process_fps=21.95
+[2026-03-20 13:38:40] [Info] [nanotrack_0] [handle] process_fps=24.95
+[2026-03-20 13:38:40] [Info] [screen_des_0] [handle] process_fps=20.57
+[2026-03-20 13:38:40] [Info] [osd_0] [handle] process_fps=26.09
+[2026-03-20 13:38:40] [Info] [video_des_0] [handle] process_fps=26.01
+[2026-03-20 13:38:40] [Info] [file_src_0] current_fps=30.00 avg_fps=31.00 frames=31
+[2026-03-20 13:38:41] [Info] [file_src_0] [dispatch] process_fps=29.70
+[2026-03-20 13:38:41] [Info] [yolo26_pre_0] [handle] process_fps=29.82
+[2026-03-20 13:38:41] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-20 13:38:41] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-20 13:38:41] [Info] [screen_des_0] [handle] process_fps=33.27
+[2026-03-20 13:38:41] [Info] [osd_0] [handle] process_fps=29.70
+[2026-03-20 13:38:41] [Info] [video_des_0] [handle] process_fps=29.67
+[2026-03-20 13:38:41] [Info] [file_src_0] current_fps=30.00 avg_fps=30.49 frames=62
+[2026-03-20 13:38:42] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-20 13:38:42] [Info] [yolo26_0] [handle] process_fps=29.97
+[2026-03-20 13:38:42] [Info] [yolo26_pre_0] [handle] process_fps=30.24
+[2026-03-20 13:38:42] [Info] [nanotrack_0] [handle] process_fps=30.63
+[2026-03-20 13:38:42] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-20 13:38:42] [Info] [osd_0] [handle] process_fps=30.33
+[2026-03-20 13:38:42] [Info] [video_des_0] [handle] process_fps=30.30
+[2026-03-20 13:38:42] [Info] [file_src_0] current_fps=30.00 avg_fps=30.33 frames=92
+[2026-03-20 13:38:42] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:38:42] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:38:43] [Info] [nanotrack_0] TRACKING started: bbox=[430.0, 253.0, 33.0, 21.0]
+[2026-03-20 13:38:43] [Info] [file_src_0] [dispatch] process_fps=30.42
+[2026-03-20 13:38:43] [Info] [yolo26_pre_0] [handle] process_fps=30.13
+[2026-03-20 13:38:43] [Info] [yolo26_0] [handle] process_fps=30.25
+[2026-03-20 13:38:43] [Info] [nanotrack_0] [handle] process_fps=29.98
+[2026-03-20 13:38:43] [Info] [osd_0] [handle] process_fps=29.94
+[2026-03-20 13:38:43] [Info] [video_des_0] [handle] process_fps=29.97
+[2026-03-20 13:38:43] [Info] [screen_des_0] [handle] process_fps=30.10
+[2026-03-20 13:38:43] [Info] [file_src_0] current_fps=30.00 avg_fps=30.25 frames=123
+[2026-03-20 13:38:44] [Info] [file_src_0] [dispatch] process_fps=29.76
+[2026-03-20 13:38:44] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-20 13:38:44] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-20 13:38:44] [Info] [nanotrack_0] [handle] process_fps=29.47
+[2026-03-20 13:38:44] [Info] [osd_0] [handle] process_fps=30.75
+[2026-03-20 13:38:44] [Info] [video_des_0] [handle] process_fps=30.78
+[2026-03-20 13:38:44] [Info] [file_src_0] current_fps=30.00 avg_fps=30.20 frames=153
+[2026-03-20 13:38:44] [Info] [screen_des_0] [handle] process_fps=29.38
+[2026-03-20 13:38:45] [Info] [file_src_0] [dispatch] process_fps=29.81
+[2026-03-20 13:38:45] [Info] [yolo26_pre_0] [handle] process_fps=29.73
+[2026-03-20 13:38:45] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-20 13:38:45] [Info] [nanotrack_0] [handle] process_fps=30.78
+[2026-03-20 13:38:45] [Info] [osd_0] [handle] process_fps=29.47
+[2026-03-20 13:38:45] [Info] [video_des_0] [handle] process_fps=29.50
+[2026-03-20 13:38:45] [Info] [screen_des_0] [handle] process_fps=30.27
+[2026-03-20 13:38:45] [Info] [file_src_0] current_fps=30.00 avg_fps=30.16 frames=184
+[2026-03-20 13:38:45] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:38:45] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:38:45] [Info] [nanotrack_0] TRACKING started: bbox=[445.0, 590.0, 22.0, 12.0]
+[2026-03-20 13:38:46] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-20 13:38:46] [Info] [yolo26_pre_0] [handle] process_fps=30.57
+[2026-03-20 13:38:46] [Info] [yolo26_0] [handle] process_fps=30.19
+[2026-03-20 13:38:46] [Info] [nanotrack_0] [handle] process_fps=29.64
+[2026-03-20 13:38:46] [Info] [osd_0] [handle] process_fps=29.98
+[2026-03-20 13:38:46] [Info] [video_des_0] [handle] process_fps=29.95
+[2026-03-20 13:38:46] [Info] [file_src_0] current_fps=30.00 avg_fps=30.14 frames=214
+[2026-03-20 13:38:46] [Info] [screen_des_0] [handle] process_fps=30.54
+[2026-03-20 13:38:47] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-20 13:38:47] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-20 13:38:47] [Info] [yolo26_0] [handle] process_fps=30.00
+[2026-03-20 13:38:47] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-20 13:38:47] [Info] [osd_0] [handle] process_fps=30.69
+[2026-03-20 13:38:47] [Info] [video_des_0] [handle] process_fps=30.72
+[2026-03-20 13:38:47] [Info] [screen_des_0] [handle] process_fps=28.83
+[2026-03-20 13:38:47] [Info] [file_src_0] current_fps=30.00 avg_fps=30.12 frames=245
+[2026-03-20 13:38:48] [Info] [file_src_0] [dispatch] process_fps=29.73
+[2026-03-20 13:38:48] [Info] [yolo26_pre_0] [handle] process_fps=29.70
+[2026-03-20 13:38:48] [Info] [yolo26_0] [handle] process_fps=29.67
+[2026-03-20 13:38:48] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-20 13:38:48] [Info] [osd_0] [handle] process_fps=29.70
+[2026-03-20 13:38:48] [Info] [video_des_0] [handle] process_fps=29.67
+[2026-03-20 13:38:48] [Info] [screen_des_0] [handle] process_fps=30.63
+[2026-03-20 13:38:48] [Info] [file_src_0] current_fps=30.00 avg_fps=30.11 frames=276
+[2026-03-20 13:38:48] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-20 13:38:48] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:38:49] [Info] [file_src_0] [dispatch] process_fps=29.98
+[2026-03-20 13:38:49] [Info] [yolo26_pre_0] [handle] process_fps=30.04
+[2026-03-20 13:38:49] [Info] [nanotrack_0] TRACKING started: bbox=[479.0, 375.0, 25.0, 13.0]
+[2026-03-20 13:38:49] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=300
+[2026-03-20 13:38:49] [Info] [yolo26_0] [handle] process_fps=30.33
+[2026-03-20 13:38:49] [Info] [nanotrack_0] Frame 300, state=TRACKING, score=0.992
+[2026-03-20 13:38:49] [Info] [nanotrack_0] [handle] process_fps=30.75
+[2026-03-20 13:38:49] [Info] [screen_des_0] [handle] process_fps=30.85
+[2026-03-20 13:38:49] [Info] [osd_0] [handle] process_fps=29.41
+[2026-03-20 13:38:49] [Info] [video_des_0] [handle] process_fps=29.36
+[2026-03-20 13:38:49] [Info] [file_src_0] current_fps=30.00 avg_fps=30.10 frames=307
+[2026-03-20 13:38:50] [Info] [file_src_0] [dispatch] process_fps=29.82
+[2026-03-20 13:38:50] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-20 13:38:50] [Info] [yolo26_0] [handle] process_fps=29.21
+[2026-03-20 13:38:50] [Info] [nanotrack_0] [handle] process_fps=28.52
+[2026-03-20 13:38:50] [Info] [screen_des_0] [handle] process_fps=29.59
+[2026-03-20 13:38:50] [Info] [osd_0] [handle] process_fps=29.44
+[2026-03-20 13:38:50] [Info] [video_des_0] [handle] process_fps=29.53
+[2026-03-20 13:38:50] [Info] [file_src_0] current_fps=29.99 avg_fps=30.09 frames=338
+[2026-03-20 13:38:51] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-20 13:38:51] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-20 13:38:51] [Info] [nanotrack_0] [handle] process_fps=30.57
+[2026-03-20 13:38:51] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-20 13:38:51] [Info] [screen_des_0] [handle] process_fps=28.38
+[2026-03-20 13:38:51] [Info] [osd_0] [handle] process_fps=30.69
+[2026-03-20 13:38:51] [Info] [video_des_0] [handle] process_fps=30.69
+[2026-03-20 13:38:51] [Info] [file_src_0] current_fps=30.01 avg_fps=30.08 frames=369
+[2026-03-20 13:38:52] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-20 13:38:52] [Info] [yolo26_pre_0] [handle] process_fps=30.78
+[2026-03-20 13:38:52] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:38:52] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:38:52] [Info] [nanotrack_0] TRACKING started: bbox=[368.0, 287.0, 32.0, 22.0]
+[2026-03-20 13:38:52] [Info] [nanotrack_0] [handle] process_fps=30.21
+[2026-03-20 13:38:52] [Info] [yolo26_0] [handle] process_fps=29.93
+[2026-03-20 13:38:52] [Info] [screen_des_0] [handle] process_fps=30.72
+[2026-03-20 13:38:52] [Info] [video_des_0] [handle] process_fps=30.00
+[2026-03-20 13:38:52] [Info] [osd_0] [handle] process_fps=29.55
+[2026-03-20 13:38:52] [Info] [file_src_0] current_fps=30.00 avg_fps=30.08 frames=400
+[2026-03-20 13:38:53] [Info] [file_src_0] [dispatch] process_fps=29.67
+[2026-03-20 13:38:53] [Info] [yolo26_pre_0] [handle] process_fps=29.62
+[2026-03-20 13:38:53] [Info] [nanotrack_0] [handle] process_fps=29.38
+[2026-03-20 13:38:53] [Info] [screen_des_0] [handle] process_fps=29.95
+[2026-03-20 13:38:53] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-20 13:38:53] [Info] [osd_0] [handle] process_fps=29.82
+[2026-03-20 13:38:53] [Info] [video_des_0] [handle] process_fps=29.27
+[2026-03-20 13:38:53] [Info] [file_src_0] current_fps=30.00 avg_fps=30.07 frames=431
+[2026-03-20 13:38:54] [Info] [file_src_0] [dispatch] process_fps=29.87
+[2026-03-20 13:38:54] [Info] [yolo26_pre_0] [handle] process_fps=29.84
+[2026-03-20 13:38:54] [Info] [nanotrack_0] [handle] process_fps=30.66
+[2026-03-20 13:38:54] [Info] [screen_des_0] [handle] process_fps=30.04
+[2026-03-20 13:38:54] [Info] [osd_0] [handle] process_fps=30.48
+[2026-03-20 13:38:54] [Info] [video_des_0] [handle] process_fps=30.63
+[2026-03-20 13:38:54] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-20 13:38:54] [Info] [file_src_0] current_fps=29.99 avg_fps=30.06 frames=461
+[2026-03-20 13:38:55] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-20 13:38:55] [Info] [yolo26_pre_0] [handle] process_fps=30.51
+[2026-03-20 13:38:55] [Info] [nanotrack_0] [handle] process_fps=29.69
+[2026-03-20 13:38:55] [Info] [osd_0] [handle] process_fps=30.10
+[2026-03-20 13:38:55] [Info] [video_des_0] [handle] process_fps=30.07
+[2026-03-20 13:38:55] [Info] [screen_des_0] [handle] process_fps=29.30
+[2026-03-20 13:38:55] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-20 13:38:55] [Info] [file_src_0] current_fps=30.01 avg_fps=30.06 frames=492
+[2026-03-20 13:38:56] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-20 13:38:56] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-20 13:38:56] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-20 13:38:56] [Info] [osd_0] [handle] process_fps=29.13
+[2026-03-20 13:38:56] [Info] [video_des_0] [handle] process_fps=29.10
+[2026-03-20 13:38:56] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-20 13:38:56] [Info] [screen_des_0] [handle] process_fps=30.16
+[2026-03-20 13:38:56] [Info] [file_src_0] current_fps=30.00 avg_fps=30.06 frames=523
+[2026-03-20 13:38:57] [Info] [file_src_0] [dispatch] process_fps=30.27
+[2026-03-20 13:38:57] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-20 13:38:57] [Info] [nanotrack_0] [handle] process_fps=30.48
+[2026-03-20 13:38:57] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-20 13:38:57] [Info] [video_des_0] [handle] process_fps=30.94
+[2026-03-20 13:38:57] [Info] [yolo26_0] [handle] process_fps=29.99
+[2026-03-20 13:38:57] [Info] [screen_des_0] [handle] process_fps=30.39
+[2026-03-20 13:38:57] [Info] [file_src_0] current_fps=30.00 avg_fps=30.05 frames=554
+[2026-03-20 13:38:58] [Info] [file_src_0] [dispatch] process_fps=29.98
+[2026-03-20 13:38:58] [Info] [yolo26_pre_0] [handle] process_fps=29.87
+[2026-03-20 13:38:58] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:38:58] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:38:58] [Info] [nanotrack_0] TRACKING started: bbox=[455.0, 298.0, 29.0, 19.0]
+[2026-03-20 13:38:58] [Info] [nanotrack_0] [handle] process_fps=30.07
+[2026-03-20 13:38:58] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-20 13:38:58] [Info] [osd_0] [handle] process_fps=29.95
+[2026-03-20 13:38:58] [Info] [file_src_0] current_fps=30.00 avg_fps=30.05 frames=584
+[2026-03-20 13:38:58] [Info] [screen_des_0] [handle] process_fps=30.33
+[2026-03-20 13:38:59] [Info] [yolo26_0] [handle] process_fps=30.42
+[2026-03-20 13:38:59] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=600
+[2026-03-20 13:38:59] [Info] [nanotrack_0] Frame 600, state=TRACKING, score=1.000
+[2026-03-20 13:38:59] [Info] [file_src_0] [dispatch] process_fps=30.07
+[2026-03-20 13:38:59] [Info] [yolo26_pre_0] [handle] process_fps=30.10
+[2026-03-20 13:38:59] [Info] [nanotrack_0] [handle] process_fps=29.44
+[2026-03-20 13:38:59] [Info] [video_des_0] [handle] process_fps=29.59
+[2026-03-20 13:38:59] [Info] [osd_0] [handle] process_fps=29.59
+[2026-03-20 13:39:00] [Info] [file_src_0] current_fps=30.00 avg_fps=30.05 frames=615
+[2026-03-20 13:39:00] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-20 13:39:00] [Info] [yolo26_0] [handle] process_fps=29.38
+[2026-03-20 13:39:00] [Info] [file_src_0] [dispatch] process_fps=30.07
+[2026-03-20 13:39:00] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-20 13:39:00] [Info] [nanotrack_0] [handle] process_fps=30.85
+[2026-03-20 13:39:00] [Info] [video_des_0] [handle] process_fps=30.30
+[2026-03-20 13:39:00] [Info] [osd_0] [handle] process_fps=30.62
+[2026-03-20 13:39:01] [Info] [file_src_0] current_fps=30.00 avg_fps=30.05 frames=645
+[2026-03-20 13:39:01] [Info] [screen_des_0] [handle] process_fps=30.63
+[2026-03-20 13:39:01] [Info] [yolo26_0] [handle] process_fps=30.05
+[2026-03-20 13:39:01] [Info] [file_src_0] [dispatch] process_fps=29.85
+[2026-03-20 13:39:01] [Info] [yolo26_pre_0] [handle] process_fps=29.72
+[2026-03-20 13:39:01] [Info] [nanotrack_0] [handle] process_fps=29.35
+[2026-03-20 13:39:01] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-20 13:39:01] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-20 13:39:02] [Info] [screen_des_0] [handle] process_fps=29.88
+[2026-03-20 13:39:02] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=676
+[2026-03-20 13:39:02] [Info] [yolo26_0] [handle] process_fps=30.13
+[2026-03-20 13:39:02] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-20 13:39:02] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:02] [Info] [nanotrack_0] TRACKING started: bbox=[4.0, 449.0, 19.0, 13.0]
+[2026-03-20 13:39:02] [Info] [file_src_0] [dispatch] process_fps=30.45
+[2026-03-20 13:39:02] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:02] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:02] [Info] [yolo26_pre_0] [handle] process_fps=30.72
+[2026-03-20 13:39:02] [Info] [nanotrack_0] TRACKING started: bbox=[57.0, 463.0, 17.0, 9.0]
+[2026-03-20 13:39:02] [Info] [nanotrack_0] [handle] process_fps=30.16
+[2026-03-20 13:39:02] [Info] [video_des_0] [handle] process_fps=29.91
+[2026-03-20 13:39:02] [Info] [osd_0] [handle] process_fps=30.60
+[2026-03-20 13:39:03] [Info] [screen_des_0] [handle] process_fps=29.79
+[2026-03-20 13:39:03] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=706
+[2026-03-20 13:39:03] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:03] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:03] [Info] [yolo26_0] [handle] process_fps=30.10
+[2026-03-20 13:39:03] [Info] [nanotrack_0] TRACKING started: bbox=[158.0, 464.0, 16.0, 6.0]
+[2026-03-20 13:39:03] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:03] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:03] [Info] [nanotrack_0] TRACKING started: bbox=[183.0, 458.0, 17.0, 6.0]
+[2026-03-20 13:39:03] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:03] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:03] [Info] [nanotrack_0] TRACKING started: bbox=[193.0, 452.0, 21.0, 10.0]
+[2026-03-20 13:39:03] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:03] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:03] [Info] [nanotrack_0] TRACKING started: bbox=[206.0, 453.0, 17.0, 6.0]
+[2026-03-20 13:39:03] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:03] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:03] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-20 13:39:03] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-20 13:39:03] [Info] [nanotrack_0] TRACKING started: bbox=[240.0, 433.0, 20.0, 12.0]
+[2026-03-20 13:39:03] [Info] [nanotrack_0] [handle] process_fps=30.78
+[2026-03-20 13:39:03] [Info] [video_des_0] [handle] process_fps=30.00
+[2026-03-20 13:39:04] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=736
+[2026-03-20 13:39:04] [Info] [osd_0] [handle] process_fps=29.47
+[2026-03-20 13:39:04] [Info] [screen_des_0] [handle] process_fps=29.00
+[2026-03-20 13:39:04] [Info] [yolo26_0] [handle] process_fps=29.99
+[2026-03-20 13:39:04] [Info] [file_src_0] [dispatch] process_fps=29.56
+[2026-03-20 13:39:04] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:04] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:04] [Info] [yolo26_pre_0] [handle] process_fps=29.47
+[2026-03-20 13:39:04] [Info] [nanotrack_0] TRACKING started: bbox=[292.0, 305.0, 29.0, 14.0]
+[2026-03-20 13:39:04] [Info] [nanotrack_0] [handle] process_fps=29.76
+[2026-03-20 13:39:04] [Info] [video_des_0] [handle] process_fps=30.57
+[2026-03-20 13:39:05] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=766
+[2026-03-20 13:39:05] [Info] [osd_0] [handle] process_fps=29.79
+[2026-03-20 13:39:05] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:05] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:05] [Info] [screen_des_0] [handle] process_fps=30.83
+[2026-03-20 13:39:05] [Info] [nanotrack_0] TRACKING started: bbox=[288.0, 238.0, 33.0, 18.0]
+[2026-03-20 13:39:05] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:05] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:05] [Info] [nanotrack_0] TRACKING started: bbox=[293.0, 223.0, 24.0, 18.0]
+[2026-03-20 13:39:05] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-20 13:39:05] [Info] [file_src_0] [dispatch] process_fps=30.45
+[2026-03-20 13:39:05] [Info] [yolo26_pre_0] [handle] process_fps=30.13
+[2026-03-20 13:39:05] [Info] [nanotrack_0] [handle] process_fps=29.76
+[2026-03-20 13:39:05] [Info] [video_des_0] [handle] process_fps=29.84
+[2026-03-20 13:39:06] [Info] [osd_0] [handle] process_fps=30.94
+[2026-03-20 13:39:06] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=797
+[2026-03-20 13:39:06] [Info] [screen_des_0] [handle] process_fps=29.79
+[2026-03-20 13:39:06] [Info] [yolo26_0] [handle] process_fps=30.36
+[2026-03-20 13:39:06] [Info] [file_src_0] [dispatch] process_fps=29.50
+[2026-03-20 13:39:06] [Info] [yolo26_pre_0] [handle] process_fps=29.85
+[2026-03-20 13:39:06] [Info] [nanotrack_0] [handle] process_fps=29.61
+[2026-03-20 13:39:06] [Info] [video_des_0] [handle] process_fps=29.56
+[2026-03-20 13:39:07] [Info] [osd_0] [handle] process_fps=29.70
+[2026-03-20 13:39:07] [Info] [file_src_0] current_fps=29.99 avg_fps=30.04 frames=828
+[2026-03-20 13:39:07] [Info] [screen_des_0] [handle] process_fps=30.85
+[2026-03-20 13:39:07] [Info] [yolo26_0] [handle] process_fps=29.73
+[2026-03-20 13:39:07] [Info] [file_src_0] [dispatch] process_fps=29.87
+[2026-03-20 13:39:07] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-20 13:39:07] [Info] [nanotrack_0] [handle] process_fps=30.75
+[2026-03-20 13:39:07] [Info] [video_des_0] [handle] process_fps=30.85
+[2026-03-20 13:39:08] [Info] [osd_0] [handle] process_fps=29.87
+[2026-03-20 13:39:08] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=859
+[2026-03-20 13:39:08] [Info] [screen_des_0] [handle] process_fps=29.00
+[2026-03-20 13:39:08] [Info] [yolo26_0] [handle] process_fps=29.97
+[2026-03-20 13:39:08] [Info] [file_src_0] [dispatch] process_fps=30.54
+[2026-03-20 13:39:08] [Info] [yolo26_pre_0] [handle] process_fps=30.66
+[2026-03-20 13:39:08] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-20 13:39:09] [Info] [video_des_0] [handle] process_fps=29.92
+[2026-03-20 13:39:09] [Info] [osd_0] [handle] process_fps=29.73
+[2026-03-20 13:39:09] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=889
+[2026-03-20 13:39:09] [Info] [screen_des_0] [handle] process_fps=29.85
+[2026-03-20 13:39:09] [Info] [yolo26_0] [handle] process_fps=29.99
+[2026-03-20 13:39:09] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=900
+[2026-03-20 13:39:09] [Info] [nanotrack_0] Frame 900, state=TRACKING, score=0.991
+[2026-03-20 13:39:09] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-20 13:39:09] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-20 13:39:09] [Info] [nanotrack_0] [handle] process_fps=29.84
+[2026-03-20 13:39:10] [Info] [video_des_0] [handle] process_fps=29.82
+[2026-03-20 13:39:10] [Info] [osd_0] [handle] process_fps=30.48
+[2026-03-20 13:39:10] [Info] [file_src_0] current_fps=30.01 avg_fps=30.03 frames=920
+[2026-03-20 13:39:10] [Info] [screen_des_0] [handle] process_fps=30.60
+[2026-03-20 13:39:10] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-20 13:39:10] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-20 13:39:10] [Info] [yolo26_pre_0] [handle] process_fps=29.79
+[2026-03-20 13:39:10] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-20 13:39:11] [Info] [video_des_0] [handle] process_fps=30.00
+[2026-03-20 13:39:11] [Info] [osd_0] [handle] process_fps=29.95
+[2026-03-20 13:39:11] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=950
+[2026-03-20 13:39:11] [Info] [screen_des_0] [handle] process_fps=30.82
+[2026-03-20 13:39:11] [Info] [yolo26_0] [handle] process_fps=29.82
+[2026-03-20 13:39:11] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-20 13:39:11] [Info] [yolo26_pre_0] [handle] process_fps=29.92
+[2026-03-20 13:39:11] [Info] [nanotrack_0] [handle] process_fps=29.67
+[2026-03-20 13:39:12] [Info] [video_des_0] [handle] process_fps=29.59
+[2026-03-20 13:39:12] [Info] [file_src_0] run done ok=1 frames=978 avg_fps=30.03
+[2026-03-20 13:39:12] [Info] [file_src_0] demux ready w=1280 h=720 fps=30 codec=16777220
+[2026-03-20 13:39:12] [Info] [osd_0] [handle] process_fps=29.21
+[2026-03-20 13:39:12] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:12] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:12] [Info] [nanotrack_0] TRACKING started: bbox=[463.0, 246.0, 26.0, 18.0]
+[2026-03-20 13:39:12] [Info] [screen_des_0] [handle] process_fps=28.68
+[2026-03-20 13:39:12] [Info] [yolo26_0] [handle] process_fps=30.13
+[2026-03-20 13:39:12] [Info] [file_src_0] [dispatch] process_fps=29.85
+[2026-03-20 13:39:12] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-20 13:39:12] [Info] [nanotrack_0] [handle] process_fps=30.57
+[2026-03-20 13:39:13] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-20 13:39:13] [Info] [file_src_0] current_fps=30.00 avg_fps=31.00 frames=31
+[2026-03-20 13:39:13] [Info] [osd_0] [handle] process_fps=30.36
+[2026-03-20 13:39:13] [Info] [screen_des_0] [handle] process_fps=31.25
+[2026-03-20 13:39:13] [Info] [yolo26_0] [handle] process_fps=29.96
+[2026-03-20 13:39:13] [Info] [file_src_0] [dispatch] process_fps=29.88
+[2026-03-20 13:39:13] [Info] [yolo26_pre_0] [handle] process_fps=30.51
+[2026-03-20 13:39:14] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-20 13:39:14] [Info] [video_des_0] [handle] process_fps=29.59
+[2026-03-20 13:39:14] [Info] [file_src_0] current_fps=30.00 avg_fps=30.49 frames=62
+[2026-03-20 13:39:14] [Info] [osd_0] [handle] process_fps=30.27
+[2026-03-20 13:39:14] [Info] [screen_des_0] [handle] process_fps=29.50
+[2026-03-20 13:39:14] [Info] [yolo26_0] [handle] process_fps=29.76
+[2026-03-20 13:39:14] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-20 13:39:14] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-20 13:39:15] [Info] [nanotrack_0] [handle] process_fps=29.89
+[2026-03-20 13:39:15] [Info] [video_des_0] [handle] process_fps=29.81
+[2026-03-20 13:39:15] [Info] [file_src_0] current_fps=30.00 avg_fps=30.33 frames=92
+[2026-03-20 13:39:15] [Info] [osd_0] [handle] process_fps=30.00
+[2026-03-20 13:39:15] [Info] [screen_des_0] [handle] process_fps=29.44
+[2026-03-20 13:39:15] [Info] [yolo26_0] [handle] process_fps=30.45
+[2026-03-20 13:39:15] [Info] [file_src_0] [dispatch] process_fps=29.64
+[2026-03-20 13:39:15] [Info] [yolo26_pre_0] [handle] process_fps=29.70
+[2026-03-20 13:39:16] [Info] [nanotrack_0] [handle] process_fps=30.48
+[2026-03-20 13:39:16] [Info] [video_des_0] [handle] process_fps=29.70
+[2026-03-20 13:39:16] [Info] [file_src_0] current_fps=30.00 avg_fps=30.25 frames=122
+[2026-03-20 13:39:16] [Info] [osd_0] [handle] process_fps=29.87
+[2026-03-20 13:39:16] [Info] [screen_des_0] [handle] process_fps=31.68
+[2026-03-20 13:39:16] [Info] [yolo26_0] [handle] process_fps=29.76
+[2026-03-20 13:39:16] [Info] [file_src_0] [dispatch] process_fps=30.39
+[2026-03-20 13:39:16] [Info] [yolo26_pre_0] [handle] process_fps=30.10
+[2026-03-20 13:39:17] [Info] [nanotrack_0] [handle] process_fps=29.81
+[2026-03-20 13:39:17] [Info] [video_des_0] [handle] process_fps=30.68
+[2026-03-20 13:39:17] [Info] [file_src_0] current_fps=30.01 avg_fps=30.20 frames=153
+[2026-03-20 13:39:17] [Info] [osd_0] [handle] process_fps=30.88
+[2026-03-20 13:39:17] [Info] [screen_des_0] [handle] process_fps=28.88
+[2026-03-20 13:39:17] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-20 13:39:17] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-20 13:39:17] [Info] [yolo26_pre_0] [handle] process_fps=30.30
+[2026-03-20 13:39:18] [Info] [nanotrack_0] [handle] process_fps=30.48
+[2026-03-20 13:39:18] [Info] [video_des_0] [handle] process_fps=30.42
+[2026-03-20 13:39:18] [Info] [file_src_0] current_fps=30.00 avg_fps=30.16 frames=184
+[2026-03-20 13:39:18] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:18] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:18] [Info] [nanotrack_0] TRACKING started: bbox=[445.0, 590.0, 22.0, 12.0]
+[2026-03-20 13:39:18] [Info] [osd_0] [handle] process_fps=29.87
+[2026-03-20 13:39:18] [Info] [screen_des_0] [handle] process_fps=30.78
+[2026-03-20 13:39:18] [Info] [yolo26_0] [handle] process_fps=29.76
+[2026-03-20 13:39:18] [Info] [file_src_0] [dispatch] process_fps=29.67
+[2026-03-20 13:39:18] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-20 13:39:19] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-20 13:39:19] [Info] [video_des_0] [handle] process_fps=29.62
+[2026-03-20 13:39:19] [Info] [file_src_0] current_fps=29.99 avg_fps=30.14 frames=214
+[2026-03-20 13:39:19] [Info] [osd_0] [handle] process_fps=28.99
+[2026-03-20 13:39:19] [Info] [screen_des_0] [handle] process_fps=29.56
+[2026-03-20 13:39:19] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=1200
+[2026-03-20 13:39:19] [Info] [nanotrack_0] Frame 1200, state=TRACKING, score=0.993
+[2026-03-20 13:39:19] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-20 13:39:19] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-20 13:39:20] [Info] [yolo26_pre_0] [handle] process_fps=29.33
+[2026-03-20 13:39:20] [Info] [nanotrack_0] [handle] process_fps=29.58
+[2026-03-20 13:39:20] [Info] [video_des_0] [handle] process_fps=29.72
+[2026-03-20 13:39:20] [Info] [file_src_0] current_fps=30.01 avg_fps=30.12 frames=245
+[2026-03-20 13:39:20] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-20 13:39:20] [Info] [screen_des_0] [handle] process_fps=29.61
+[2026-03-20 13:39:20] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-20 13:39:20] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-20 13:39:21] [Info] [yolo26_pre_0] [handle] process_fps=30.00
+[2026-03-20 13:39:21] [Info] [nanotrack_0] [handle] process_fps=29.85
+[2026-03-20 13:39:21] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-20 13:39:21] [Info] [file_src_0] current_fps=30.00 avg_fps=30.11 frames=275
+[2026-03-20 13:39:21] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-20 13:39:21] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-20 13:39:21] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:21] [Info] [screen_des_0] [handle] process_fps=29.47
+[2026-03-20 13:39:21] [Info] [file_src_0] [dispatch] process_fps=30.30
+[2026-03-20 13:39:21] [Info] [yolo26_0] [handle] process_fps=30.10
+[2026-03-20 13:39:22] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-20 13:39:22] [Info] [nanotrack_0] TRACKING started: bbox=[479.0, 375.0, 25.0, 13.0]
+[2026-03-20 13:39:22] [Info] [nanotrack_0] [handle] process_fps=29.85
+[2026-03-20 13:39:22] [Info] [file_src_0] current_fps=29.98 avg_fps=30.10 frames=305
+[2026-03-20 13:39:22] [Info] [video_des_0] [handle] process_fps=29.35
+[2026-03-20 13:39:22] [Info] [osd_0] [handle] process_fps=29.85
+[2026-03-20 13:39:22] [Info] [screen_des_0] [handle] process_fps=29.95
+[2026-03-20 13:39:22] [Info] [file_src_0] [dispatch] process_fps=29.76
+[2026-03-20 13:39:22] [Info] [yolo26_0] [handle] process_fps=29.59
+[2026-03-20 13:39:23] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-20 13:39:23] [Info] [nanotrack_0] [handle] process_fps=30.48
+[2026-03-20 13:39:23] [Info] [video_des_0] [handle] process_fps=30.85
+[2026-03-20 13:39:23] [Info] [file_src_0] current_fps=30.02 avg_fps=30.09 frames=336
+[2026-03-20 13:39:23] [Info] [osd_0] [handle] process_fps=30.39
+[2026-03-20 13:39:23] [Info] [screen_des_0] [handle] process_fps=30.51
+[2026-03-20 13:39:23] [Info] [file_src_0] [dispatch] process_fps=30.30
+[2026-03-20 13:39:24] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-20 13:39:24] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-20 13:39:24] [Info] [nanotrack_0] [handle] process_fps=30.01
+[2026-03-20 13:39:24] [Info] [file_src_0] current_fps=30.00 avg_fps=30.08 frames=366
+[2026-03-20 13:39:24] [Info] [video_des_0] [handle] process_fps=30.27
+[2026-03-20 13:39:24] [Info] [osd_0] [handle] process_fps=30.75
+[2026-03-20 13:39:24] [Info] [screen_des_0] [handle] process_fps=30.85
+[2026-03-20 13:39:24] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-20 13:39:25] [Info] [yolo26_pre_0] [handle] process_fps=29.56
+[2026-03-20 13:39:25] [Info] [yolo26_0] [handle] process_fps=29.93
+[2026-03-20 13:39:25] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:25] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:25] [Info] [nanotrack_0] TRACKING started: bbox=[368.0, 287.0, 32.0, 22.0]
+[2026-03-20 13:39:25] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-20 13:39:25] [Info] [video_des_0] [handle] process_fps=29.73
+[2026-03-20 13:39:25] [Info] [file_src_0] current_fps=30.00 avg_fps=30.08 frames=397
+[2026-03-20 13:39:25] [Info] [osd_0] [handle] process_fps=29.35
+[2026-03-20 13:39:25] [Info] [screen_des_0] [handle] process_fps=28.57
+[2026-03-20 13:39:25] [Info] [file_src_0] [dispatch] process_fps=29.84
+[2026-03-20 13:39:26] [Info] [yolo26_pre_0] [handle] process_fps=30.00
+[2026-03-20 13:39:26] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-20 13:39:26] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-20 13:39:26] [Info] [video_des_0] [handle] process_fps=29.79
+[2026-03-20 13:39:26] [Info] [file_src_0] current_fps=30.00 avg_fps=30.07 frames=428
+[2026-03-20 13:39:26] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-20 13:39:26] [Info] [screen_des_0] [handle] process_fps=30.71
+[2026-03-20 13:39:27] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-20 13:39:27] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-20 13:39:27] [Info] [yolo26_0] [handle] process_fps=30.00
+[2026-03-20 13:39:27] [Info] [nanotrack_0] [handle] process_fps=29.93
+[2026-03-20 13:39:27] [Info] [video_des_0] [handle] process_fps=30.69
+[2026-03-20 13:39:27] [Info] [file_src_0] current_fps=30.00 avg_fps=30.07 frames=459
+[2026-03-20 13:39:27] [Info] [osd_0] [handle] process_fps=30.00
+[2026-03-20 13:39:27] [Info] [screen_des_0] [handle] process_fps=29.78
+[2026-03-20 13:39:28] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-20 13:39:28] [Info] [yolo26_pre_0] [handle] process_fps=30.36
+[2026-03-20 13:39:28] [Info] [yolo26_0] [handle] process_fps=30.10
+[2026-03-20 13:39:28] [Info] [nanotrack_0] [handle] process_fps=30.45
+[2026-03-20 13:39:28] [Info] [video_des_0] [handle] process_fps=30.00
+[2026-03-20 13:39:28] [Info] [file_src_0] current_fps=30.00 avg_fps=30.06 frames=490
+[2026-03-20 13:39:28] [Info] [osd_0] [handle] process_fps=30.78
+[2026-03-20 13:39:28] [Info] [screen_des_0] [handle] process_fps=29.99
+[2026-03-20 13:39:29] [Info] [file_src_0] [dispatch] process_fps=29.79
+[2026-03-20 13:39:29] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-20 13:39:29] [Info] [yolo26_0] [handle] process_fps=29.80
+[2026-03-20 13:39:29] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-20 13:39:29] [Info] [video_des_0] [handle] process_fps=30.00
+[2026-03-20 13:39:29] [Info] [file_src_0] current_fps=30.00 avg_fps=30.06 frames=521
+[2026-03-20 13:39:29] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=1500
+[2026-03-20 13:39:29] [Info] [nanotrack_0] Frame 1500, state=TRACKING, score=0.999
+[2026-03-20 13:39:29] [Info] [osd_0] [handle] process_fps=29.38
+[2026-03-20 13:39:29] [Info] [screen_des_0] [handle] process_fps=30.01
+[2026-03-20 13:39:30] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-20 13:39:30] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-20 13:39:30] [Info] [yolo26_0] [handle] process_fps=30.48
+[2026-03-20 13:39:30] [Info] [nanotrack_0] [handle] process_fps=29.44
+[2026-03-20 13:39:30] [Info] [video_des_0] [handle] process_fps=29.47
+[2026-03-20 13:39:30] [Info] [file_src_0] current_fps=30.00 avg_fps=30.05 frames=552
+[2026-03-20 13:39:30] [Info] [osd_0] [handle] process_fps=30.30
+[2026-03-20 13:39:30] [Info] [screen_des_0] [handle] process_fps=29.87
+[2026-03-20 13:39:31] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-20 13:39:31] [Info] [yolo26_pre_0] [handle] process_fps=30.30
+[2026-03-20 13:39:31] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-20 13:39:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:31] [Info] [nanotrack_0] TRACKING started: bbox=[455.0, 298.0, 29.0, 19.0]
+[2026-03-20 13:39:31] [Info] [nanotrack_0] [handle] process_fps=30.82
+[2026-03-20 13:39:31] [Info] [video_des_0] [handle] process_fps=30.75
+[2026-03-20 13:39:31] [Info] [file_src_0] current_fps=30.00 avg_fps=30.05 frames=583
+[2026-03-20 13:39:31] [Info] [osd_0] [handle] process_fps=29.94
+[2026-03-20 13:39:31] [Info] [screen_des_0] [handle] process_fps=30.51
+[2026-03-20 13:39:32] [Info] [file_src_0] [dispatch] process_fps=29.56
+[2026-03-20 13:39:32] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-20 13:39:32] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-20 13:39:32] [Info] [nanotrack_0] [handle] process_fps=29.56
+[2026-03-20 13:39:32] [Info] [video_des_0] [handle] process_fps=29.56
+[2026-03-20 13:39:32] [Info] [file_src_0] current_fps=29.99 avg_fps=30.05 frames=613
+[2026-03-20 13:39:32] [Info] [osd_0] [handle] process_fps=29.33
+[2026-03-20 13:39:32] [Info] [screen_des_0] [handle] process_fps=30.16
+[2026-03-20 13:39:33] [Info] [file_src_0] [dispatch] process_fps=30.42
+[2026-03-20 13:39:33] [Info] [yolo26_pre_0] [handle] process_fps=29.95
+[2026-03-20 13:39:33] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-20 13:39:33] [Info] [nanotrack_0] [handle] process_fps=29.85
+[2026-03-20 13:39:33] [Info] [video_des_0] [handle] process_fps=29.67
+[2026-03-20 13:39:33] [Info] [file_src_0] current_fps=29.99 avg_fps=30.05 frames=644
+[2026-03-20 13:39:33] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-20 13:39:33] [Info] [screen_des_0] [handle] process_fps=28.65
+[2026-03-20 13:39:34] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-20 13:39:34] [Info] [yolo26_pre_0] [handle] process_fps=29.87
+[2026-03-20 13:39:34] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-20 13:39:34] [Info] [nanotrack_0] [handle] process_fps=29.81
+[2026-03-20 13:39:34] [Info] [video_des_0] [handle] process_fps=29.87
+[2026-03-20 13:39:34] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=675
+[2026-03-20 13:39:34] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-20 13:39:34] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-20 13:39:34] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:34] [Info] [screen_des_0] [handle] process_fps=31.68
+[2026-03-20 13:39:35] [Info] [nanotrack_0] TRACKING started: bbox=[4.0, 449.0, 19.0, 13.0]
+[2026-03-20 13:39:35] [Info] [file_src_0] [dispatch] process_fps=30.21
+[2026-03-20 13:39:35] [Info] [yolo26_pre_0] [handle] process_fps=30.00
+[2026-03-20 13:39:35] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:35] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:35] [Info] [nanotrack_0] TRACKING started: bbox=[57.0, 463.0, 17.0, 9.0]
+[2026-03-20 13:39:35] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-20 13:39:35] [Info] [nanotrack_0] [handle] process_fps=30.94
+[2026-03-20 13:39:35] [Info] [video_des_0] [handle] process_fps=30.22
+[2026-03-20 13:39:35] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=706
+[2026-03-20 13:39:35] [Info] [osd_0] [handle] process_fps=29.84
+[2026-03-20 13:39:35] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:35] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:35] [Info] [nanotrack_0] TRACKING started: bbox=[158.0, 464.0, 16.0, 6.0]
+[2026-03-20 13:39:35] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:35] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:35] [Info] [nanotrack_0] TRACKING started: bbox=[183.0, 458.0, 17.0, 6.0]
+[2026-03-20 13:39:35] [Info] [screen_des_0] [handle] process_fps=29.79
+[2026-03-20 13:39:35] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:35] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:36] [Info] [nanotrack_0] TRACKING started: bbox=[193.0, 452.0, 21.0, 10.0]
+[2026-03-20 13:39:36] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:36] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:36] [Info] [nanotrack_0] TRACKING started: bbox=[206.0, 453.0, 17.0, 6.0]
+[2026-03-20 13:39:36] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-20 13:39:36] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-20 13:39:36] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:36] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:36] [Info] [nanotrack_0] TRACKING started: bbox=[240.0, 433.0, 20.0, 12.0]
+[2026-03-20 13:39:36] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-20 13:39:36] [Info] [yolo26_0] [handle] process_fps=30.10
+[2026-03-20 13:39:36] [Info] [video_des_0] [handle] process_fps=30.68
+[2026-03-20 13:39:36] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=736
+[2026-03-20 13:39:36] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-20 13:39:36] [Info] [screen_des_0] [handle] process_fps=29.67
+[2026-03-20 13:39:37] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-20 13:39:37] [Info] [yolo26_pre_0] [handle] process_fps=30.04
+[2026-03-20 13:39:37] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:37] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:37] [Info] [nanotrack_0] TRACKING started: bbox=[292.0, 305.0, 29.0, 14.0]
+[2026-03-20 13:39:37] [Info] [yolo26_0] [handle] process_fps=29.82
+[2026-03-20 13:39:37] [Info] [nanotrack_0] [handle] process_fps=29.58
+[2026-03-20 13:39:37] [Info] [video_des_0] [handle] process_fps=29.56
+[2026-03-20 13:39:37] [Info] [file_src_0] current_fps=29.99 avg_fps=30.04 frames=767
+[2026-03-20 13:39:37] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:37] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:37] [Info] [nanotrack_0] TRACKING started: bbox=[288.0, 238.0, 33.0, 18.0]
+[2026-03-20 13:39:37] [Info] [osd_0] [handle] process_fps=29.69
+[2026-03-20 13:39:37] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:37] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:37] [Info] [nanotrack_0] TRACKING started: bbox=[293.0, 223.0, 24.0, 18.0]
+[2026-03-20 13:39:38] [Info] [screen_des_0] [handle] process_fps=29.99
+[2026-03-20 13:39:38] [Info] [file_src_0] [dispatch] process_fps=29.67
+[2026-03-20 13:39:38] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-20 13:39:38] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-20 13:39:38] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-20 13:39:38] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-20 13:39:38] [Info] [file_src_0] current_fps=30.02 avg_fps=30.04 frames=798
+[2026-03-20 13:39:38] [Info] [osd_0] [handle] process_fps=30.59
+[2026-03-20 13:39:39] [Info] [screen_des_0] [handle] process_fps=30.63
+[2026-03-20 13:39:39] [Info] [file_src_0] [dispatch] process_fps=30.30
+[2026-03-20 13:39:39] [Info] [yolo26_pre_0] [handle] process_fps=30.27
+[2026-03-20 13:39:39] [Info] [nanotrack_0] [handle] process_fps=30.97
+[2026-03-20 13:39:39] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=1800
+[2026-03-20 13:39:39] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-20 13:39:39] [Info] [nanotrack_0] Frame 1800, state=TRACKING, score=1.000
+[2026-03-20 13:39:39] [Info] [video_des_0] [handle] process_fps=31.00
+[2026-03-20 13:39:39] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=829
+[2026-03-20 13:39:39] [Info] [osd_0] [handle] process_fps=28.96
+[2026-03-20 13:39:40] [Info] [screen_des_0] [handle] process_fps=29.35
+[2026-03-20 13:39:40] [Info] [file_src_0] [dispatch] process_fps=29.79
+[2026-03-20 13:39:40] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-20 13:39:40] [Info] [nanotrack_0] [handle] process_fps=28.88
+[2026-03-20 13:39:40] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-20 13:39:40] [Info] [video_des_0] [handle] process_fps=29.33
+[2026-03-20 13:39:40] [Info] [file_src_0] current_fps=30.01 avg_fps=30.04 frames=860
+[2026-03-20 13:39:40] [Info] [osd_0] [handle] process_fps=30.42
+[2026-03-20 13:39:41] [Info] [screen_des_0] [handle] process_fps=29.72
+[2026-03-20 13:39:41] [Info] [file_src_0] [dispatch] process_fps=30.36
+[2026-03-20 13:39:41] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-20 13:39:41] [Info] [nanotrack_0] [handle] process_fps=30.78
+[2026-03-20 13:39:41] [Info] [yolo26_0] [handle] process_fps=30.56
+[2026-03-20 13:39:41] [Info] [video_des_0] [handle] process_fps=30.54
+[2026-03-20 13:39:41] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=890
+[2026-03-20 13:39:41] [Info] [osd_0] [handle] process_fps=29.82
+[2026-03-20 13:39:42] [Info] [screen_des_0] [handle] process_fps=30.48
+[2026-03-20 13:39:42] [Info] [file_src_0] [dispatch] process_fps=29.56
+[2026-03-20 13:39:42] [Info] [yolo26_pre_0] [handle] process_fps=29.64
+[2026-03-20 13:39:42] [Info] [nanotrack_0] [handle] process_fps=29.84
+[2026-03-20 13:39:42] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-20 13:39:42] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-20 13:39:42] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=920
+[2026-03-20 13:39:42] [Info] [osd_0] [handle] process_fps=30.66
+[2026-03-20 13:39:43] [Info] [screen_des_0] [handle] process_fps=30.75
+[2026-03-20 13:39:43] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-20 13:39:43] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-20 13:39:43] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-20 13:39:43] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-20 13:39:43] [Info] [video_des_0] [handle] process_fps=29.50
+[2026-03-20 13:39:43] [Info] [file_src_0] current_fps=29.99 avg_fps=30.03 frames=951
+[2026-03-20 13:39:43] [Info] [osd_0] [handle] process_fps=29.47
+[2026-03-20 13:39:44] [Info] [screen_des_0] [handle] process_fps=28.90
+[2026-03-20 13:39:44] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-20 13:39:44] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-20 13:39:44] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-20 13:39:44] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-20 13:39:44] [Info] [video_des_0] [handle] process_fps=29.44
+[2026-03-20 13:39:44] [Info] [file_src_0] run done ok=1 frames=978 avg_fps=30.02
+[2026-03-20 13:39:44] [Info] [file_src_0] demux ready w=1280 h=720 fps=30 codec=16777220
+[2026-03-20 13:39:44] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:44] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:44] [Info] [nanotrack_0] TRACKING started: bbox=[463.0, 246.0, 26.0, 18.0]
+[2026-03-20 13:39:45] [Info] [osd_0] [handle] process_fps=30.53
+[2026-03-20 13:39:45] [Info] [screen_des_0] [handle] process_fps=29.92
+[2026-03-20 13:39:45] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-20 13:39:45] [Info] [yolo26_pre_0] [handle] process_fps=30.10
+[2026-03-20 13:39:45] [Info] [nanotrack_0] [handle] process_fps=30.68
+[2026-03-20 13:39:45] [Info] [yolo26_0] [handle] process_fps=30.71
+[2026-03-20 13:39:45] [Info] [video_des_0] [handle] process_fps=31.04
+[2026-03-20 13:39:45] [Info] [file_src_0] current_fps=29.99 avg_fps=30.99 frames=31
+[2026-03-20 13:39:46] [Info] [osd_0] [handle] process_fps=29.62
+[2026-03-20 13:39:46] [Info] [screen_des_0] [handle] process_fps=31.25
+[2026-03-20 13:39:46] [Info] [file_src_0] [dispatch] process_fps=29.64
+[2026-03-20 13:39:46] [Info] [yolo26_pre_0] [handle] process_fps=29.73
+[2026-03-20 13:39:46] [Info] [nanotrack_0] [handle] process_fps=29.47
+[2026-03-20 13:39:46] [Info] [yolo26_0] [handle] process_fps=29.44
+[2026-03-20 13:39:46] [Info] [video_des_0] [handle] process_fps=29.76
+[2026-03-20 13:39:46] [Info] [file_src_0] current_fps=29.99 avg_fps=30.49 frames=61
+[2026-03-20 13:39:47] [Info] [osd_0] [handle] process_fps=30.21
+[2026-03-20 13:39:47] [Info] [screen_des_0] [handle] process_fps=29.67
+[2026-03-20 13:39:47] [Info] [file_src_0] [dispatch] process_fps=30.36
+[2026-03-20 13:39:47] [Info] [yolo26_pre_0] [handle] process_fps=30.36
+[2026-03-20 13:39:47] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-20 13:39:47] [Info] [video_des_0] [handle] process_fps=30.45
+[2026-03-20 13:39:47] [Info] [yolo26_0] [handle] process_fps=30.05
+[2026-03-20 13:39:47] [Info] [file_src_0] current_fps=30.01 avg_fps=30.33 frames=92
+[2026-03-20 13:39:48] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-20 13:39:48] [Info] [screen_des_0] [handle] process_fps=29.55
+[2026-03-20 13:39:48] [Info] [file_src_0] [dispatch] process_fps=29.73
+[2026-03-20 13:39:48] [Info] [yolo26_pre_0] [handle] process_fps=29.70
+[2026-03-20 13:39:48] [Info] [nanotrack_0] [handle] process_fps=29.59
+[2026-03-20 13:39:48] [Info] [video_des_0] [handle] process_fps=29.73
+[2026-03-20 13:39:48] [Info] [file_src_0] current_fps=29.97 avg_fps=30.24 frames=122
+[2026-03-20 13:39:48] [Info] [yolo26_0] [handle] process_fps=29.73
+[2026-03-20 13:39:49] [Info] [osd_0] [handle] process_fps=30.04
+[2026-03-20 13:39:49] [Info] [screen_des_0] [handle] process_fps=30.88
+[2026-03-20 13:39:49] [Info] [file_src_0] [dispatch] process_fps=30.33
+[2026-03-20 13:39:49] [Info] [yolo26_pre_0] [handle] process_fps=30.54
+[2026-03-20 13:39:49] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=2100
+[2026-03-20 13:39:49] [Info] [nanotrack_0] Frame 2100, state=TRACKING, score=0.994
+[2026-03-20 13:39:49] [Info] [nanotrack_0] [handle] process_fps=30.88
+[2026-03-20 13:39:49] [Info] [video_des_0] [handle] process_fps=29.52
+[2026-03-20 13:39:49] [Info] [file_src_0] current_fps=30.03 avg_fps=30.20 frames=153
+[2026-03-20 13:39:49] [Info] [yolo26_0] [handle] process_fps=30.53
+[2026-03-20 13:39:50] [Info] [osd_0] [handle] process_fps=29.94
+[2026-03-20 13:39:50] [Info] [screen_des_0] [handle] process_fps=28.97
+[2026-03-20 13:39:50] [Info] [file_src_0] [dispatch] process_fps=29.73
+[2026-03-20 13:39:50] [Info] [yolo26_pre_0] [handle] process_fps=29.84
+[2026-03-20 13:39:50] [Info] [nanotrack_0] [handle] process_fps=29.89
+[2026-03-20 13:39:50] [Info] [video_des_0] [handle] process_fps=30.60
+[2026-03-20 13:39:50] [Info] [file_src_0] current_fps=30.00 avg_fps=30.16 frames=184
+[2026-03-20 13:39:50] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:50] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:50] [Info] [yolo26_0] [handle] process_fps=30.02
+[2026-03-20 13:39:50] [Info] [nanotrack_0] TRACKING started: bbox=[445.0, 590.0, 22.0, 12.0]
+[2026-03-20 13:39:51] [Info] [osd_0] [handle] process_fps=30.48
+[2026-03-20 13:39:51] [Info] [screen_des_0] [handle] process_fps=30.25
+[2026-03-20 13:39:51] [Info] [file_src_0] [dispatch] process_fps=30.36
+[2026-03-20 13:39:51] [Info] [yolo26_pre_0] [handle] process_fps=29.78
+[2026-03-20 13:39:51] [Info] [nanotrack_0] [handle] process_fps=30.66
+[2026-03-20 13:39:51] [Info] [file_src_0] current_fps=29.98 avg_fps=30.14 frames=214
+[2026-03-20 13:39:51] [Info] [video_des_0] [handle] process_fps=30.10
+[2026-03-20 13:39:51] [Info] [yolo26_0] [handle] process_fps=29.59
+[2026-03-20 13:39:52] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-20 13:39:52] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-20 13:39:52] [Info] [screen_des_0] [handle] process_fps=29.53
+[2026-03-20 13:39:52] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-20 13:39:52] [Info] [nanotrack_0] [handle] process_fps=29.70
+[2026-03-20 13:39:52] [Info] [video_des_0] [handle] process_fps=29.38
+[2026-03-20 13:39:52] [Info] [file_src_0] current_fps=30.02 avg_fps=30.12 frames=245
+[2026-03-20 13:39:52] [Info] [yolo26_0] [handle] process_fps=30.56
+[2026-03-20 13:39:53] [Info] [osd_0] [handle] process_fps=28.97
+[2026-03-20 13:39:53] [Info] [screen_des_0] [handle] process_fps=30.88
+[2026-03-20 13:39:53] [Info] [file_src_0] [dispatch] process_fps=30.04
+[2026-03-20 13:39:53] [Info] [yolo26_pre_0] [handle] process_fps=30.30
+[2026-03-20 13:39:53] [Info] [nanotrack_0] [handle] process_fps=29.50
+[2026-03-20 13:39:53] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-20 13:39:53] [Info] [file_src_0] current_fps=30.00 avg_fps=30.11 frames=276
+[2026-03-20 13:39:53] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-20 13:39:54] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-20 13:39:54] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:54] [Info] [osd_0] [handle] process_fps=30.98
+[2026-03-20 13:39:54] [Info] [screen_des_0] [handle] process_fps=29.59
+[2026-03-20 13:39:54] [Info] [file_src_0] [dispatch] process_fps=29.82
+[2026-03-20 13:39:54] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-20 13:39:54] [Info] [nanotrack_0] TRACKING started: bbox=[479.0, 375.0, 25.0, 13.0]
+[2026-03-20 13:39:54] [Info] [nanotrack_0] [handle] process_fps=30.82
+[2026-03-20 13:39:54] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-20 13:39:54] [Info] [file_src_0] current_fps=30.00 avg_fps=30.10 frames=307
+[2026-03-20 13:39:54] [Info] [yolo26_0] [handle] process_fps=30.00
+[2026-03-20 13:39:55] [Info] [osd_0] [handle] process_fps=29.38
+[2026-03-20 13:39:55] [Info] [file_src_0] [dispatch] process_fps=30.24
+[2026-03-20 13:39:55] [Info] [screen_des_0] [handle] process_fps=30.27
+[2026-03-20 13:39:55] [Info] [yolo26_pre_0] [handle] process_fps=29.76
+[2026-03-20 13:39:55] [Info] [nanotrack_0] [handle] process_fps=29.38
+[2026-03-20 13:39:55] [Info] [video_des_0] [handle] process_fps=29.64
+[2026-03-20 13:39:55] [Info] [file_src_0] current_fps=30.00 avg_fps=30.09 frames=337
+[2026-03-20 13:39:55] [Info] [yolo26_0] [handle] process_fps=29.56
+[2026-03-20 13:39:56] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-20 13:39:56] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-20 13:39:56] [Info] [screen_des_0] [handle] process_fps=30.97
+[2026-03-20 13:39:56] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-20 13:39:56] [Info] [nanotrack_0] [handle] process_fps=30.94
+[2026-03-20 13:39:56] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-20 13:39:56] [Info] [file_src_0] current_fps=30.00 avg_fps=30.08 frames=368
+[2026-03-20 13:39:57] [Info] [yolo26_0] [handle] process_fps=30.62
+[2026-03-20 13:39:57] [Info] [osd_0] [handle] process_fps=29.41
+[2026-03-20 13:39:57] [Info] [file_src_0] [dispatch] process_fps=29.98
+[2026-03-20 13:39:57] [Info] [screen_des_0] [handle] process_fps=29.38
+[2026-03-20 13:39:57] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-20 13:39:57] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:39:57] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:39:57] [Info] [nanotrack_0] TRACKING started: bbox=[368.0, 287.0, 32.0, 22.0]
+[2026-03-20 13:39:57] [Info] [nanotrack_0] [handle] process_fps=29.70
+[2026-03-20 13:39:57] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-20 13:39:58] [Info] [file_src_0] current_fps=30.00 avg_fps=30.08 frames=399
+[2026-03-20 13:39:58] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-20 13:39:58] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-20 13:39:58] [Info] [screen_des_0] [handle] process_fps=29.85
+[2026-03-20 13:39:58] [Info] [file_src_0] [dispatch] process_fps=29.44
+[2026-03-20 13:39:58] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-20 13:39:58] [Info] [nanotrack_0] [handle] process_fps=28.77
+[2026-03-20 13:39:58] [Info] [video_des_0] [handle] process_fps=29.24
+[2026-03-20 13:39:59] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-20 13:39:59] [Info] [file_src_0] current_fps=30.00 avg_fps=30.07 frames=430
+[2026-03-20 13:39:59] [Info] [osd_0] [handle] process_fps=29.85
+[2026-03-20 13:39:59] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=2400
+[2026-03-20 13:39:59] [Info] [file_src_0] [dispatch] process_fps=30.69
+[2026-03-20 13:39:59] [Info] [screen_des_0] [handle] process_fps=29.89
+[2026-03-20 13:39:59] [Info] [nanotrack_0] Frame 2400, state=TRACKING, score=1.000
+[2026-03-20 13:39:59] [Info] [yolo26_pre_0] [handle] process_fps=29.92
+[2026-03-20 13:39:59] [Info] [nanotrack_0] [handle] process_fps=30.82
+[2026-03-20 13:39:59] [Info] [video_des_0] [handle] process_fps=29.95
+[2026-03-20 13:40:00] [Info] [file_src_0] current_fps=30.00 avg_fps=30.07 frames=461
+[2026-03-20 13:40:00] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-20 13:40:00] [Info] [osd_0] [handle] process_fps=30.88
+[2026-03-20 13:40:00] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-20 13:40:00] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-20 13:40:00] [Info] [yolo26_pre_0] [handle] process_fps=30.60
+[2026-03-20 13:40:00] [Info] [nanotrack_0] [handle] process_fps=29.84
+[2026-03-20 13:40:00] [Info] [video_des_0] [handle] process_fps=30.85
+[2026-03-20 13:40:01] [Info] [file_src_0] current_fps=30.00 avg_fps=30.06 frames=491
+[2026-03-20 13:40:01] [Info] [yolo26_0] [handle] process_fps=30.19
+[2026-03-20 13:40:01] [Info] [osd_0] [handle] process_fps=30.07
+[2026-03-20 13:40:01] [Info] [screen_des_0] [handle] process_fps=30.82
+[2026-03-20 13:40:01] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-20 13:40:01] [Info] [yolo26_pre_0] [handle] process_fps=29.70
+[2026-03-20 13:40:01] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-20 13:40:02] [Info] [video_des_0] [handle] process_fps=29.70
+[2026-03-20 13:40:02] [Info] [file_src_0] current_fps=30.00 avg_fps=30.06 frames=522
+[2026-03-20 13:40:02] [Info] [yolo26_0] [handle] process_fps=30.05
+[2026-03-20 13:40:02] [Info] [osd_0] [handle] process_fps=29.79
+[2026-03-20 13:40:02] [Info] [screen_des_0] [handle] process_fps=29.97
+[2026-03-20 13:40:02] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-20 13:40:02] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-20 13:40:02] [Info] [nanotrack_0] [handle] process_fps=29.67
+[2026-03-20 13:40:03] [Info] [video_des_0] [handle] process_fps=29.33
+[2026-03-20 13:40:03] [Info] [file_src_0] current_fps=30.00 avg_fps=30.05 frames=552
+[2026-03-20 13:40:03] [Info] [yolo26_0] [handle] process_fps=29.67
+[2026-03-20 13:40:03] [Info] [osd_0] [handle] process_fps=29.24
+[2026-03-20 13:40:03] [Info] [screen_des_0] [handle] process_fps=29.21
+[2026-03-20 13:40:03] [Info] [file_src_0] [dispatch] process_fps=30.19
+[2026-03-20 13:40:03] [Info] [yolo26_pre_0] [handle] process_fps=29.95
+[2026-03-20 13:40:03] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:03] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:03] [Info] [nanotrack_0] [handle] process_fps=30.75
+[2026-03-20 13:40:03] [Info] [nanotrack_0] TRACKING started: bbox=[455.0, 298.0, 29.0, 19.0]
+[2026-03-20 13:40:04] [Info] [file_src_0] current_fps=30.00 avg_fps=30.05 frames=582
+[2026-03-20 13:40:04] [Info] [video_des_0] [handle] process_fps=30.83
+[2026-03-20 13:40:04] [Info] [yolo26_0] [handle] process_fps=29.99
+[2026-03-20 13:40:04] [Info] [osd_0] [handle] process_fps=30.78
+[2026-03-20 13:40:04] [Info] [screen_des_0] [handle] process_fps=30.78
+[2026-03-20 13:40:04] [Info] [file_src_0] [dispatch] process_fps=29.73
+[2026-03-20 13:40:04] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-20 13:40:04] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-20 13:40:05] [Info] [video_des_0] [handle] process_fps=29.47
+[2026-03-20 13:40:05] [Info] [file_src_0] current_fps=30.00 avg_fps=30.05 frames=613
+[2026-03-20 13:40:05] [Info] [yolo26_0] [handle] process_fps=29.67
+[2026-03-20 13:40:05] [Info] [osd_0] [handle] process_fps=29.67
+[2026-03-20 13:40:05] [Info] [screen_des_0] [handle] process_fps=30.27
+[2026-03-20 13:40:05] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-20 13:40:05] [Info] [yolo26_pre_0] [handle] process_fps=29.56
+[2026-03-20 13:40:05] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-20 13:40:06] [Info] [video_des_0] [handle] process_fps=30.51
+[2026-03-20 13:40:06] [Info] [file_src_0] current_fps=29.98 avg_fps=30.05 frames=644
+[2026-03-20 13:40:06] [Info] [osd_0] [handle] process_fps=29.67
+[2026-03-20 13:40:06] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-20 13:40:06] [Info] [screen_des_0] [handle] process_fps=29.76
+[2026-03-20 13:40:06] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-20 13:40:06] [Info] [yolo26_pre_0] [handle] process_fps=30.66
+[2026-03-20 13:40:06] [Info] [nanotrack_0] [handle] process_fps=29.87
+[2026-03-20 13:40:07] [Info] [video_des_0] [handle] process_fps=29.87
+[2026-03-20 13:40:07] [Info] [file_src_0] current_fps=30.02 avg_fps=30.04 frames=675
+[2026-03-20 13:40:07] [Info] [osd_0] [handle] process_fps=30.13
+[2026-03-20 13:40:07] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-20 13:40:07] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:07] [Info] [yolo26_0] [handle] process_fps=30.13
+[2026-03-20 13:40:07] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-20 13:40:07] [Info] [screen_des_0] [handle] process_fps=29.30
+[2026-03-20 13:40:07] [Info] [nanotrack_0] TRACKING started: bbox=[4.0, 449.0, 19.0, 13.0]
+[2026-03-20 13:40:07] [Info] [yolo26_pre_0] [handle] process_fps=29.44
+[2026-03-20 13:40:07] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:07] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:07] [Info] [nanotrack_0] TRACKING started: bbox=[57.0, 463.0, 17.0, 9.0]
+[2026-03-20 13:40:07] [Info] [nanotrack_0] [handle] process_fps=30.36
+[2026-03-20 13:40:08] [Info] [video_des_0] [handle] process_fps=29.91
+[2026-03-20 13:40:08] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=705
+[2026-03-20 13:40:08] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:08] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:08] [Info] [osd_0] [handle] process_fps=30.72
+[2026-03-20 13:40:08] [Info] [nanotrack_0] TRACKING started: bbox=[158.0, 464.0, 16.0, 6.0]
+[2026-03-20 13:40:08] [Info] [yolo26_0] [handle] process_fps=30.45
+[2026-03-20 13:40:08] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:08] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:08] [Info] [nanotrack_0] TRACKING started: bbox=[183.0, 458.0, 17.0, 6.0]
+[2026-03-20 13:40:08] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:08] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:08] [Info] [nanotrack_0] TRACKING started: bbox=[193.0, 452.0, 21.0, 10.0]
+[2026-03-20 13:40:08] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-20 13:40:08] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:08] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:08] [Info] [screen_des_0] [handle] process_fps=30.72
+[2026-03-20 13:40:08] [Info] [nanotrack_0] TRACKING started: bbox=[206.0, 453.0, 17.0, 6.0]
+[2026-03-20 13:40:08] [Info] [yolo26_pre_0] [handle] process_fps=30.24
+[2026-03-20 13:40:08] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:08] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:08] [Info] [nanotrack_0] TRACKING started: bbox=[240.0, 433.0, 20.0, 12.0]
+[2026-03-20 13:40:09] [Info] [nanotrack_0] [handle] process_fps=30.13
+[2026-03-20 13:40:09] [Info] [video_des_0] [handle] process_fps=30.48
+[2026-03-20 13:40:09] [Info] [file_src_0] current_fps=30.01 avg_fps=30.04 frames=736
+[2026-03-20 13:40:09] [Info] [osd_0] [handle] process_fps=29.61
+[2026-03-20 13:40:09] [Info] [yolo26_0] [handle] process_fps=29.59
+[2026-03-20 13:40:09] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=2700
+[2026-03-20 13:40:09] [Info] [nanotrack_0] Frame 2700, state=TRACKING, score=0.994
+[2026-03-20 13:40:09] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-20 13:40:09] [Info] [screen_des_0] [handle] process_fps=28.80
+[2026-03-20 13:40:09] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-20 13:40:09] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:09] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:10] [Info] [nanotrack_0] TRACKING started: bbox=[292.0, 305.0, 29.0, 14.0]
+[2026-03-20 13:40:10] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-20 13:40:10] [Info] [video_des_0] [handle] process_fps=30.24
+[2026-03-20 13:40:10] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=766
+[2026-03-20 13:40:10] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:10] [Info] [nanotrack_0] TRACKING started: bbox=[288.0, 238.0, 33.0, 18.0]
+[2026-03-20 13:40:10] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-20 13:40:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-20 13:40:10] [Info] [nanotrack_0] TRACKING started: bbox=[293.0, 223.0, 24.0, 18.0]
+[2026-03-20 13:40:10] [Info] [osd_0] [handle] process_fps=30.94
+[2026-03-20 13:40:10] [Info] [yolo26_0] [handle] process_fps=30.48
+[2026-03-20 13:40:10] [Info] [file_src_0] [dispatch] process_fps=30.13
+[2026-03-20 13:40:10] [Info] [screen_des_0] [handle] process_fps=30.25
+[2026-03-20 13:40:10] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-20 13:40:11] [Info] [nanotrack_0] [handle] process_fps=29.59
+[2026-03-20 13:40:11] [Info] [main] ESC detected from terminal, exiting...
+[2026-03-20 13:40:11] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=797
+[2026-03-20 13:40:11] [Info] [nanotrack_0] NanoTrack node destroyed
+[2026-03-20 13:40:11] [Info] [file_src_0] run done ok=1 frames=808 avg_fps=30.02

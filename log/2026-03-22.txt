@@ -1,0 +1,2516 @@
+[2026-03-22 14:00:59] [Info] [main] file=./video/test_83.mp4 sdl_video_driver=auto sdl_render_driver=auto yolo26_cfg=assets/configs/yolo26.json nanotrack_cfg=assets/configs/nanotrack.json sink=autovideosink
+[2026-03-22 14:00:59] [Info] [file_src_0] file=./video/test_83.mp4 cycle=1 pace=1 decode_only=1 nv12_output=1
+[2026-03-22 14:00:59] [Info] [] NanoTrack node initialized (state=SEARCHING, target_class=-1, selection_conf=0.50, exit_conf=0.30, iou_threshold=0.30, max_no_detect=30)
+[2026-03-22 14:00:59] [Info] [screen_des_0] [appsrc ! videoconvert ! videoscale ! textoverlay text=screen_des_0 halignment=left valignment=top font-desc='Sans,16' shaded-background=true ! timeoverlay halignment=right valignment=top font-desc='Sans,16' shaded-background=true ! queue ! fpsdisplaysink video-sink=UAV_Tracking sync=false]
+[2026-03-22 14:00:59] [Info] [video_des_0] [appsrc ! videoconvert ! video/x-raw,format=NV12 ! %s name=enc%d ! h264parse ! mp4mux ! filesink location='%s']
+[2026-03-22 14:00:59] [Info] [file_src_0] demux ready w=1920 h=1080 fps=30 codec=7
+[2026-03-22 14:00:59] [Info] [nanotrack_0] TRACKING started: bbox=[1602.0, 555.0, 30.0, 16.0]
+[2026-03-22 14:00:59] [Info] [screen_des_0] open screen writer success: [appsrc ! videoconvert ! queue ! autovideosink], fps=30.00, size=1280x720
+[2026-03-22 14:01:00] [Info] [yolo26_0] [handle] process_fps=18.70
+[2026-03-22 14:01:00] [Info] [yolo26_pre_0] [handle] process_fps=20.41
+[2026-03-22 14:01:00] [Info] [file_src_0] [dispatch] process_fps=21.36
+[2026-03-22 14:01:00] [Info] [nanotrack_0] [handle] process_fps=22.22
+[2026-03-22 14:01:00] [Info] [video_des_0] [handle] process_fps=22.93
+[2026-03-22 14:01:00] [Info] [osd_0] [handle] process_fps=23.65
+[2026-03-22 14:01:00] [Info] [screen_des_0] [handle] process_fps=7.87
+[2026-03-22 14:01:00] [Info] [file_src_0] current_fps=30.00 avg_fps=31.00 frames=31
+[2026-03-22 14:01:00] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:00] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:00] [Info] [nanotrack_0] TRACKING started: bbox=[1281.0, 502.0, 20.0, 11.0]
+[2026-03-22 14:01:00] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:00] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:00] [Info] [nanotrack_0] TRACKING started: bbox=[1243.0, 494.0, 31.0, 16.0]
+[2026-03-22 14:01:00] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:00] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:00] [Info] [nanotrack_0] TRACKING started: bbox=[1113.0, 472.0, 24.0, 13.0]
+[2026-03-22 14:01:00] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:00] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:00] [Info] [nanotrack_0] TRACKING started: bbox=[1078.0, 466.0, 24.0, 14.0]
+[2026-03-22 14:01:01] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:01] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:01] [Info] [nanotrack_0] TRACKING started: bbox=[1022.0, 456.0, 30.0, 14.0]
+[2026-03-22 14:01:01] [Info] [file_src_0] [dispatch] process_fps=29.67
+[2026-03-22 14:01:01] [Info] [yolo26_pre_0] [handle] process_fps=30.04
+[2026-03-22 14:01:01] [Info] [yolo26_0] [handle] process_fps=30.13
+[2026-03-22 14:01:01] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:01] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:01] [Info] [nanotrack_0] [handle] process_fps=31.13
+[2026-03-22 14:01:01] [Info] [osd_0] [handle] process_fps=31.00
+[2026-03-22 14:01:01] [Info] [video_des_0] [handle] process_fps=31.47
+[2026-03-22 14:01:01] [Info] [screen_des_0] [handle] process_fps=35.68
+[2026-03-22 14:01:01] [Info] [nanotrack_0] TRACKING started: bbox=[876.0, 426.0, 28.0, 18.0]
+[2026-03-22 14:01:01] [Info] [file_src_0] current_fps=29.77 avg_fps=30.38 frames=61
+[2026-03-22 14:01:01] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:01] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:01] [Info] [nanotrack_0] TRACKING started: bbox=[713.0, 410.0, 28.0, 19.0]
+[2026-03-22 14:01:02] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:01:02] [Info] [yolo26_pre_0] [handle] process_fps=30.72
+[2026-03-22 14:01:02] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-22 14:01:02] [Info] [screen_des_0] [handle] process_fps=29.53
+[2026-03-22 14:01:02] [Info] [nanotrack_0] [handle] process_fps=28.90
+[2026-03-22 14:01:02] [Info] [osd_0] [handle] process_fps=28.87
+[2026-03-22 14:01:02] [Info] [video_des_0] [handle] process_fps=28.46
+[2026-03-22 14:01:02] [Info] [file_src_0] current_fps=30.23 avg_fps=30.33 frames=92
+[2026-03-22 14:01:03] [Info] [file_src_0] [dispatch] process_fps=29.79
+[2026-03-22 14:01:03] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-22 14:01:03] [Info] [yolo26_0] [handle] process_fps=29.47
+[2026-03-22 14:01:03] [Info] [screen_des_0] [handle] process_fps=28.82
+[2026-03-22 14:01:03] [Info] [nanotrack_0] [handle] process_fps=30.53
+[2026-03-22 14:01:03] [Info] [osd_0] [handle] process_fps=30.56
+[2026-03-22 14:01:03] [Info] [video_des_0] [handle] process_fps=30.53
+[2026-03-22 14:01:03] [Info] [file_src_0] current_fps=30.01 avg_fps=30.25 frames=123
+[2026-03-22 14:01:04] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:01:04] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:01:04] [Info] [yolo26_0] [handle] process_fps=30.53
+[2026-03-22 14:01:04] [Info] [osd_0] [handle] process_fps=29.97
+[2026-03-22 14:01:04] [Info] [nanotrack_0] [handle] process_fps=30.57
+[2026-03-22 14:01:04] [Info] [video_des_0] [handle] process_fps=30.88
+[2026-03-22 14:01:04] [Info] [screen_des_0] [handle] process_fps=31.34
+[2026-03-22 14:01:04] [Info] [file_src_0] current_fps=30.00 avg_fps=30.20 frames=153
+[2026-03-22 14:01:05] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:01:05] [Info] [yolo26_pre_0] [handle] process_fps=29.79
+[2026-03-22 14:01:05] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:01:05] [Info] [nanotrack_0] [handle] process_fps=29.85
+[2026-03-22 14:01:05] [Info] [osd_0] [handle] process_fps=30.33
+[2026-03-22 14:01:05] [Info] [screen_des_0] [handle] process_fps=31.00
+[2026-03-22 14:01:05] [Info] [video_des_0] [handle] process_fps=29.21
+[2026-03-22 14:01:05] [Info] [file_src_0] current_fps=29.99 avg_fps=30.16 frames=183
+[2026-03-22 14:01:06] [Info] [file_src_0] [dispatch] process_fps=30.45
+[2026-03-22 14:01:06] [Info] [yolo26_pre_0] [handle] process_fps=30.27
+[2026-03-22 14:01:06] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:01:06] [Info] [nanotrack_0] [handle] process_fps=29.98
+[2026-03-22 14:01:06] [Info] [osd_0] [handle] process_fps=30.01
+[2026-03-22 14:01:06] [Info] [video_des_0] [handle] process_fps=30.66
+[2026-03-22 14:01:06] [Info] [screen_des_0] [handle] process_fps=28.71
+[2026-03-22 14:01:06] [Info] [file_src_0] current_fps=29.79 avg_fps=30.11 frames=213
+[2026-03-22 14:01:07] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:01:07] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:01:07] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-22 14:01:07] [Info] [nanotrack_0] [handle] process_fps=29.33
+[2026-03-22 14:01:07] [Info] [osd_0] [handle] process_fps=29.35
+[2026-03-22 14:01:07] [Info] [video_des_0] [handle] process_fps=29.30
+[2026-03-22 14:01:07] [Info] [screen_des_0] [handle] process_fps=31.53
+[2026-03-22 14:01:07] [Info] [file_src_0] current_fps=30.21 avg_fps=30.12 frames=244
+[2026-03-22 14:01:08] [Info] [file_src_0] [dispatch] process_fps=30.07
+[2026-03-22 14:01:08] [Info] [yolo26_pre_0] [handle] process_fps=30.10
+[2026-03-22 14:01:08] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:01:08] [Info] [nanotrack_0] [handle] process_fps=30.51
+[2026-03-22 14:01:08] [Info] [osd_0] [handle] process_fps=30.48
+[2026-03-22 14:01:08] [Info] [video_des_0] [handle] process_fps=29.18
+[2026-03-22 14:01:08] [Info] [screen_des_0] [handle] process_fps=27.80
+[2026-03-22 14:01:08] [Info] [file_src_0] current_fps=29.97 avg_fps=30.11 frames=275
+[2026-03-22 14:01:09] [Info] [file_src_0] [dispatch] process_fps=29.62
+[2026-03-22 14:01:09] [Info] [yolo26_pre_0] [handle] process_fps=29.79
+[2026-03-22 14:01:09] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=300
+[2026-03-22 14:01:09] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-22 14:01:09] [Info] [nanotrack_0] Frame 300, state=TRACKING, score=1.000
+[2026-03-22 14:01:09] [Info] [nanotrack_0] [handle] process_fps=29.53
+[2026-03-22 14:01:09] [Info] [osd_0] [handle] process_fps=29.50
+[2026-03-22 14:01:09] [Info] [video_des_0] [handle] process_fps=30.88
+[2026-03-22 14:01:09] [Info] [screen_des_0] [handle] process_fps=30.48
+[2026-03-22 14:01:09] [Info] [file_src_0] current_fps=30.03 avg_fps=30.10 frames=306
+[2026-03-22 14:01:10] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:01:10] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-22 14:01:10] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:01:10] [Info] [nanotrack_0] [handle] process_fps=30.51
+[2026-03-22 14:01:10] [Info] [osd_0] [handle] process_fps=30.63
+[2026-03-22 14:01:10] [Info] [video_des_0] [handle] process_fps=29.76
+[2026-03-22 14:01:10] [Info] [file_src_0] current_fps=30.00 avg_fps=30.09 frames=336
+[2026-03-22 14:01:10] [Info] [screen_des_0] [handle] process_fps=29.80
+[2026-03-22 14:01:11] [Info] [file_src_0] [dispatch] process_fps=30.60
+[2026-03-22 14:01:11] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-22 14:01:11] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-22 14:01:11] [Info] [nanotrack_0] [handle] process_fps=29.59
+[2026-03-22 14:01:11] [Info] [osd_0] [handle] process_fps=29.53
+[2026-03-22 14:01:11] [Info] [video_des_0] [handle] process_fps=30.36
+[2026-03-22 14:01:11] [Info] [file_src_0] current_fps=30.00 avg_fps=30.08 frames=366
+[2026-03-22 14:01:11] [Info] [screen_des_0] [handle] process_fps=30.86
+[2026-03-22 14:01:12] [Info] [file_src_0] [dispatch] process_fps=29.35
+[2026-03-22 14:01:12] [Info] [yolo26_pre_0] [handle] process_fps=29.56
+[2026-03-22 14:01:12] [Info] [yolo26_0] [handle] process_fps=30.91
+[2026-03-22 14:01:12] [Info] [nanotrack_0] [handle] process_fps=30.94
+[2026-03-22 14:01:12] [Info] [osd_0] [handle] process_fps=31.00
+[2026-03-22 14:01:12] [Info] [video_des_0] [handle] process_fps=30.97
+[2026-03-22 14:01:12] [Info] [file_src_0] current_fps=30.00 avg_fps=30.08 frames=396
+[2026-03-22 14:01:12] [Info] [screen_des_0] [handle] process_fps=30.48
+[2026-03-22 14:01:13] [Info] [file_src_0] [dispatch] process_fps=30.63
+[2026-03-22 14:01:13] [Info] [yolo26_pre_0] [handle] process_fps=30.54
+[2026-03-22 14:01:13] [Info] [nanotrack_0] [handle] process_fps=29.59
+[2026-03-22 14:01:13] [Info] [osd_0] [handle] process_fps=29.62
+[2026-03-22 14:01:13] [Info] [video_des_0] [handle] process_fps=29.24
+[2026-03-22 14:01:13] [Info] [yolo26_0] [handle] process_fps=29.25
+[2026-03-22 14:01:13] [Info] [file_src_0] current_fps=30.00 avg_fps=30.07 frames=427
+[2026-03-22 14:01:13] [Info] [screen_des_0] [handle] process_fps=29.33
+[2026-03-22 14:01:14] [Info] [file_src_0] [dispatch] process_fps=29.53
+[2026-03-22 14:01:14] [Info] [yolo26_pre_0] [handle] process_fps=29.41
+[2026-03-22 14:01:14] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-22 14:01:14] [Info] [yolo26_0] [handle] process_fps=29.44
+[2026-03-22 14:01:14] [Info] [nanotrack_0] [handle] process_fps=29.08
+[2026-03-22 14:01:14] [Info] [file_src_0] current_fps=30.00 avg_fps=30.07 frames=457
+[2026-03-22 14:01:14] [Info] [video_des_0] [handle] process_fps=29.33
+[2026-03-22 14:01:14] [Info] [screen_des_0] [handle] process_fps=29.35
+[2026-03-22 14:01:15] [Info] [file_src_0] [dispatch] process_fps=30.19
+[2026-03-22 14:01:15] [Info] [yolo26_pre_0] [handle] process_fps=30.30
+[2026-03-22 14:01:15] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-22 14:01:15] [Info] [osd_0] [handle] process_fps=29.16
+[2026-03-22 14:01:15] [Info] [video_des_0] [handle] process_fps=30.63
+[2026-03-22 14:01:15] [Info] [yolo26_0] [handle] process_fps=30.53
+[2026-03-22 14:01:15] [Info] [file_src_0] current_fps=30.01 avg_fps=30.06 frames=488
+[2026-03-22 14:01:15] [Info] [screen_des_0] [handle] process_fps=29.95
+[2026-03-22 14:01:16] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:01:16] [Info] [yolo26_pre_0] [handle] process_fps=30.01
+[2026-03-22 14:01:16] [Info] [file_src_0] current_fps=30.00 avg_fps=30.06 frames=518
+[2026-03-22 14:01:16] [Info] [nanotrack_0] [handle] process_fps=30.83
+[2026-03-22 14:01:16] [Info] [osd_0] [handle] process_fps=30.77
+[2026-03-22 14:01:16] [Info] [video_des_0] [handle] process_fps=30.21
+[2026-03-22 14:01:16] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-22 14:01:16] [Info] [screen_des_0] [handle] process_fps=30.89
+[2026-03-22 14:01:17] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-22 14:01:17] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:01:17] [Info] [file_src_0] current_fps=29.90 avg_fps=30.05 frames=548
+[2026-03-22 14:01:17] [Info] [nanotrack_0] [handle] process_fps=29.79
+[2026-03-22 14:01:17] [Info] [osd_0] [handle] process_fps=29.67
+[2026-03-22 14:01:17] [Info] [video_des_0] [handle] process_fps=29.67
+[2026-03-22 14:01:17] [Info] [yolo26_0] [handle] process_fps=29.53
+[2026-03-22 14:01:17] [Info] [screen_des_0] [handle] process_fps=29.82
+[2026-03-22 14:01:18] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:01:18] [Info] [yolo26_pre_0] [handle] process_fps=30.60
+[2026-03-22 14:01:18] [Info] [nanotrack_0] [handle] process_fps=30.78
+[2026-03-22 14:01:18] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-22 14:01:18] [Info] [file_src_0] current_fps=30.10 avg_fps=30.05 frames=579
+[2026-03-22 14:01:18] [Info] [video_des_0] [handle] process_fps=30.97
+[2026-03-22 14:01:18] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-22 14:01:19] [Info] [screen_des_0] [handle] process_fps=29.82
+[2026-03-22 14:01:19] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=600
+[2026-03-22 14:01:19] [Info] [file_src_0] [dispatch] process_fps=29.52
+[2026-03-22 14:01:19] [Info] [yolo26_pre_0] [handle] process_fps=29.41
+[2026-03-22 14:01:19] [Info] [nanotrack_0] Frame 600, state=TRACKING, score=1.000
+[2026-03-22 14:01:19] [Info] [nanotrack_0] [handle] process_fps=28.49
+[2026-03-22 14:01:19] [Info] [file_src_0] current_fps=29.87 avg_fps=30.04 frames=609
+[2026-03-22 14:01:19] [Info] [osd_0] [handle] process_fps=28.60
+[2026-03-22 14:01:19] [Info] [video_des_0] [handle] process_fps=28.54
+[2026-03-22 14:01:19] [Info] [yolo26_0] [handle] process_fps=29.93
+[2026-03-22 14:01:20] [Info] [screen_des_0] [handle] process_fps=29.81
+[2026-03-22 14:01:20] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-22 14:01:20] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:01:20] [Info] [file_src_0] current_fps=30.13 avg_fps=30.05 frames=640
+[2026-03-22 14:01:20] [Info] [nanotrack_0] [handle] process_fps=30.53
+[2026-03-22 14:01:20] [Info] [osd_0] [handle] process_fps=30.33
+[2026-03-22 14:01:20] [Info] [video_des_0] [handle] process_fps=29.93
+[2026-03-22 14:01:20] [Info] [yolo26_0] [handle] process_fps=30.42
+[2026-03-22 14:01:21] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-22 14:01:21] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:01:21] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:01:21] [Info] [nanotrack_0] [handle] process_fps=30.97
+[2026-03-22 14:01:21] [Info] [osd_0] [handle] process_fps=31.00
+[2026-03-22 14:01:21] [Info] [file_src_0] current_fps=29.89 avg_fps=30.04 frames=671
+[2026-03-22 14:01:21] [Info] [video_des_0] [handle] process_fps=30.19
+[2026-03-22 14:01:21] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:01:22] [Info] [screen_des_0] [handle] process_fps=30.48
+[2026-03-22 14:01:22] [Info] [file_src_0] [dispatch] process_fps=29.24
+[2026-03-22 14:01:22] [Info] [yolo26_pre_0] [handle] process_fps=29.24
+[2026-03-22 14:01:22] [Info] [nanotrack_0] [handle] process_fps=28.80
+[2026-03-22 14:01:22] [Info] [osd_0] [handle] process_fps=29.00
+[2026-03-22 14:01:22] [Info] [file_src_0] current_fps=30.11 avg_fps=30.04 frames=702
+[2026-03-22 14:01:22] [Info] [video_des_0] [handle] process_fps=29.33
+[2026-03-22 14:01:22] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-22 14:01:23] [Info] [screen_des_0] [handle] process_fps=28.91
+[2026-03-22 14:01:23] [Info] [file_src_0] [dispatch] process_fps=30.66
+[2026-03-22 14:01:23] [Info] [yolo26_pre_0] [handle] process_fps=30.51
+[2026-03-22 14:01:23] [Info] [nanotrack_0] [handle] process_fps=30.82
+[2026-03-22 14:01:23] [Info] [osd_0] [handle] process_fps=30.72
+[2026-03-22 14:01:23] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=733
+[2026-03-22 14:01:23] [Info] [video_des_0] [handle] process_fps=31.71
+[2026-03-22 14:01:24] [Info] [yolo26_0] [handle] process_fps=29.60
+[2026-03-22 14:01:24] [Info] [screen_des_0] [handle] process_fps=31.75
+[2026-03-22 14:01:24] [Info] [file_src_0] [dispatch] process_fps=30.04
+[2026-03-22 14:01:24] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-22 14:01:24] [Info] [nanotrack_0] [handle] process_fps=29.81
+[2026-03-22 14:01:24] [Info] [osd_0] [handle] process_fps=29.78
+[2026-03-22 14:01:24] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=763
+[2026-03-22 14:01:24] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-22 14:01:25] [Info] [yolo26_0] [handle] process_fps=30.65
+[2026-03-22 14:01:25] [Info] [screen_des_0] [handle] process_fps=30.45
+[2026-03-22 14:01:25] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:01:25] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-22 14:01:25] [Info] [nanotrack_0] [handle] process_fps=29.79
+[2026-03-22 14:01:25] [Info] [osd_0] [handle] process_fps=29.79
+[2026-03-22 14:01:25] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=794
+[2026-03-22 14:01:25] [Info] [video_des_0] [handle] process_fps=29.50
+[2026-03-22 14:01:26] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:26] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:26] [Info] [yolo26_0] [handle] process_fps=29.79
+[2026-03-22 14:01:26] [Info] [nanotrack_0] TRACKING started: bbox=[616.0, 513.0, 27.0, 9.0]
+[2026-03-22 14:01:26] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:26] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:26] [Info] [screen_des_0] [handle] process_fps=29.44
+[2026-03-22 14:01:26] [Info] [nanotrack_0] TRACKING started: bbox=[608.0, 501.0, 27.0, 11.0]
+[2026-03-22 14:01:26] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:26] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:26] [Info] [nanotrack_0] TRACKING started: bbox=[600.0, 486.0, 25.0, 8.0]
+[2026-03-22 14:01:26] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:26] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:26] [Info] [nanotrack_0] TRACKING started: bbox=[593.0, 475.0, 25.0, 7.0]
+[2026-03-22 14:01:26] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:26] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:26] [Info] [nanotrack_0] TRACKING started: bbox=[574.0, 442.0, 25.0, 10.0]
+[2026-03-22 14:01:26] [Info] [file_src_0] [dispatch] process_fps=29.76
+[2026-03-22 14:01:26] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:01:26] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:26] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:26] [Info] [nanotrack_0] TRACKING started: bbox=[543.0, 391.0, 23.0, 7.0]
+[2026-03-22 14:01:26] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:01:26] [Info] [osd_0] [handle] process_fps=29.99
+[2026-03-22 14:01:26] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=825
+[2026-03-22 14:01:26] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:26] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:26] [Info] [video_des_0] [handle] process_fps=30.78
+[2026-03-22 14:01:26] [Info] [nanotrack_0] TRACKING started: bbox=[532.0, 376.0, 25.0, 8.0]
+[2026-03-22 14:01:27] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:27] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:27] [Info] [yolo26_0] [handle] process_fps=29.47
+[2026-03-22 14:01:27] [Info] [nanotrack_0] TRACKING started: bbox=[517.0, 352.0, 30.0, 11.0]
+[2026-03-22 14:01:27] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:27] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:27] [Info] [screen_des_0] [handle] process_fps=28.91
+[2026-03-22 14:01:27] [Info] [nanotrack_0] TRACKING started: bbox=[505.0, 337.0, 32.0, 10.0]
+[2026-03-22 14:01:27] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:27] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:27] [Info] [nanotrack_0] TRACKING started: bbox=[493.0, 314.0, 26.0, 9.0]
+[2026-03-22 14:01:27] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:27] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:27] [Info] [nanotrack_0] TRACKING started: bbox=[485.0, 298.0, 21.0, 7.0]
+[2026-03-22 14:01:27] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:27] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:27] [Info] [nanotrack_0] TRACKING started: bbox=[467.0, 272.0, 24.0, 7.0]
+[2026-03-22 14:01:27] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:27] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:27] [Info] [nanotrack_0] TRACKING started: bbox=[452.0, 252.0, 33.0, 10.0]
+[2026-03-22 14:01:27] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:01:27] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:01:27] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:27] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:27] [Info] [nanotrack_0] TRACKING started: bbox=[436.0, 222.0, 30.0, 14.0]
+[2026-03-22 14:01:27] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:27] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:27] [Info] [nanotrack_0] TRACKING started: bbox=[416.0, 186.0, 28.0, 18.0]
+[2026-03-22 14:01:27] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:27] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:27] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=855
+[2026-03-22 14:01:27] [Info] [nanotrack_0] [handle] process_fps=31.04
+[2026-03-22 14:01:27] [Info] [video_des_0] [handle] process_fps=29.88
+[2026-03-22 14:01:27] [Info] [osd_0] [handle] process_fps=31.04
+[2026-03-22 14:01:28] [Info] [nanotrack_0] TRACKING started: bbox=[389.0, 136.0, 31.0, 20.0]
+[2026-03-22 14:01:28] [Info] [yolo26_0] [handle] process_fps=30.42
+[2026-03-22 14:01:28] [Info] [screen_des_0] [handle] process_fps=31.40
+[2026-03-22 14:01:28] [Info] [file_src_0] [dispatch] process_fps=30.60
+[2026-03-22 14:01:28] [Info] [yolo26_pre_0] [handle] process_fps=30.54
+[2026-03-22 14:01:28] [Info] [video_des_0] [handle] process_fps=29.91
+[2026-03-22 14:01:28] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=886
+[2026-03-22 14:01:28] [Info] [nanotrack_0] [handle] process_fps=29.04
+[2026-03-22 14:01:28] [Info] [osd_0] [handle] process_fps=28.99
+[2026-03-22 14:01:29] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:01:29] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:29] [Info] [yolo26_0] [handle] process_fps=30.00
+[2026-03-22 14:01:29] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:01:29] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=900
+[2026-03-22 14:01:29] [Info] [nanotrack_0] Frame 900, state=SEARCHING, score=0.000
+[2026-03-22 14:01:29] [Info] [file_src_0] [dispatch] process_fps=29.27
+[2026-03-22 14:01:29] [Info] [yolo26_pre_0] [handle] process_fps=29.38
+[2026-03-22 14:01:29] [Info] [video_des_0] [handle] process_fps=30.39
+[2026-03-22 14:01:30] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=917
+[2026-03-22 14:01:30] [Info] [nanotrack_0] [handle] process_fps=30.92
+[2026-03-22 14:01:30] [Info] [osd_0] [handle] process_fps=31.01
+[2026-03-22 14:01:30] [Info] [screen_des_0] [handle] process_fps=28.83
+[2026-03-22 14:01:30] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-22 14:01:30] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:01:30] [Info] [file_src_0] [dispatch] process_fps=30.27
+[2026-03-22 14:01:30] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-22 14:01:31] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=947
+[2026-03-22 14:01:31] [Info] [nanotrack_0] [handle] process_fps=30.02
+[2026-03-22 14:01:31] [Info] [osd_0] [handle] process_fps=30.05
+[2026-03-22 14:01:31] [Info] [screen_des_0] [handle] process_fps=30.91
+[2026-03-22 14:01:31] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-22 14:01:31] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:01:31] [Info] [yolo26_pre_0] [handle] process_fps=30.10
+[2026-03-22 14:01:31] [Info] [video_des_0] [handle] process_fps=30.91
+[2026-03-22 14:01:32] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=977
+[2026-03-22 14:01:32] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:01:32] [Info] [osd_0] [handle] process_fps=29.82
+[2026-03-22 14:01:32] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:01:32] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-22 14:01:32] [Info] [file_src_0] [dispatch] process_fps=30.60
+[2026-03-22 14:01:32] [Info] [yolo26_pre_0] [handle] process_fps=30.78
+[2026-03-22 14:01:33] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1008
+[2026-03-22 14:01:33] [Info] [video_des_0] [handle] process_fps=29.58
+[2026-03-22 14:01:33] [Info] [nanotrack_0] [handle] process_fps=30.02
+[2026-03-22 14:01:33] [Info] [osd_0] [handle] process_fps=30.08
+[2026-03-22 14:01:33] [Info] [screen_des_0] [handle] process_fps=29.38
+[2026-03-22 14:01:33] [Info] [yolo26_0] [handle] process_fps=30.59
+[2026-03-22 14:01:33] [Info] [file_src_0] [dispatch] process_fps=29.47
+[2026-03-22 14:01:33] [Info] [yolo26_pre_0] [handle] process_fps=29.38
+[2026-03-22 14:01:34] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1039
+[2026-03-22 14:01:34] [Info] [video_des_0] [handle] process_fps=28.93
+[2026-03-22 14:01:34] [Info] [osd_0] [handle] process_fps=29.97
+[2026-03-22 14:01:34] [Info] [nanotrack_0] [handle] process_fps=29.93
+[2026-03-22 14:01:34] [Info] [screen_des_0] [handle] process_fps=30.91
+[2026-03-22 14:01:34] [Info] [yolo26_0] [handle] process_fps=29.79
+[2026-03-22 14:01:34] [Info] [file_src_0] [dispatch] process_fps=29.75
+[2026-03-22 14:01:34] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-22 14:01:35] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1070
+[2026-03-22 14:01:35] [Info] [video_des_0] [handle] process_fps=31.65
+[2026-03-22 14:01:35] [Info] [osd_0] [handle] process_fps=30.48
+[2026-03-22 14:01:35] [Info] [nanotrack_0] [handle] process_fps=30.30
+[2026-03-22 14:01:35] [Info] [screen_des_0] [handle] process_fps=28.93
+[2026-03-22 14:01:35] [Info] [yolo26_0] [handle] process_fps=29.33
+[2026-03-22 14:01:35] [Info] [file_src_0] [dispatch] process_fps=30.75
+[2026-03-22 14:01:35] [Info] [yolo26_pre_0] [handle] process_fps=30.82
+[2026-03-22 14:01:36] [Info] [file_src_0] current_fps=29.99 avg_fps=30.03 frames=1100
+[2026-03-22 14:01:36] [Info] [video_des_0] [handle] process_fps=29.13
+[2026-03-22 14:01:36] [Info] [osd_0] [handle] process_fps=29.70
+[2026-03-22 14:01:36] [Info] [screen_des_0] [handle] process_fps=29.70
+[2026-03-22 14:01:36] [Info] [nanotrack_0] [handle] process_fps=30.42
+[2026-03-22 14:01:36] [Info] [yolo26_0] [handle] process_fps=30.65
+[2026-03-22 14:01:36] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:01:36] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:01:37] [Info] [file_src_0] current_fps=30.01 avg_fps=30.03 frames=1131
+[2026-03-22 14:01:37] [Info] [video_des_0] [handle] process_fps=31.00
+[2026-03-22 14:01:37] [Info] [osd_0] [handle] process_fps=29.70
+[2026-03-22 14:01:37] [Info] [screen_des_0] [handle] process_fps=31.98
+[2026-03-22 14:01:37] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-22 14:01:37] [Info] [yolo26_0] [handle] process_fps=30.00
+[2026-03-22 14:01:37] [Info] [file_src_0] [dispatch] process_fps=29.64
+[2026-03-22 14:01:37] [Info] [yolo26_pre_0] [handle] process_fps=29.73
+[2026-03-22 14:01:38] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1162
+[2026-03-22 14:01:38] [Info] [video_des_0] [handle] process_fps=29.87
+[2026-03-22 14:01:38] [Info] [osd_0] [handle] process_fps=30.42
+[2026-03-22 14:01:38] [Info] [screen_des_0] [handle] process_fps=28.01
+[2026-03-22 14:01:38] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:01:38] [Info] [nanotrack_0] [handle] process_fps=29.77
+[2026-03-22 14:01:38] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-22 14:01:38] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:01:39] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1192
+[2026-03-22 14:01:39] [Info] [video_des_0] [handle] process_fps=29.67
+[2026-03-22 14:01:39] [Info] [osd_0] [handle] process_fps=29.77
+[2026-03-22 14:01:39] [Info] [screen_des_0] [handle] process_fps=31.97
+[2026-03-22 14:01:39] [Info] [yolo26_0] [handle] process_fps=29.64
+[2026-03-22 14:01:39] [Info] [nanotrack_0] [handle] process_fps=29.70
+[2026-03-22 14:01:39] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=1200
+[2026-03-22 14:01:39] [Info] [nanotrack_0] Frame 1200, state=SEARCHING, score=0.000
+[2026-03-22 14:01:39] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:01:39] [Info] [yolo26_pre_0] [handle] process_fps=29.85
+[2026-03-22 14:01:40] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1223
+[2026-03-22 14:01:40] [Info] [video_des_0] [handle] process_fps=29.73
+[2026-03-22 14:01:40] [Info] [osd_0] [handle] process_fps=30.00
+[2026-03-22 14:01:40] [Info] [screen_des_0] [handle] process_fps=28.43
+[2026-03-22 14:01:40] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-22 14:01:40] [Info] [nanotrack_0] [handle] process_fps=30.27
+[2026-03-22 14:01:40] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:01:40] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-22 14:01:41] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1254
+[2026-03-22 14:01:41] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-22 14:01:41] [Info] [osd_0] [handle] process_fps=29.99
+[2026-03-22 14:01:41] [Info] [screen_des_0] [handle] process_fps=30.75
+[2026-03-22 14:01:41] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-22 14:01:41] [Info] [nanotrack_0] [handle] process_fps=30.22
+[2026-03-22 14:01:41] [Info] [file_src_0] [dispatch] process_fps=30.19
+[2026-03-22 14:01:41] [Info] [yolo26_pre_0] [handle] process_fps=30.24
+[2026-03-22 14:01:42] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1284
+[2026-03-22 14:01:42] [Info] [video_des_0] [handle] process_fps=30.13
+[2026-03-22 14:01:42] [Info] [screen_des_0] [handle] process_fps=30.54
+[2026-03-22 14:01:42] [Info] [osd_0] [handle] process_fps=30.19
+[2026-03-22 14:01:42] [Info] [yolo26_0] [handle] process_fps=29.59
+[2026-03-22 14:01:42] [Info] [nanotrack_0] [handle] process_fps=29.59
+[2026-03-22 14:01:42] [Info] [file_src_0] [dispatch] process_fps=29.70
+[2026-03-22 14:01:42] [Info] [yolo26_pre_0] [handle] process_fps=29.59
+[2026-03-22 14:01:43] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1315
+[2026-03-22 14:01:43] [Info] [video_des_0] [handle] process_fps=30.25
+[2026-03-22 14:01:43] [Info] [screen_des_0] [handle] process_fps=28.91
+[2026-03-22 14:01:43] [Info] [osd_0] [handle] process_fps=31.00
+[2026-03-22 14:01:43] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-22 14:01:43] [Info] [nanotrack_0] TRACKING started: bbox=[1006.0, 26.0, 42.0, 20.0]
+[2026-03-22 14:01:43] [Info] [nanotrack_0] [handle] process_fps=29.47
+[2026-03-22 14:01:43] [Info] [file_src_0] [dispatch] process_fps=29.82
+[2026-03-22 14:01:43] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:01:44] [Info] [file_src_0] current_fps=29.88 avg_fps=30.02 frames=1345
+[2026-03-22 14:01:44] [Info] [video_des_0] [handle] process_fps=29.47
+[2026-03-22 14:01:44] [Info] [screen_des_0] [handle] process_fps=30.75
+[2026-03-22 14:01:44] [Info] [osd_0] [handle] process_fps=28.57
+[2026-03-22 14:01:44] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:01:44] [Info] [yolo26_0] [handle] process_fps=30.53
+[2026-03-22 14:01:44] [Info] [file_src_0] [dispatch] process_fps=29.87
+[2026-03-22 14:01:44] [Info] [yolo26_pre_0] [handle] process_fps=30.04
+[2026-03-22 14:01:45] [Info] [file_src_0] current_fps=30.11 avg_fps=30.02 frames=1376
+[2026-03-22 14:01:45] [Info] [video_des_0] [handle] process_fps=29.97
+[2026-03-22 14:01:45] [Info] [screen_des_0] [handle] process_fps=28.77
+[2026-03-22 14:01:45] [Info] [osd_0] [handle] process_fps=29.76
+[2026-03-22 14:01:45] [Info] [nanotrack_0] [handle] process_fps=30.80
+[2026-03-22 14:01:45] [Info] [yolo26_0] [handle] process_fps=29.77
+[2026-03-22 14:01:45] [Info] [file_src_0] [dispatch] process_fps=30.63
+[2026-03-22 14:01:45] [Info] [yolo26_pre_0] [handle] process_fps=30.51
+[2026-03-22 14:01:46] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1406
+[2026-03-22 14:01:46] [Info] [video_des_0] [handle] process_fps=30.75
+[2026-03-22 14:01:46] [Info] [screen_des_0] [handle] process_fps=31.78
+[2026-03-22 14:01:46] [Info] [osd_0] [handle] process_fps=30.51
+[2026-03-22 14:01:46] [Info] [nanotrack_0] [handle] process_fps=30.78
+[2026-03-22 14:01:46] [Info] [yolo26_0] [handle] process_fps=30.13
+[2026-03-22 14:01:46] [Info] [file_src_0] [dispatch] process_fps=29.41
+[2026-03-22 14:01:46] [Info] [yolo26_pre_0] [handle] process_fps=29.52
+[2026-03-22 14:01:47] [Info] [file_src_0] current_fps=29.49 avg_fps=30.01 frames=1437
+[2026-03-22 14:01:47] [Info] [video_des_0] [handle] process_fps=28.91
+[2026-03-22 14:01:47] [Info] [screen_des_0] [handle] process_fps=29.64
+[2026-03-22 14:01:47] [Info] [osd_0] [handle] process_fps=29.24
+[2026-03-22 14:01:47] [Info] [nanotrack_0] [handle] process_fps=28.77
+[2026-03-22 14:01:47] [Info] [yolo26_0] [handle] process_fps=29.67
+[2026-03-22 14:01:47] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-22 14:01:48] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-22 14:01:48] [Info] [file_src_0] current_fps=30.53 avg_fps=30.02 frames=1468
+[2026-03-22 14:01:48] [Info] [video_des_0] [handle] process_fps=29.77
+[2026-03-22 14:01:48] [Info] [screen_des_0] [handle] process_fps=28.49
+[2026-03-22 14:01:48] [Info] [osd_0] [handle] process_fps=30.75
+[2026-03-22 14:01:48] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-22 14:01:48] [Info] [yolo26_0] [handle] process_fps=30.56
+[2026-03-22 14:01:49] [Info] [file_src_0] [dispatch] process_fps=29.95
+[2026-03-22 14:01:49] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:01:49] [Info] [file_src_0] current_fps=29.99 avg_fps=30.02 frames=1498
+[2026-03-22 14:01:49] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=1500
+[2026-03-22 14:01:49] [Info] [video_des_0] [handle] process_fps=29.38
+[2026-03-22 14:01:49] [Info] [nanotrack_0] Frame 1500, state=TRACKING, score=1.000
+[2026-03-22 14:01:49] [Info] [screen_des_0] [handle] process_fps=29.88
+[2026-03-22 14:01:49] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-22 14:01:49] [Info] [nanotrack_0] [handle] process_fps=30.13
+[2026-03-22 14:01:49] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:01:50] [Info] [file_src_0] [dispatch] process_fps=29.98
+[2026-03-22 14:01:50] [Info] [yolo26_pre_0] [handle] process_fps=29.81
+[2026-03-22 14:01:50] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1529
+[2026-03-22 14:01:50] [Info] [video_des_0] [handle] process_fps=30.36
+[2026-03-22 14:01:50] [Info] [screen_des_0] [handle] process_fps=31.81
+[2026-03-22 14:01:50] [Info] [osd_0] [handle] process_fps=29.56
+[2026-03-22 14:01:50] [Info] [nanotrack_0] [handle] process_fps=30.51
+[2026-03-22 14:01:50] [Info] [yolo26_0] [handle] process_fps=29.79
+[2026-03-22 14:01:51] [Info] [file_src_0] [dispatch] process_fps=29.73
+[2026-03-22 14:01:51] [Info] [yolo26_pre_0] [handle] process_fps=29.82
+[2026-03-22 14:01:51] [Info] [file_src_0] current_fps=30.01 avg_fps=30.02 frames=1560
+[2026-03-22 14:01:51] [Info] [video_des_0] [handle] process_fps=30.75
+[2026-03-22 14:01:51] [Info] [screen_des_0] [handle] process_fps=29.59
+[2026-03-22 14:01:51] [Info] [osd_0] [handle] process_fps=29.81
+[2026-03-22 14:01:51] [Info] [nanotrack_0] [handle] process_fps=29.38
+[2026-03-22 14:01:51] [Info] [yolo26_0] [handle] process_fps=29.56
+[2026-03-22 14:01:52] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-22 14:01:52] [Info] [yolo26_pre_0] [handle] process_fps=30.54
+[2026-03-22 14:01:52] [Info] [file_src_0] current_fps=29.96 avg_fps=30.02 frames=1590
+[2026-03-22 14:01:52] [Info] [video_des_0] [handle] process_fps=30.72
+[2026-03-22 14:01:52] [Info] [screen_des_0] [handle] process_fps=29.59
+[2026-03-22 14:01:52] [Info] [osd_0] [handle] process_fps=30.92
+[2026-03-22 14:01:52] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-22 14:01:52] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-22 14:01:53] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-22 14:01:53] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-22 14:01:53] [Info] [file_src_0] current_fps=30.04 avg_fps=30.02 frames=1621
+[2026-03-22 14:01:53] [Info] [video_des_0] [handle] process_fps=29.33
+[2026-03-22 14:01:53] [Info] [screen_des_0] [handle] process_fps=29.53
+[2026-03-22 14:01:53] [Info] [osd_0] [handle] process_fps=29.73
+[2026-03-22 14:01:53] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-22 14:01:53] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-22 14:01:54] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-22 14:01:54] [Info] [yolo26_pre_0] [handle] process_fps=30.21
+[2026-03-22 14:01:54] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1652
+[2026-03-22 14:01:54] [Info] [video_des_0] [handle] process_fps=29.67
+[2026-03-22 14:01:54] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-22 14:01:54] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:01:54] [Info] [nanotrack_0] [handle] process_fps=30.42
+[2026-03-22 14:01:55] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-22 14:01:55] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-22 14:01:55] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:01:55] [Info] [file_src_0] current_fps=29.99 avg_fps=30.02 frames=1682
+[2026-03-22 14:01:55] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:55] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:55] [Info] [nanotrack_0] TRACKING started: bbox=[1057.0, 270.0, 22.0, 12.0]
+[2026-03-22 14:01:55] [Info] [video_des_0] [handle] process_fps=29.62
+[2026-03-22 14:01:55] [Info] [screen_des_0] [handle] process_fps=28.96
+[2026-03-22 14:01:55] [Info] [osd_0] [handle] process_fps=30.02
+[2026-03-22 14:01:55] [Info] [nanotrack_0] [handle] process_fps=30.42
+[2026-03-22 14:01:56] [Info] [yolo26_0] [handle] process_fps=29.99
+[2026-03-22 14:01:56] [Info] [file_src_0] [dispatch] process_fps=29.88
+[2026-03-22 14:01:56] [Info] [yolo26_pre_0] [handle] process_fps=29.56
+[2026-03-22 14:01:56] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1713
+[2026-03-22 14:01:56] [Info] [video_des_0] [handle] process_fps=31.13
+[2026-03-22 14:01:56] [Info] [screen_des_0] [handle] process_fps=30.83
+[2026-03-22 14:01:56] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-22 14:01:56] [Info] [nanotrack_0] [handle] process_fps=29.70
+[2026-03-22 14:01:57] [Info] [yolo26_0] [handle] process_fps=30.36
+[2026-03-22 14:01:57] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:01:57] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:01:57] [Info] [file_src_0] current_fps=30.01 avg_fps=30.02 frames=1744
+[2026-03-22 14:01:57] [Info] [video_des_0] [handle] process_fps=29.99
+[2026-03-22 14:01:57] [Info] [screen_des_0] [handle] process_fps=29.88
+[2026-03-22 14:01:57] [Info] [osd_0] [handle] process_fps=29.38
+[2026-03-22 14:01:57] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:01:58] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-22 14:01:58] [Info] [file_src_0] [dispatch] process_fps=30.30
+[2026-03-22 14:01:58] [Info] [yolo26_pre_0] [handle] process_fps=30.13
+[2026-03-22 14:01:58] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1775
+[2026-03-22 14:01:58] [Info] [video_des_0] [handle] process_fps=30.42
+[2026-03-22 14:01:58] [Info] [screen_des_0] [handle] process_fps=30.39
+[2026-03-22 14:01:58] [Info] [osd_0] [handle] process_fps=29.55
+[2026-03-22 14:01:58] [Info] [nanotrack_0] [handle] process_fps=30.54
+[2026-03-22 14:01:59] [Info] [yolo26_0] [handle] process_fps=29.97
+[2026-03-22 14:01:59] [Info] [file_src_0] [dispatch] process_fps=29.38
+[2026-03-22 14:01:59] [Info] [yolo26_pre_0] [handle] process_fps=29.41
+[2026-03-22 14:01:59] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:59] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:59] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=1800
+[2026-03-22 14:01:59] [Info] [nanotrack_0] TRACKING started: bbox=[1142.0, 687.0, 18.0, 8.0]
+[2026-03-22 14:01:59] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:01:59] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:01:59] [Info] [nanotrack_0] TRACKING started: bbox=[1143.0, 698.0, 19.0, 6.0]
+[2026-03-22 14:01:59] [Info] [nanotrack_0] Frame 1800, state=TRACKING, score=1.000
+[2026-03-22 14:01:59] [Info] [file_src_0] current_fps=29.93 avg_fps=30.02 frames=1805
+[2026-03-22 14:01:59] [Info] [screen_des_0] [handle] process_fps=29.94
+[2026-03-22 14:01:59] [Info] [video_des_0] [handle] process_fps=29.25
+[2026-03-22 14:01:59] [Info] [osd_0] [handle] process_fps=30.54
+[2026-03-22 14:01:59] [Info] [nanotrack_0] [handle] process_fps=29.50
+[2026-03-22 14:02:00] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-22 14:02:00] [Info] [yolo26_0] [handle] process_fps=30.08
+[2026-03-22 14:02:00] [Info] [yolo26_pre_0] [handle] process_fps=30.63
+[2026-03-22 14:02:00] [Info] [file_src_0] current_fps=30.06 avg_fps=30.02 frames=1836
+[2026-03-22 14:02:00] [Info] [screen_des_0] [handle] process_fps=29.36
+[2026-03-22 14:02:00] [Info] [video_des_0] [handle] process_fps=29.99
+[2026-03-22 14:02:00] [Info] [osd_0] [handle] process_fps=30.13
+[2026-03-22 14:02:00] [Info] [nanotrack_0] [handle] process_fps=31.10
+[2026-03-22 14:02:01] [Info] [file_src_0] [dispatch] process_fps=30.24
+[2026-03-22 14:02:01] [Info] [yolo26_pre_0] [handle] process_fps=30.13
+[2026-03-22 14:02:01] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-22 14:02:01] [Info] [file_src_0] current_fps=30.01 avg_fps=30.02 frames=1867
+[2026-03-22 14:02:01] [Info] [screen_des_0] [handle] process_fps=31.34
+[2026-03-22 14:02:01] [Info] [video_des_0] [handle] process_fps=31.13
+[2026-03-22 14:02:01] [Info] [osd_0] [handle] process_fps=30.97
+[2026-03-22 14:02:01] [Info] [nanotrack_0] [handle] process_fps=29.13
+[2026-03-22 14:02:02] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:02:02] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:02:02] [Info] [yolo26_0] [handle] process_fps=29.82
+[2026-03-22 14:02:02] [Info] [file_src_0] current_fps=29.99 avg_fps=30.02 frames=1898
+[2026-03-22 14:02:02] [Info] [screen_des_0] [handle] process_fps=29.87
+[2026-03-22 14:02:02] [Info] [osd_0] [handle] process_fps=29.41
+[2026-03-22 14:02:02] [Info] [video_des_0] [handle] process_fps=28.79
+[2026-03-22 14:02:02] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-22 14:02:03] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:02:03] [Info] [yolo26_pre_0] [handle] process_fps=29.78
+[2026-03-22 14:02:03] [Info] [yolo26_0] [handle] process_fps=29.99
+[2026-03-22 14:02:03] [Info] [file_src_0] current_fps=29.98 avg_fps=30.02 frames=1929
+[2026-03-22 14:02:03] [Info] [screen_des_0] [handle] process_fps=29.53
+[2026-03-22 14:02:03] [Info] [osd_0] [handle] process_fps=29.73
+[2026-03-22 14:02:03] [Info] [video_des_0] [handle] process_fps=29.97
+[2026-03-22 14:02:03] [Info] [nanotrack_0] [handle] process_fps=30.60
+[2026-03-22 14:02:04] [Info] [file_src_0] [dispatch] process_fps=29.89
+[2026-03-22 14:02:04] [Info] [yolo26_pre_0] [handle] process_fps=29.95
+[2026-03-22 14:02:04] [Info] [yolo26_0] [handle] process_fps=29.77
+[2026-03-22 14:02:04] [Info] [file_src_0] current_fps=30.01 avg_fps=30.02 frames=1960
+[2026-03-22 14:02:04] [Info] [screen_des_0] [handle] process_fps=30.66
+[2026-03-22 14:02:04] [Info] [osd_0] [handle] process_fps=30.36
+[2026-03-22 14:02:04] [Info] [video_des_0] [handle] process_fps=31.47
+[2026-03-22 14:02:05] [Info] [nanotrack_0] [handle] process_fps=29.72
+[2026-03-22 14:02:05] [Info] [file_src_0] [dispatch] process_fps=30.01
+[2026-03-22 14:02:05] [Info] [yolo26_pre_0] [handle] process_fps=30.04
+[2026-03-22 14:02:05] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-22 14:02:05] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:02:05] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:05] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1991
+[2026-03-22 14:02:05] [Info] [screen_des_0] [handle] process_fps=30.54
+[2026-03-22 14:02:05] [Info] [osd_0] [handle] process_fps=30.91
+[2026-03-22 14:02:05] [Info] [video_des_0] [handle] process_fps=29.97
+[2026-03-22 14:02:06] [Info] [nanotrack_0] [handle] process_fps=30.51
+[2026-03-22 14:02:06] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-22 14:02:06] [Info] [yolo26_pre_0] [handle] process_fps=30.10
+[2026-03-22 14:02:06] [Info] [yolo26_0] [handle] process_fps=30.25
+[2026-03-22 14:02:06] [Info] [file_src_0] current_fps=29.95 avg_fps=30.01 frames=2021
+[2026-03-22 14:02:06] [Info] [nanotrack_0] TRACKING started: bbox=[1205.0, 968.0, 19.0, 6.0]
+[2026-03-22 14:02:06] [Info] [screen_des_0] [handle] process_fps=28.52
+[2026-03-22 14:02:06] [Info] [osd_0] [handle] process_fps=28.54
+[2026-03-22 14:02:06] [Info] [video_des_0] [handle] process_fps=29.33
+[2026-03-22 14:02:07] [Info] [nanotrack_0] [handle] process_fps=29.04
+[2026-03-22 14:02:07] [Info] [file_src_0] [dispatch] process_fps=29.88
+[2026-03-22 14:02:07] [Info] [yolo26_pre_0] [handle] process_fps=29.69
+[2026-03-22 14:02:07] [Info] [yolo26_0] [handle] process_fps=29.41
+[2026-03-22 14:02:07] [Info] [file_src_0] current_fps=29.95 avg_fps=30.01 frames=2051
+[2026-03-22 14:02:07] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-22 14:02:07] [Info] [osd_0] [handle] process_fps=29.82
+[2026-03-22 14:02:07] [Info] [video_des_0] [handle] process_fps=29.82
+[2026-03-22 14:02:08] [Info] [nanotrack_0] [handle] process_fps=30.19
+[2026-03-22 14:02:08] [Info] [file_src_0] [dispatch] process_fps=29.75
+[2026-03-22 14:02:08] [Info] [yolo26_pre_0] [handle] process_fps=30.57
+[2026-03-22 14:02:08] [Info] [yolo26_0] [handle] process_fps=30.53
+[2026-03-22 14:02:08] [Info] [file_src_0] current_fps=30.11 avg_fps=30.01 frames=2082
+[2026-03-22 14:02:08] [Info] [screen_des_0] [handle] process_fps=30.91
+[2026-03-22 14:02:08] [Info] [osd_0] [handle] process_fps=30.69
+[2026-03-22 14:02:09] [Info] [video_des_0] [handle] process_fps=30.63
+[2026-03-22 14:02:09] [Info] [nanotrack_0] [handle] process_fps=30.27
+[2026-03-22 14:02:09] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-22 14:02:09] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=2100
+[2026-03-22 14:02:09] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-22 14:02:09] [Info] [nanotrack_0] Frame 2100, state=TRACKING, score=1.000
+[2026-03-22 14:02:09] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:02:09] [Info] [file_src_0] current_fps=29.79 avg_fps=30.01 frames=2112
+[2026-03-22 14:02:09] [Info] [screen_des_0] [handle] process_fps=30.82
+[2026-03-22 14:02:10] [Info] [osd_0] [handle] process_fps=28.88
+[2026-03-22 14:02:10] [Info] [video_des_0] [handle] process_fps=28.88
+[2026-03-22 14:02:10] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:02:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:10] [Info] [nanotrack_0] [handle] process_fps=30.97
+[2026-03-22 14:02:10] [Info] [file_src_0] [dispatch] process_fps=30.36
+[2026-03-22 14:02:10] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-22 14:02:10] [Info] [yolo26_0] [handle] process_fps=29.79
+[2026-03-22 14:02:10] [Info] [file_src_0] current_fps=30.13 avg_fps=30.01 frames=2143
+[2026-03-22 14:02:10] [Info] [screen_des_0] [handle] process_fps=29.82
+[2026-03-22 14:02:11] [Info] [osd_0] [handle] process_fps=31.16
+[2026-03-22 14:02:11] [Info] [video_des_0] [handle] process_fps=31.25
+[2026-03-22 14:02:11] [Info] [nanotrack_0] [handle] process_fps=29.58
+[2026-03-22 14:02:11] [Info] [file_src_0] [dispatch] process_fps=29.85
+[2026-03-22 14:02:11] [Info] [yolo26_pre_0] [handle] process_fps=29.56
+[2026-03-22 14:02:11] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-22 14:02:11] [Info] [file_src_0] current_fps=30.08 avg_fps=30.01 frames=2174
+[2026-03-22 14:02:11] [Info] [screen_des_0] [handle] process_fps=28.80
+[2026-03-22 14:02:12] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:02:12] [Info] [video_des_0] [handle] process_fps=29.91
+[2026-03-22 14:02:12] [Info] [nanotrack_0] [handle] process_fps=30.22
+[2026-03-22 14:02:12] [Info] [file_src_0] [dispatch] process_fps=30.01
+[2026-03-22 14:02:12] [Info] [yolo26_pre_0] [handle] process_fps=30.57
+[2026-03-22 14:02:12] [Info] [yolo26_0] [handle] process_fps=29.97
+[2026-03-22 14:02:12] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2204
+[2026-03-22 14:02:13] [Info] [screen_des_0] [handle] process_fps=30.95
+[2026-03-22 14:02:13] [Info] [video_des_0] [handle] process_fps=30.94
+[2026-03-22 14:02:13] [Info] [osd_0] [handle] process_fps=30.02
+[2026-03-22 14:02:13] [Info] [nanotrack_0] [handle] process_fps=29.64
+[2026-03-22 14:02:13] [Info] [file_src_0] [dispatch] process_fps=29.73
+[2026-03-22 14:02:13] [Info] [yolo26_pre_0] [handle] process_fps=29.76
+[2026-03-22 14:02:13] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-22 14:02:13] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2235
+[2026-03-22 14:02:14] [Info] [screen_des_0] [handle] process_fps=29.97
+[2026-03-22 14:02:14] [Info] [video_des_0] [handle] process_fps=29.91
+[2026-03-22 14:02:14] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:02:14] [Info] [nanotrack_0] [handle] process_fps=30.56
+[2026-03-22 14:02:14] [Info] [file_src_0] [dispatch] process_fps=29.82
+[2026-03-22 14:02:14] [Info] [yolo26_pre_0] [handle] process_fps=30.42
+[2026-03-22 14:02:14] [Info] [yolo26_0] [handle] process_fps=29.79
+[2026-03-22 14:02:14] [Info] [file_src_0] current_fps=29.92 avg_fps=30.01 frames=2266
+[2026-03-22 14:02:15] [Info] [screen_des_0] [handle] process_fps=30.00
+[2026-03-22 14:02:15] [Info] [video_des_0] [handle] process_fps=28.54
+[2026-03-22 14:02:15] [Info] [osd_0] [handle] process_fps=31.00
+[2026-03-22 14:02:15] [Info] [nanotrack_0] [handle] process_fps=29.56
+[2026-03-22 14:02:15] [Info] [file_src_0] [dispatch] process_fps=30.63
+[2026-03-22 14:02:15] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:02:15] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-22 14:02:16] [Info] [file_src_0] current_fps=30.08 avg_fps=30.01 frames=2297
+[2026-03-22 14:02:16] [Info] [screen_des_0] [handle] process_fps=30.72
+[2026-03-22 14:02:16] [Info] [video_des_0] [handle] process_fps=31.25
+[2026-03-22 14:02:16] [Info] [osd_0] [handle] process_fps=28.88
+[2026-03-22 14:02:16] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-22 14:02:16] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:02:16] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-22 14:02:16] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-22 14:02:17] [Info] [file_src_0] current_fps=29.94 avg_fps=30.01 frames=2328
+[2026-03-22 14:02:17] [Info] [screen_des_0] [handle] process_fps=28.96
+[2026-03-22 14:02:17] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-22 14:02:17] [Info] [osd_0] [handle] process_fps=30.02
+[2026-03-22 14:02:17] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:02:17] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-22 14:02:17] [Info] [yolo26_pre_0] [handle] process_fps=29.70
+[2026-03-22 14:02:17] [Info] [yolo26_0] [handle] process_fps=30.00
+[2026-03-22 14:02:18] [Info] [file_src_0] current_fps=30.06 avg_fps=30.01 frames=2359
+[2026-03-22 14:02:18] [Info] [screen_des_0] [handle] process_fps=29.94
+[2026-03-22 14:02:18] [Info] [video_des_0] [handle] process_fps=28.60
+[2026-03-22 14:02:18] [Info] [osd_0] [handle] process_fps=30.45
+[2026-03-22 14:02:18] [Info] [nanotrack_0] [handle] process_fps=30.51
+[2026-03-22 14:02:18] [Info] [file_src_0] [dispatch] process_fps=30.45
+[2026-03-22 14:02:18] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-22 14:02:18] [Info] [yolo26_0] [handle] process_fps=30.08
+[2026-03-22 14:02:19] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2389
+[2026-03-22 14:02:19] [Info] [screen_des_0] [handle] process_fps=29.33
+[2026-03-22 14:02:19] [Info] [video_des_0] [handle] process_fps=30.22
+[2026-03-22 14:02:19] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-22 14:02:19] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-22 14:02:19] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=2400
+[2026-03-22 14:02:19] [Info] [nanotrack_0] Frame 2400, state=SEARCHING, score=0.000
+[2026-03-22 14:02:19] [Info] [file_src_0] [dispatch] process_fps=29.50
+[2026-03-22 14:02:19] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-22 14:02:19] [Info] [yolo26_0] [handle] process_fps=31.00
+[2026-03-22 14:02:20] [Info] [file_src_0] current_fps=29.97 avg_fps=30.01 frames=2420
+[2026-03-22 14:02:20] [Info] [screen_des_0] [handle] process_fps=31.40
+[2026-03-22 14:02:20] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-22 14:02:20] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:02:20] [Info] [nanotrack_0] [handle] process_fps=29.96
+[2026-03-22 14:02:20] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-22 14:02:20] [Info] [yolo26_pre_0] [handle] process_fps=29.47
+[2026-03-22 14:02:20] [Info] [yolo26_0] [handle] process_fps=28.66
+[2026-03-22 14:02:21] [Info] [file_src_0] current_fps=30.04 avg_fps=30.01 frames=2451
+[2026-03-22 14:02:21] [Info] [screen_des_0] [handle] process_fps=29.88
+[2026-03-22 14:02:21] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-22 14:02:21] [Info] [osd_0] [handle] process_fps=30.71
+[2026-03-22 14:02:21] [Info] [nanotrack_0] [handle] process_fps=29.94
+[2026-03-22 14:02:21] [Info] [file_src_0] [dispatch] process_fps=29.85
+[2026-03-22 14:02:21] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:02:21] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:02:22] [Info] [file_src_0] current_fps=29.94 avg_fps=30.01 frames=2481
+[2026-03-22 14:02:22] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:02:22] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-22 14:02:22] [Info] [osd_0] [handle] process_fps=29.73
+[2026-03-22 14:02:22] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-22 14:02:22] [Info] [file_src_0] [dispatch] process_fps=30.30
+[2026-03-22 14:02:22] [Info] [yolo26_pre_0] [handle] process_fps=30.30
+[2026-03-22 14:02:22] [Info] [nanotrack_0] TRACKING started: bbox=[1205.0, 1047.0, 17.0, 5.0]
+[2026-03-22 14:02:22] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-22 14:02:23] [Info] [file_src_0] current_fps=29.85 avg_fps=30.01 frames=2511
+[2026-03-22 14:02:23] [Info] [screen_des_0] [handle] process_fps=29.33
+[2026-03-22 14:02:23] [Info] [video_des_0] [handle] process_fps=29.15
+[2026-03-22 14:02:23] [Info] [osd_0] [handle] process_fps=29.38
+[2026-03-22 14:02:23] [Info] [nanotrack_0] [handle] process_fps=29.67
+[2026-03-22 14:02:23] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-22 14:02:23] [Info] [yolo26_pre_0] [handle] process_fps=30.42
+[2026-03-22 14:02:23] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-22 14:02:24] [Info] [file_src_0] current_fps=29.84 avg_fps=30.01 frames=2541
+[2026-03-22 14:02:24] [Info] [video_des_0] [handle] process_fps=30.85
+[2026-03-22 14:02:24] [Info] [screen_des_0] [handle] process_fps=29.98
+[2026-03-22 14:02:24] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:02:24] [Info] [nanotrack_0] [handle] process_fps=30.82
+[2026-03-22 14:02:24] [Info] [file_src_0] [dispatch] process_fps=30.24
+[2026-03-22 14:02:24] [Info] [yolo26_pre_0] [handle] process_fps=29.85
+[2026-03-22 14:02:25] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:25] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:25] [Info] [yolo26_0] [handle] process_fps=30.51
+[2026-03-22 14:02:25] [Info] [nanotrack_0] TRACKING started: bbox=[1176.0, 910.0, 19.0, 6.0]
+[2026-03-22 14:02:25] [Info] [file_src_0] current_fps=30.34 avg_fps=30.01 frames=2572
+[2026-03-22 14:02:25] [Info] [screen_des_0] [handle] process_fps=29.82
+[2026-03-22 14:02:25] [Info] [video_des_0] [handle] process_fps=30.30
+[2026-03-22 14:02:25] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-22 14:02:25] [Info] [nanotrack_0] [handle] process_fps=29.59
+[2026-03-22 14:02:25] [Info] [file_src_0] [dispatch] process_fps=30.21
+[2026-03-22 14:02:25] [Info] [yolo26_pre_0] [handle] process_fps=30.00
+[2026-03-22 14:02:26] [Info] [yolo26_0] [handle] process_fps=29.99
+[2026-03-22 14:02:26] [Info] [file_src_0] current_fps=29.98 avg_fps=30.01 frames=2603
+[2026-03-22 14:02:26] [Info] [video_des_0] [handle] process_fps=30.63
+[2026-03-22 14:02:26] [Info] [screen_des_0] [handle] process_fps=29.36
+[2026-03-22 14:02:26] [Info] [osd_0] [handle] process_fps=30.88
+[2026-03-22 14:02:26] [Info] [nanotrack_0] [handle] process_fps=29.30
+[2026-03-22 14:02:26] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-22 14:02:26] [Info] [yolo26_pre_0] [handle] process_fps=30.21
+[2026-03-22 14:02:27] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-22 14:02:27] [Info] [file_src_0] current_fps=30.04 avg_fps=30.01 frames=2634
+[2026-03-22 14:02:27] [Info] [video_des_0] [handle] process_fps=28.66
+[2026-03-22 14:02:27] [Info] [screen_des_0] [handle] process_fps=30.48
+[2026-03-22 14:02:27] [Info] [osd_0] [handle] process_fps=28.91
+[2026-03-22 14:02:27] [Info] [nanotrack_0] [handle] process_fps=30.88
+[2026-03-22 14:02:27] [Info] [file_src_0] [dispatch] process_fps=29.70
+[2026-03-22 14:02:27] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:02:28] [Info] [yolo26_0] [handle] process_fps=29.73
+[2026-03-22 14:02:28] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2665
+[2026-03-22 14:02:28] [Info] [video_des_0] [handle] process_fps=29.10
+[2026-03-22 14:02:28] [Info] [screen_des_0] [handle] process_fps=30.69
+[2026-03-22 14:02:28] [Info] [osd_0] [handle] process_fps=30.62
+[2026-03-22 14:02:28] [Info] [nanotrack_0] [handle] process_fps=29.76
+[2026-03-22 14:02:28] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:02:28] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:02:29] [Info] [yolo26_0] [handle] process_fps=29.73
+[2026-03-22 14:02:29] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2695
+[2026-03-22 14:02:29] [Info] [screen_des_0] [handle] process_fps=29.97
+[2026-03-22 14:02:29] [Info] [video_des_0] [handle] process_fps=30.27
+[2026-03-22 14:02:29] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:02:29] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=2700
+[2026-03-22 14:02:29] [Info] [nanotrack_0] Frame 2700, state=TRACKING, score=1.000
+[2026-03-22 14:02:29] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:29] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:29] [Info] [nanotrack_0] TRACKING started: bbox=[1101.0, 519.0, 27.0, 9.0]
+[2026-03-22 14:02:29] [Info] [nanotrack_0] [handle] process_fps=29.92
+[2026-03-22 14:02:29] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:02:29] [Info] [yolo26_pre_0] [handle] process_fps=29.50
+[2026-03-22 14:02:30] [Info] [yolo26_0] [handle] process_fps=29.99
+[2026-03-22 14:02:30] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2725
+[2026-03-22 14:02:30] [Info] [screen_des_0] [handle] process_fps=28.86
+[2026-03-22 14:02:30] [Info] [video_des_0] [handle] process_fps=30.51
+[2026-03-22 14:02:30] [Info] [osd_0] [handle] process_fps=30.57
+[2026-03-22 14:02:30] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:30] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:30] [Info] [nanotrack_0] TRACKING started: bbox=[1066.0, 361.0, 28.0, 9.0]
+[2026-03-22 14:02:30] [Info] [nanotrack_0] [handle] process_fps=30.57
+[2026-03-22 14:02:30] [Info] [file_src_0] [dispatch] process_fps=29.79
+[2026-03-22 14:02:30] [Info] [yolo26_pre_0] [handle] process_fps=30.51
+[2026-03-22 14:02:30] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:30] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:30] [Info] [nanotrack_0] TRACKING started: bbox=[1054.0, 290.0, 22.0, 7.0]
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:31] [Info] [nanotrack_0] TRACKING started: bbox=[1043.0, 260.0, 30.0, 11.0]
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:31] [Info] [nanotrack_0] TRACKING started: bbox=[1039.0, 241.0, 31.0, 10.0]
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:31] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2755
+[2026-03-22 14:02:31] [Info] [yolo26_0] [handle] process_fps=30.71
+[2026-03-22 14:02:31] [Info] [nanotrack_0] TRACKING started: bbox=[1036.0, 212.0, 23.0, 9.0]
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:31] [Info] [screen_des_0] [handle] process_fps=31.75
+[2026-03-22 14:02:31] [Info] [nanotrack_0] TRACKING started: bbox=[1030.0, 191.0, 27.0, 8.0]
+[2026-03-22 14:02:31] [Info] [video_des_0] [handle] process_fps=30.75
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:31] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-22 14:02:31] [Info] [nanotrack_0] TRACKING started: bbox=[1022.0, 158.0, 26.0, 9.0]
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:31] [Info] [nanotrack_0] TRACKING started: bbox=[1013.0, 132.0, 35.0, 13.0]
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:31] [Info] [nanotrack_0] TRACKING started: bbox=[1004.0, 96.0, 37.0, 14.0]
+[2026-03-22 14:02:31] [Info] [nanotrack_0] [handle] process_fps=29.33
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:31] [Info] [file_src_0] [dispatch] process_fps=29.78
+[2026-03-22 14:02:31] [Info] [nanotrack_0] TRACKING started: bbox=[999.0, 71.0, 36.0, 13.0]
+[2026-03-22 14:02:31] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:31] [Info] [nanotrack_0] TRACKING started: bbox=[990.0, 31.0, 37.0, 15.0]
+[2026-03-22 14:02:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:02:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:32] [Info] [file_src_0] current_fps=29.74 avg_fps=30.01 frames=2785
+[2026-03-22 14:02:32] [Info] [screen_des_0] [handle] process_fps=29.97
+[2026-03-22 14:02:32] [Info] [yolo26_0] [handle] process_fps=29.55
+[2026-03-22 14:02:32] [Info] [video_des_0] [handle] process_fps=30.63
+[2026-03-22 14:02:32] [Info] [osd_0] [handle] process_fps=30.39
+[2026-03-22 14:02:32] [Info] [nanotrack_0] [handle] process_fps=30.30
+[2026-03-22 14:02:32] [Info] [file_src_0] [dispatch] process_fps=30.04
+[2026-03-22 14:02:32] [Info] [yolo26_pre_0] [handle] process_fps=30.13
+[2026-03-22 14:02:33] [Info] [file_src_0] current_fps=30.26 avg_fps=30.01 frames=2816
+[2026-03-22 14:02:33] [Info] [screen_des_0] [handle] process_fps=29.05
+[2026-03-22 14:02:33] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-22 14:02:33] [Info] [video_des_0] [handle] process_fps=29.35
+[2026-03-22 14:02:33] [Info] [osd_0] [handle] process_fps=29.94
+[2026-03-22 14:02:33] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:02:33] [Info] [nanotrack_0] [handle] process_fps=30.36
+[2026-03-22 14:02:33] [Info] [yolo26_pre_0] [handle] process_fps=30.24
+[2026-03-22 14:02:34] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2846
+[2026-03-22 14:02:34] [Info] [screen_des_0] [handle] process_fps=29.97
+[2026-03-22 14:02:34] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:02:34] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:02:34] [Info] [video_des_0] [handle] process_fps=30.25
+[2026-03-22 14:02:34] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-22 14:02:34] [Info] [file_src_0] [dispatch] process_fps=29.78
+[2026-03-22 14:02:34] [Info] [yolo26_pre_0] [handle] process_fps=29.64
+[2026-03-22 14:02:35] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2877
+[2026-03-22 14:02:35] [Info] [screen_des_0] [handle] process_fps=31.37
+[2026-03-22 14:02:35] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-22 14:02:35] [Info] [osd_0] [handle] process_fps=29.62
+[2026-03-22 14:02:35] [Info] [video_des_0] [handle] process_fps=29.64
+[2026-03-22 14:02:35] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:02:35] [Info] [file_src_0] [dispatch] process_fps=30.33
+[2026-03-22 14:02:35] [Info] [yolo26_pre_0] [handle] process_fps=30.45
+[2026-03-22 14:02:36] [Info] [file_src_0] current_fps=29.97 avg_fps=30.01 frames=2908
+[2026-03-22 14:02:36] [Info] [screen_des_0] [handle] process_fps=29.38
+[2026-03-22 14:02:36] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-22 14:02:36] [Info] [yolo26_0] [handle] process_fps=30.51
+[2026-03-22 14:02:36] [Info] [osd_0] [handle] process_fps=30.48
+[2026-03-22 14:02:36] [Info] [file_src_0] [dispatch] process_fps=29.50
+[2026-03-22 14:02:36] [Info] [nanotrack_0] [handle] process_fps=30.10
+[2026-03-22 14:02:36] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-22 14:02:37] [Info] [file_src_0] current_fps=30.03 avg_fps=30.01 frames=2939
+[2026-03-22 14:02:37] [Info] [screen_des_0] [handle] process_fps=28.91
+[2026-03-22 14:02:37] [Info] [video_des_0] [handle] process_fps=29.92
+[2026-03-22 14:02:37] [Info] [yolo26_0] [handle] process_fps=30.48
+[2026-03-22 14:02:37] [Info] [osd_0] [handle] process_fps=30.30
+[2026-03-22 14:02:37] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:02:37] [Info] [nanotrack_0] [handle] process_fps=30.77
+[2026-03-22 14:02:37] [Info] [yolo26_pre_0] [handle] process_fps=29.98
+[2026-03-22 14:02:38] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2970
+[2026-03-22 14:02:38] [Info] [screen_des_0] [handle] process_fps=30.33
+[2026-03-22 14:02:38] [Info] [video_des_0] [handle] process_fps=29.76
+[2026-03-22 14:02:38] [Info] [yolo26_0] [handle] process_fps=29.56
+[2026-03-22 14:02:38] [Info] [osd_0] [handle] process_fps=29.76
+[2026-03-22 14:02:38] [Info] [file_src_0] [dispatch] process_fps=29.85
+[2026-03-22 14:02:38] [Info] [nanotrack_0] [handle] process_fps=29.24
+[2026-03-22 14:02:38] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:02:39] [Info] [file_src_0] current_fps=29.92 avg_fps=30.01 frames=3000
+[2026-03-22 14:02:39] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=3000
+[2026-03-22 14:02:39] [Info] [nanotrack_0] Frame 3000, state=SEARCHING, score=0.000
+[2026-03-22 14:02:39] [Info] [screen_des_0] [handle] process_fps=31.81
+[2026-03-22 14:02:39] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-22 14:02:39] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-22 14:02:39] [Info] [osd_0] [handle] process_fps=30.36
+[2026-03-22 14:02:39] [Info] [file_src_0] [dispatch] process_fps=29.64
+[2026-03-22 14:02:40] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-22 14:02:40] [Info] [nanotrack_0] [handle] process_fps=30.25
+[2026-03-22 14:02:40] [Info] [file_src_0] current_fps=30.08 avg_fps=30.01 frames=3031
+[2026-03-22 14:02:40] [Info] [screen_des_0] [handle] process_fps=28.54
+[2026-03-22 14:02:40] [Info] [video_des_0] [handle] process_fps=28.32
+[2026-03-22 14:02:40] [Info] [yolo26_0] [handle] process_fps=29.47
+[2026-03-22 14:02:40] [Info] [osd_0] [handle] process_fps=29.47
+[2026-03-22 14:02:40] [Info] [file_src_0] [dispatch] process_fps=30.04
+[2026-03-22 14:02:41] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-22 14:02:41] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-22 14:02:41] [Info] [file_src_0] current_fps=29.92 avg_fps=30.01 frames=3061
+[2026-03-22 14:02:41] [Info] [screen_des_0] [handle] process_fps=30.91
+[2026-03-22 14:02:41] [Info] [video_des_0] [handle] process_fps=31.16
+[2026-03-22 14:02:41] [Info] [yolo26_0] [handle] process_fps=29.70
+[2026-03-22 14:02:41] [Info] [osd_0] [handle] process_fps=29.76
+[2026-03-22 14:02:41] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:02:42] [Info] [yolo26_pre_0] [handle] process_fps=29.87
+[2026-03-22 14:02:42] [Info] [nanotrack_0] [handle] process_fps=30.10
+[2026-03-22 14:02:42] [Info] [file_src_0] current_fps=30.07 avg_fps=30.01 frames=3092
+[2026-03-22 14:02:42] [Info] [screen_des_0] [handle] process_fps=29.30
+[2026-03-22 14:02:42] [Info] [video_des_0] [handle] process_fps=29.41
+[2026-03-22 14:02:42] [Info] [yolo26_0] [handle] process_fps=30.53
+[2026-03-22 14:02:42] [Info] [osd_0] [handle] process_fps=30.48
+[2026-03-22 14:02:42] [Info] [file_src_0] [dispatch] process_fps=29.88
+[2026-03-22 14:02:43] [Info] [yolo26_pre_0] [handle] process_fps=29.87
+[2026-03-22 14:02:43] [Info] [nanotrack_0] [handle] process_fps=29.53
+[2026-03-22 14:02:43] [Info] [file_src_0] current_fps=29.92 avg_fps=30.01 frames=3122
+[2026-03-22 14:02:43] [Info] [screen_des_0] [handle] process_fps=29.88
+[2026-03-22 14:02:43] [Info] [video_des_0] [handle] process_fps=30.59
+[2026-03-22 14:02:43] [Info] [yolo26_0] [handle] process_fps=30.05
+[2026-03-22 14:02:43] [Info] [osd_0] [handle] process_fps=30.10
+[2026-03-22 14:02:43] [Info] [file_src_0] [dispatch] process_fps=29.73
+[2026-03-22 14:02:44] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:02:44] [Info] [nanotrack_0] [handle] process_fps=30.62
+[2026-03-22 14:02:44] [Info] [file_src_0] current_fps=30.08 avg_fps=30.01 frames=3153
+[2026-03-22 14:02:44] [Info] [screen_des_0] [handle] process_fps=29.82
+[2026-03-22 14:02:44] [Info] [video_des_0] [handle] process_fps=30.16
+[2026-03-22 14:02:44] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:02:44] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-22 14:02:45] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-22 14:02:45] [Info] [yolo26_pre_0] [handle] process_fps=29.62
+[2026-03-22 14:02:45] [Info] [nanotrack_0] [handle] process_fps=29.59
+[2026-03-22 14:02:45] [Info] [file_src_0] current_fps=29.90 avg_fps=30.01 frames=3183
+[2026-03-22 14:02:45] [Info] [screen_des_0] [handle] process_fps=31.00
+[2026-03-22 14:02:45] [Info] [video_des_0] [handle] process_fps=29.73
+[2026-03-22 14:02:45] [Info] [yolo26_0] [handle] process_fps=30.36
+[2026-03-22 14:02:45] [Info] [osd_0] [handle] process_fps=30.33
+[2026-03-22 14:02:46] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:02:46] [Info] [yolo26_pre_0] [handle] process_fps=30.10
+[2026-03-22 14:02:46] [Info] [nanotrack_0] [handle] process_fps=30.53
+[2026-03-22 14:02:46] [Info] [file_src_0] current_fps=30.09 avg_fps=30.01 frames=3214
+[2026-03-22 14:02:46] [Info] [screen_des_0] [handle] process_fps=28.77
+[2026-03-22 14:02:46] [Info] [video_des_0] [handle] process_fps=29.41
+[2026-03-22 14:02:46] [Info] [yolo26_0] [handle] process_fps=29.53
+[2026-03-22 14:02:46] [Info] [osd_0] [handle] process_fps=29.53
+[2026-03-22 14:02:47] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:02:47] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-22 14:02:47] [Info] [nanotrack_0] [handle] process_fps=29.62
+[2026-03-22 14:02:47] [Info] [file_src_0] current_fps=29.82 avg_fps=30.01 frames=3245
+[2026-03-22 14:02:47] [Info] [screen_des_0] [handle] process_fps=31.40
+[2026-03-22 14:02:47] [Info] [video_des_0] [handle] process_fps=30.71
+[2026-03-22 14:02:47] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-22 14:02:47] [Info] [osd_0] [handle] process_fps=30.22
+[2026-03-22 14:02:48] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:02:48] [Info] [yolo26_pre_0] [handle] process_fps=29.78
+[2026-03-22 14:02:48] [Info] [nanotrack_0] [handle] process_fps=30.48
+[2026-03-22 14:02:48] [Info] [file_src_0] current_fps=30.13 avg_fps=30.01 frames=3276
+[2026-03-22 14:02:48] [Info] [screen_des_0] [handle] process_fps=29.47
+[2026-03-22 14:02:48] [Info] [video_des_0] [handle] process_fps=29.35
+[2026-03-22 14:02:48] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-22 14:02:48] [Info] [osd_0] [handle] process_fps=29.94
+[2026-03-22 14:02:49] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-22 14:02:49] [Info] [yolo26_pre_0] [handle] process_fps=30.36
+[2026-03-22 14:02:49] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-22 14:02:49] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=3300
+[2026-03-22 14:02:49] [Info] [nanotrack_0] Frame 3300, state=SEARCHING, score=0.000
+[2026-03-22 14:02:49] [Info] [file_src_0] current_fps=30.06 avg_fps=30.01 frames=3307
+[2026-03-22 14:02:49] [Info] [screen_des_0] [handle] process_fps=30.66
+[2026-03-22 14:02:49] [Info] [video_des_0] [handle] process_fps=30.45
+[2026-03-22 14:02:49] [Info] [yolo26_0] [handle] process_fps=29.73
+[2026-03-22 14:02:49] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-22 14:02:50] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-22 14:02:50] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-22 14:02:50] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-22 14:02:50] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3337
+[2026-03-22 14:02:50] [Info] [screen_des_0] [handle] process_fps=30.13
+[2026-03-22 14:02:50] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-22 14:02:51] [Info] [yolo26_0] [handle] process_fps=30.25
+[2026-03-22 14:02:51] [Info] [osd_0] [handle] process_fps=30.42
+[2026-03-22 14:02:51] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:02:51] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:02:51] [Info] [nanotrack_0] [handle] process_fps=29.96
+[2026-03-22 14:02:51] [Info] [file_src_0] current_fps=29.97 avg_fps=30.01 frames=3367
+[2026-03-22 14:02:51] [Info] [screen_des_0] [handle] process_fps=29.44
+[2026-03-22 14:02:51] [Info] [video_des_0] [handle] process_fps=29.88
+[2026-03-22 14:02:52] [Info] [yolo26_0] [handle] process_fps=30.00
+[2026-03-22 14:02:52] [Info] [osd_0] [handle] process_fps=29.97
+[2026-03-22 14:02:52] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:02:52] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-22 14:02:52] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:02:52] [Info] [file_src_0] current_fps=30.02 avg_fps=30.01 frames=3398
+[2026-03-22 14:02:52] [Info] [screen_des_0] [handle] process_fps=28.91
+[2026-03-22 14:02:52] [Info] [video_des_0] [handle] process_fps=30.51
+[2026-03-22 14:02:53] [Info] [yolo26_0] [handle] process_fps=30.36
+[2026-03-22 14:02:53] [Info] [osd_0] [handle] process_fps=30.36
+[2026-03-22 14:02:53] [Info] [file_src_0] [dispatch] process_fps=30.27
+[2026-03-22 14:02:53] [Info] [yolo26_pre_0] [handle] process_fps=29.82
+[2026-03-22 14:02:53] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:02:53] [Info] [file_src_0] current_fps=29.99 avg_fps=30.01 frames=3428
+[2026-03-22 14:02:53] [Info] [screen_des_0] [handle] process_fps=30.94
+[2026-03-22 14:02:53] [Info] [video_des_0] [handle] process_fps=30.88
+[2026-03-22 14:02:54] [Info] [yolo26_0] [handle] process_fps=29.64
+[2026-03-22 14:02:54] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-22 14:02:54] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:02:54] [Info] [yolo26_pre_0] [handle] process_fps=29.62
+[2026-03-22 14:02:54] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:02:54] [Info] [file_src_0] current_fps=30.01 avg_fps=30.01 frames=3459
+[2026-03-22 14:02:54] [Info] [screen_des_0] [handle] process_fps=29.85
+[2026-03-22 14:02:54] [Info] [video_des_0] [handle] process_fps=28.63
+[2026-03-22 14:02:55] [Info] [osd_0] [handle] process_fps=30.94
+[2026-03-22 14:02:55] [Info] [yolo26_0] [handle] process_fps=30.68
+[2026-03-22 14:02:55] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-22 14:02:55] [Info] [yolo26_pre_0] [handle] process_fps=30.57
+[2026-03-22 14:02:55] [Info] [nanotrack_0] [handle] process_fps=31.19
+[2026-03-22 14:02:55] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3490
+[2026-03-22 14:02:55] [Info] [screen_des_0] [handle] process_fps=31.25
+[2026-03-22 14:02:55] [Info] [video_des_0] [handle] process_fps=29.97
+[2026-03-22 14:02:56] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:02:56] [Info] [osd_0] [handle] process_fps=29.58
+[2026-03-22 14:02:56] [Info] [file_src_0] [dispatch] process_fps=29.58
+[2026-03-22 14:02:56] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:02:56] [Info] [nanotrack_0] [handle] process_fps=29.24
+[2026-03-22 14:02:56] [Info] [file_src_0] current_fps=29.92 avg_fps=30.01 frames=3520
+[2026-03-22 14:02:56] [Info] [screen_des_0] [handle] process_fps=29.00
+[2026-03-22 14:02:57] [Info] [video_des_0] [handle] process_fps=30.42
+[2026-03-22 14:02:57] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:02:57] [Info] [osd_0] [handle] process_fps=29.94
+[2026-03-22 14:02:57] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:02:57] [Info] [yolo26_pre_0] [handle] process_fps=29.53
+[2026-03-22 14:02:57] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-22 14:02:57] [Info] [file_src_0] current_fps=30.08 avg_fps=30.01 frames=3551
+[2026-03-22 14:02:57] [Info] [screen_des_0] [handle] process_fps=30.82
+[2026-03-22 14:02:57] [Info] [nanotrack_0] TRACKING started: bbox=[1528.0, 969.0, 30.0, 8.0]
+[2026-03-22 14:02:58] [Info] [video_des_0] [handle] process_fps=29.38
+[2026-03-22 14:02:58] [Info] [yolo26_0] [handle] process_fps=29.38
+[2026-03-22 14:02:58] [Info] [osd_0] [handle] process_fps=28.82
+[2026-03-22 14:02:58] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:02:58] [Info] [yolo26_pre_0] [handle] process_fps=30.57
+[2026-03-22 14:02:58] [Info] [nanotrack_0] [handle] process_fps=29.30
+[2026-03-22 14:02:58] [Info] [file_src_0] current_fps=29.94 avg_fps=30.01 frames=3582
+[2026-03-22 14:02:58] [Info] [screen_des_0] [handle] process_fps=29.98
+[2026-03-22 14:02:58] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:02:58] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:02:59] [Info] [nanotrack_0] TRACKING started: bbox=[1529.0, 968.0, 28.0, 9.0]
+[2026-03-22 14:02:59] [Info] [video_des_0] [handle] process_fps=30.78
+[2026-03-22 14:02:59] [Info] [osd_0] [handle] process_fps=30.78
+[2026-03-22 14:02:59] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-22 14:02:59] [Info] [yolo26_0] [handle] process_fps=30.08
+[2026-03-22 14:02:59] [Info] [yolo26_pre_0] [handle] process_fps=29.38
+[2026-03-22 14:02:59] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=3600
+[2026-03-22 14:02:59] [Info] [nanotrack_0] Frame 3600, state=TRACKING, score=1.000
+[2026-03-22 14:02:59] [Info] [nanotrack_0] [handle] process_fps=30.39
+[2026-03-22 14:02:59] [Info] [file_src_0] current_fps=30.07 avg_fps=30.01 frames=3613
+[2026-03-22 14:02:59] [Info] [screen_des_0] [handle] process_fps=28.35
+[2026-03-22 14:03:00] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:03:00] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:00] [Info] [video_des_0] [handle] process_fps=29.55
+[2026-03-22 14:03:00] [Info] [osd_0] [handle] process_fps=30.69
+[2026-03-22 14:03:00] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-22 14:03:00] [Info] [yolo26_0] [handle] process_fps=30.33
+[2026-03-22 14:03:00] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-22 14:03:00] [Info] [nanotrack_0] [handle] process_fps=30.54
+[2026-03-22 14:03:00] [Info] [file_src_0] current_fps=29.88 avg_fps=30.01 frames=3644
+[2026-03-22 14:03:00] [Info] [screen_des_0] [handle] process_fps=31.25
+[2026-03-22 14:03:01] [Info] [video_des_0] [handle] process_fps=29.91
+[2026-03-22 14:03:01] [Info] [osd_0] [handle] process_fps=29.62
+[2026-03-22 14:03:01] [Info] [file_src_0] [dispatch] process_fps=30.63
+[2026-03-22 14:03:01] [Info] [yolo26_0] [handle] process_fps=30.19
+[2026-03-22 14:03:01] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:03:01] [Info] [nanotrack_0] [handle] process_fps=29.85
+[2026-03-22 14:03:01] [Info] [screen_des_0] [handle] process_fps=29.97
+[2026-03-22 14:03:01] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3675
+[2026-03-22 14:03:02] [Info] [video_des_0] [handle] process_fps=29.73
+[2026-03-22 14:03:02] [Info] [osd_0] [handle] process_fps=30.97
+[2026-03-22 14:03:02] [Info] [file_src_0] [dispatch] process_fps=29.41
+[2026-03-22 14:03:02] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-22 14:03:02] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:03:02] [Info] [nanotrack_0] [handle] process_fps=30.22
+[2026-03-22 14:03:02] [Info] [screen_des_0] [handle] process_fps=29.62
+[2026-03-22 14:03:02] [Info] [file_src_0] current_fps=30.12 avg_fps=30.01 frames=3706
+[2026-03-22 14:03:03] [Info] [osd_0] [handle] process_fps=28.74
+[2026-03-22 14:03:03] [Info] [video_des_0] [handle] process_fps=30.48
+[2026-03-22 14:03:03] [Info] [file_src_0] [dispatch] process_fps=30.60
+[2026-03-22 14:03:03] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:03:03] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-22 14:03:03] [Info] [nanotrack_0] [handle] process_fps=29.62
+[2026-03-22 14:03:03] [Info] [file_src_0] current_fps=29.92 avg_fps=30.01 frames=3736
+[2026-03-22 14:03:03] [Info] [screen_des_0] [handle] process_fps=29.78
+[2026-03-22 14:03:04] [Info] [osd_0] [handle] process_fps=29.94
+[2026-03-22 14:03:04] [Info] [video_des_0] [handle] process_fps=29.88
+[2026-03-22 14:03:04] [Info] [file_src_0] [dispatch] process_fps=29.81
+[2026-03-22 14:03:04] [Info] [yolo26_0] [handle] process_fps=30.98
+[2026-03-22 14:03:04] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:03:04] [Info] [nanotrack_0] [handle] process_fps=30.74
+[2026-03-22 14:03:05] [Info] [file_src_0] current_fps=30.08 avg_fps=30.01 frames=3767
+[2026-03-22 14:03:05] [Info] [screen_des_0] [handle] process_fps=29.25
+[2026-03-22 14:03:05] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-22 14:03:05] [Info] [osd_0] [handle] process_fps=30.48
+[2026-03-22 14:03:05] [Info] [file_src_0] [dispatch] process_fps=29.76
+[2026-03-22 14:03:05] [Info] [yolo26_0] [handle] process_fps=29.30
+[2026-03-22 14:03:05] [Info] [yolo26_pre_0] [handle] process_fps=30.00
+[2026-03-22 14:03:05] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-22 14:03:06] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3797
+[2026-03-22 14:03:06] [Info] [screen_des_0] [handle] process_fps=30.97
+[2026-03-22 14:03:06] [Info] [osd_0] [handle] process_fps=29.79
+[2026-03-22 14:03:06] [Info] [video_des_0] [handle] process_fps=29.52
+[2026-03-22 14:03:06] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:03:06] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-22 14:03:06] [Info] [yolo26_0] [handle] process_fps=30.45
+[2026-03-22 14:03:06] [Info] [nanotrack_0] [handle] process_fps=29.76
+[2026-03-22 14:03:06] [Info] [nanotrack_0] TRACKING started: bbox=[1528.0, 969.0, 27.0, 7.0]
+[2026-03-22 14:03:07] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3828
+[2026-03-22 14:03:07] [Info] [screen_des_0] [handle] process_fps=29.87
+[2026-03-22 14:03:07] [Info] [video_des_0] [handle] process_fps=29.00
+[2026-03-22 14:03:07] [Info] [osd_0] [handle] process_fps=29.15
+[2026-03-22 14:03:07] [Info] [file_src_0] [dispatch] process_fps=29.76
+[2026-03-22 14:03:07] [Info] [yolo26_0] [handle] process_fps=29.70
+[2026-03-22 14:03:07] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:03:07] [Info] [nanotrack_0] [handle] process_fps=29.10
+[2026-03-22 14:03:08] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3859
+[2026-03-22 14:03:08] [Info] [screen_des_0] [handle] process_fps=29.35
+[2026-03-22 14:03:08] [Info] [video_des_0] [handle] process_fps=30.69
+[2026-03-22 14:03:08] [Info] [osd_0] [handle] process_fps=30.94
+[2026-03-22 14:03:08] [Info] [file_src_0] [dispatch] process_fps=29.67
+[2026-03-22 14:03:08] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:03:08] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:08] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:03:08] [Info] [yolo26_0] [handle] process_fps=30.42
+[2026-03-22 14:03:08] [Info] [nanotrack_0] [handle] process_fps=30.65
+[2026-03-22 14:03:09] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3889
+[2026-03-22 14:03:09] [Info] [screen_des_0] [handle] process_fps=31.34
+[2026-03-22 14:03:09] [Info] [osd_0] [handle] process_fps=30.13
+[2026-03-22 14:03:09] [Info] [file_src_0] [dispatch] process_fps=29.76
+[2026-03-22 14:03:09] [Info] [video_des_0] [handle] process_fps=30.48
+[2026-03-22 14:03:09] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=3900
+[2026-03-22 14:03:09] [Info] [nanotrack_0] Frame 3900, state=SEARCHING, score=0.000
+[2026-03-22 14:03:09] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-22 14:03:09] [Info] [yolo26_0] [handle] process_fps=29.35
+[2026-03-22 14:03:09] [Info] [nanotrack_0] [handle] process_fps=30.77
+[2026-03-22 14:03:10] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3920
+[2026-03-22 14:03:10] [Info] [screen_des_0] [handle] process_fps=29.88
+[2026-03-22 14:03:10] [Info] [file_src_0] [dispatch] process_fps=30.66
+[2026-03-22 14:03:10] [Info] [osd_0] [handle] process_fps=29.71
+[2026-03-22 14:03:10] [Info] [video_des_0] [handle] process_fps=29.68
+[2026-03-22 14:03:10] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:03:10] [Info] [yolo26_0] [handle] process_fps=30.56
+[2026-03-22 14:03:10] [Info] [nanotrack_0] [handle] process_fps=29.67
+[2026-03-22 14:03:11] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3950
+[2026-03-22 14:03:11] [Info] [screen_des_0] [handle] process_fps=29.47
+[2026-03-22 14:03:11] [Info] [file_src_0] [dispatch] process_fps=29.67
+[2026-03-22 14:03:11] [Info] [osd_0] [handle] process_fps=29.77
+[2026-03-22 14:03:11] [Info] [video_des_0] [handle] process_fps=29.77
+[2026-03-22 14:03:11] [Info] [yolo26_pre_0] [handle] process_fps=29.38
+[2026-03-22 14:03:11] [Info] [yolo26_0] [handle] process_fps=29.73
+[2026-03-22 14:03:11] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:03:12] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3980
+[2026-03-22 14:03:12] [Info] [screen_des_0] [handle] process_fps=30.91
+[2026-03-22 14:03:12] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-22 14:03:12] [Info] [osd_0] [handle] process_fps=30.56
+[2026-03-22 14:03:12] [Info] [video_des_0] [handle] process_fps=30.53
+[2026-03-22 14:03:12] [Info] [yolo26_pre_0] [handle] process_fps=30.72
+[2026-03-22 14:03:12] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:03:12] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-22 14:03:13] [Info] [file_src_0] current_fps=29.94 avg_fps=30.01 frames=4010
+[2026-03-22 14:03:13] [Info] [screen_des_0] [handle] process_fps=28.97
+[2026-03-22 14:03:13] [Info] [file_src_0] [dispatch] process_fps=29.79
+[2026-03-22 14:03:13] [Info] [osd_0] [handle] process_fps=30.10
+[2026-03-22 14:03:13] [Info] [yolo26_pre_0] [handle] process_fps=29.82
+[2026-03-22 14:03:13] [Info] [video_des_0] [handle] process_fps=30.13
+[2026-03-22 14:03:13] [Info] [yolo26_0] [handle] process_fps=30.19
+[2026-03-22 14:03:13] [Info] [nanotrack_0] [handle] process_fps=29.21
+[2026-03-22 14:03:14] [Info] [file_src_0] current_fps=30.05 avg_fps=30.01 frames=4041
+[2026-03-22 14:03:14] [Info] [screen_des_0] [handle] process_fps=29.84
+[2026-03-22 14:03:14] [Info] [file_src_0] [dispatch] process_fps=29.64
+[2026-03-22 14:03:14] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-22 14:03:14] [Info] [osd_0] [handle] process_fps=29.56
+[2026-03-22 14:03:14] [Info] [video_des_0] [handle] process_fps=29.53
+[2026-03-22 14:03:14] [Info] [yolo26_0] [handle] process_fps=29.82
+[2026-03-22 14:03:14] [Info] [nanotrack_0] [handle] process_fps=30.77
+[2026-03-22 14:03:15] [Info] [file_src_0] current_fps=30.01 avg_fps=30.01 frames=4072
+[2026-03-22 14:03:15] [Info] [screen_des_0] [handle] process_fps=30.45
+[2026-03-22 14:03:15] [Info] [file_src_0] [dispatch] process_fps=30.45
+[2026-03-22 14:03:15] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:03:15] [Info] [video_des_0] [handle] process_fps=30.85
+[2026-03-22 14:03:15] [Info] [osd_0] [handle] process_fps=30.19
+[2026-03-22 14:03:15] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:03:15] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:03:16] [Info] [file_src_0] current_fps=29.96 avg_fps=30.01 frames=4102
+[2026-03-22 14:03:16] [Info] [screen_des_0] [handle] process_fps=30.85
+[2026-03-22 14:03:16] [Info] [file_src_0] [dispatch] process_fps=30.21
+[2026-03-22 14:03:16] [Info] [yolo26_pre_0] [handle] process_fps=30.00
+[2026-03-22 14:03:16] [Info] [video_des_0] [handle] process_fps=29.78
+[2026-03-22 14:03:16] [Info] [osd_0] [handle] process_fps=30.05
+[2026-03-22 14:03:16] [Info] [yolo26_0] [handle] process_fps=30.80
+[2026-03-22 14:03:17] [Info] [nanotrack_0] [handle] process_fps=30.45
+[2026-03-22 14:03:17] [Info] [file_src_0] current_fps=29.85 avg_fps=30.01 frames=4133
+[2026-03-22 14:03:17] [Info] [screen_des_0] [handle] process_fps=28.52
+[2026-03-22 14:03:17] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:03:17] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-22 14:03:17] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-22 14:03:17] [Info] [osd_0] [handle] process_fps=30.25
+[2026-03-22 14:03:17] [Info] [yolo26_0] [handle] process_fps=29.50
+[2026-03-22 14:03:18] [Info] [nanotrack_0] [handle] process_fps=29.44
+[2026-03-22 14:03:18] [Info] [file_src_0] current_fps=30.05 avg_fps=30.01 frames=4164
+[2026-03-22 14:03:18] [Info] [screen_des_0] [handle] process_fps=31.81
+[2026-03-22 14:03:18] [Info] [file_src_0] [dispatch] process_fps=29.53
+[2026-03-22 14:03:18] [Info] [yolo26_pre_0] [handle] process_fps=29.72
+[2026-03-22 14:03:18] [Info] [video_des_0] [handle] process_fps=28.13
+[2026-03-22 14:03:18] [Info] [osd_0] [handle] process_fps=29.62
+[2026-03-22 14:03:18] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-22 14:03:19] [Info] [nanotrack_0] [handle] process_fps=30.45
+[2026-03-22 14:03:19] [Info] [file_src_0] current_fps=30.14 avg_fps=30.01 frames=4195
+[2026-03-22 14:03:19] [Info] [screen_des_0] [handle] process_fps=29.94
+[2026-03-22 14:03:19] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=4200
+[2026-03-22 14:03:19] [Info] [nanotrack_0] Frame 4200, state=SEARCHING, score=0.000
+[2026-03-22 14:03:19] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:03:19] [Info] [yolo26_pre_0] [handle] process_fps=29.95
+[2026-03-22 14:03:19] [Info] [video_des_0] [handle] process_fps=30.51
+[2026-03-22 14:03:19] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-22 14:03:19] [Info] [osd_0] [handle] process_fps=29.85
+[2026-03-22 14:03:20] [Info] [nanotrack_0] [handle] process_fps=29.62
+[2026-03-22 14:03:20] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4225
+[2026-03-22 14:03:20] [Info] [screen_des_0] [handle] process_fps=29.79
+[2026-03-22 14:03:20] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:03:20] [Info] [yolo26_pre_0] [handle] process_fps=30.24
+[2026-03-22 14:03:20] [Info] [video_des_0] [handle] process_fps=30.33
+[2026-03-22 14:03:20] [Info] [yolo26_0] [handle] process_fps=30.56
+[2026-03-22 14:03:20] [Info] [osd_0] [handle] process_fps=30.53
+[2026-03-22 14:03:21] [Info] [nanotrack_0] [handle] process_fps=30.48
+[2026-03-22 14:03:21] [Info] [file_src_0] current_fps=29.94 avg_fps=30.01 frames=4255
+[2026-03-22 14:03:21] [Info] [screen_des_0] [handle] process_fps=28.86
+[2026-03-22 14:03:21] [Info] [file_src_0] [dispatch] process_fps=29.95
+[2026-03-22 14:03:21] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:03:21] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-22 14:03:21] [Info] [yolo26_0] [handle] process_fps=29.97
+[2026-03-22 14:03:21] [Info] [osd_0] [handle] process_fps=30.97
+[2026-03-22 14:03:22] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:03:22] [Info] [file_src_0] current_fps=30.06 avg_fps=30.01 frames=4286
+[2026-03-22 14:03:22] [Info] [screen_des_0] [handle] process_fps=31.50
+[2026-03-22 14:03:22] [Info] [file_src_0] [dispatch] process_fps=29.64
+[2026-03-22 14:03:22] [Info] [yolo26_pre_0] [handle] process_fps=29.41
+[2026-03-22 14:03:22] [Info] [video_des_0] [handle] process_fps=28.79
+[2026-03-22 14:03:23] [Info] [yolo26_0] [handle] process_fps=29.82
+[2026-03-22 14:03:23] [Info] [osd_0] [handle] process_fps=28.92
+[2026-03-22 14:03:23] [Info] [nanotrack_0] [handle] process_fps=30.30
+[2026-03-22 14:03:23] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4317
+[2026-03-22 14:03:23] [Info] [screen_des_0] [handle] process_fps=29.41
+[2026-03-22 14:03:23] [Info] [file_src_0] [dispatch] process_fps=30.45
+[2026-03-22 14:03:23] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:03:23] [Info] [video_des_0] [handle] process_fps=31.59
+[2026-03-22 14:03:24] [Info] [yolo26_0] [handle] process_fps=30.10
+[2026-03-22 14:03:24] [Info] [osd_0] [handle] process_fps=30.10
+[2026-03-22 14:03:24] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:03:24] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4347
+[2026-03-22 14:03:24] [Info] [screen_des_0] [handle] process_fps=29.44
+[2026-03-22 14:03:24] [Info] [file_src_0] [dispatch] process_fps=29.95
+[2026-03-22 14:03:24] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-22 14:03:24] [Info] [video_des_0] [handle] process_fps=29.30
+[2026-03-22 14:03:25] [Info] [yolo26_0] [handle] process_fps=30.56
+[2026-03-22 14:03:25] [Info] [osd_0] [handle] process_fps=30.56
+[2026-03-22 14:03:25] [Info] [nanotrack_0] [handle] process_fps=29.76
+[2026-03-22 14:03:25] [Info] [nanotrack_0] TRACKING started: bbox=[1069.0, 19.0, 50.0, 28.0]
+[2026-03-22 14:03:25] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4378
+[2026-03-22 14:03:25] [Info] [screen_des_0] [handle] process_fps=29.27
+[2026-03-22 14:03:25] [Info] [file_src_0] [dispatch] process_fps=29.98
+[2026-03-22 14:03:25] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:03:26] [Info] [video_des_0] [handle] process_fps=30.97
+[2026-03-22 14:03:26] [Info] [yolo26_0] [handle] process_fps=29.27
+[2026-03-22 14:03:26] [Info] [osd_0] [handle] process_fps=29.01
+[2026-03-22 14:03:26] [Info] [nanotrack_0] [handle] process_fps=29.33
+[2026-03-22 14:03:26] [Info] [file_src_0] current_fps=29.72 avg_fps=30.01 frames=4409
+[2026-03-22 14:03:26] [Info] [screen_des_0] [handle] process_fps=31.00
+[2026-03-22 14:03:26] [Info] [file_src_0] [dispatch] process_fps=29.44
+[2026-03-22 14:03:26] [Info] [yolo26_pre_0] [handle] process_fps=29.85
+[2026-03-22 14:03:27] [Info] [video_des_0] [handle] process_fps=28.68
+[2026-03-22 14:03:27] [Info] [osd_0] [handle] process_fps=30.57
+[2026-03-22 14:03:27] [Info] [yolo26_0] [handle] process_fps=30.45
+[2026-03-22 14:03:27] [Info] [nanotrack_0] [handle] process_fps=30.33
+[2026-03-22 14:03:27] [Info] [file_src_0] current_fps=30.29 avg_fps=30.01 frames=4440
+[2026-03-22 14:03:27] [Info] [screen_des_0] [handle] process_fps=29.22
+[2026-03-22 14:03:27] [Info] [file_src_0] [dispatch] process_fps=30.75
+[2026-03-22 14:03:27] [Info] [yolo26_pre_0] [handle] process_fps=30.45
+[2026-03-22 14:03:28] [Info] [video_des_0] [handle] process_fps=30.60
+[2026-03-22 14:03:28] [Info] [osd_0] [handle] process_fps=29.67
+[2026-03-22 14:03:28] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-22 14:03:28] [Info] [nanotrack_0] [handle] process_fps=29.94
+[2026-03-22 14:03:28] [Info] [file_src_0] current_fps=29.93 avg_fps=30.01 frames=4470
+[2026-03-22 14:03:28] [Info] [screen_des_0] [handle] process_fps=29.95
+[2026-03-22 14:03:28] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-22 14:03:28] [Info] [yolo26_pre_0] [handle] process_fps=30.13
+[2026-03-22 14:03:29] [Info] [video_des_0] [handle] process_fps=29.92
+[2026-03-22 14:03:29] [Info] [osd_0] [handle] process_fps=29.84
+[2026-03-22 14:03:29] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:03:29] [Info] [nanotrack_0] [handle] process_fps=29.67
+[2026-03-22 14:03:29] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=4500
+[2026-03-22 14:03:29] [Info] [file_src_0] current_fps=30.07 avg_fps=30.01 frames=4501
+[2026-03-22 14:03:29] [Info] [nanotrack_0] Frame 4500, state=TRACKING, score=1.000
+[2026-03-22 14:03:29] [Info] [screen_des_0] [handle] process_fps=30.89
+[2026-03-22 14:03:29] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-22 14:03:29] [Info] [yolo26_pre_0] [handle] process_fps=29.38
+[2026-03-22 14:03:30] [Info] [video_des_0] [handle] process_fps=29.79
+[2026-03-22 14:03:30] [Info] [osd_0] [handle] process_fps=29.59
+[2026-03-22 14:03:30] [Info] [nanotrack_0] [handle] process_fps=30.60
+[2026-03-22 14:03:30] [Info] [yolo26_0] [handle] process_fps=30.33
+[2026-03-22 14:03:30] [Info] [file_src_0] current_fps=29.97 avg_fps=30.01 frames=4531
+[2026-03-22 14:03:30] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:30] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:30] [Info] [screen_des_0] [handle] process_fps=30.97
+[2026-03-22 14:03:30] [Info] [nanotrack_0] TRACKING started: bbox=[1074.0, 135.0, 41.0, 15.0]
+[2026-03-22 14:03:30] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:03:30] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:30] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:30] [Info] [nanotrack_0] TRACKING started: bbox=[1067.0, 85.0, 48.0, 18.0]
+[2026-03-22 14:03:31] [Info] [yolo26_pre_0] [handle] process_fps=30.36
+[2026-03-22 14:03:31] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:31] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:31] [Info] [video_des_0] [handle] process_fps=29.73
+[2026-03-22 14:03:31] [Info] [nanotrack_0] TRACKING started: bbox=[1056.0, 7.0, 47.0, 15.0]
+[2026-03-22 14:03:31] [Info] [osd_0] [handle] process_fps=30.13
+[2026-03-22 14:03:31] [Info] [nanotrack_0] [handle] process_fps=29.59
+[2026-03-22 14:03:31] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-22 14:03:31] [Info] [file_src_0] current_fps=30.03 avg_fps=30.01 frames=4562
+[2026-03-22 14:03:31] [Info] [screen_des_0] [handle] process_fps=28.49
+[2026-03-22 14:03:31] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:03:32] [Info] [yolo26_pre_0] [handle] process_fps=29.79
+[2026-03-22 14:03:32] [Info] [video_des_0] [handle] process_fps=30.74
+[2026-03-22 14:03:32] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:03:32] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:32] [Info] [nanotrack_0] [handle] process_fps=30.97
+[2026-03-22 14:03:32] [Info] [osd_0] [handle] process_fps=31.25
+[2026-03-22 14:03:32] [Info] [yolo26_0] [handle] process_fps=30.56
+[2026-03-22 14:03:32] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4592
+[2026-03-22 14:03:32] [Info] [screen_des_0] [handle] process_fps=31.34
+[2026-03-22 14:03:32] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:03:33] [Info] [yolo26_pre_0] [handle] process_fps=30.54
+[2026-03-22 14:03:33] [Info] [video_des_0] [handle] process_fps=30.92
+[2026-03-22 14:03:33] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-22 14:03:33] [Info] [osd_0] [handle] process_fps=29.70
+[2026-03-22 14:03:33] [Info] [yolo26_0] [handle] process_fps=29.53
+[2026-03-22 14:03:33] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4623
+[2026-03-22 14:03:33] [Info] [screen_des_0] [handle] process_fps=28.87
+[2026-03-22 14:03:33] [Info] [file_src_0] [dispatch] process_fps=30.01
+[2026-03-22 14:03:34] [Info] [yolo26_pre_0] [handle] process_fps=29.64
+[2026-03-22 14:03:34] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-22 14:03:34] [Info] [nanotrack_0] [handle] process_fps=30.56
+[2026-03-22 14:03:34] [Info] [osd_0] [handle] process_fps=30.53
+[2026-03-22 14:03:34] [Info] [yolo26_0] [handle] process_fps=29.96
+[2026-03-22 14:03:34] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4654
+[2026-03-22 14:03:34] [Info] [screen_des_0] [handle] process_fps=31.47
+[2026-03-22 14:03:34] [Info] [file_src_0] [dispatch] process_fps=29.75
+[2026-03-22 14:03:35] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:03:35] [Info] [video_des_0] [handle] process_fps=29.88
+[2026-03-22 14:03:35] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-22 14:03:35] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:03:35] [Info] [yolo26_0] [handle] process_fps=30.08
+[2026-03-22 14:03:35] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4685
+[2026-03-22 14:03:35] [Info] [screen_des_0] [handle] process_fps=29.88
+[2026-03-22 14:03:35] [Info] [file_src_0] [dispatch] process_fps=30.04
+[2026-03-22 14:03:36] [Info] [yolo26_pre_0] [handle] process_fps=29.95
+[2026-03-22 14:03:36] [Info] [video_des_0] [handle] process_fps=30.10
+[2026-03-22 14:03:36] [Info] [nanotrack_0] [handle] process_fps=29.24
+[2026-03-22 14:03:36] [Info] [osd_0] [handle] process_fps=29.24
+[2026-03-22 14:03:36] [Info] [yolo26_0] [handle] process_fps=29.97
+[2026-03-22 14:03:36] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4715
+[2026-03-22 14:03:36] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:03:36] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:03:37] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-22 14:03:37] [Info] [video_des_0] [handle] process_fps=29.92
+[2026-03-22 14:03:37] [Info] [nanotrack_0] [handle] process_fps=30.36
+[2026-03-22 14:03:37] [Info] [osd_0] [handle] process_fps=30.30
+[2026-03-22 14:03:37] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-22 14:03:37] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4746
+[2026-03-22 14:03:37] [Info] [screen_des_0] [handle] process_fps=29.44
+[2026-03-22 14:03:37] [Info] [file_src_0] [dispatch] process_fps=30.60
+[2026-03-22 14:03:38] [Info] [yolo26_pre_0] [handle] process_fps=29.89
+[2026-03-22 14:03:38] [Info] [video_des_0] [handle] process_fps=29.88
+[2026-03-22 14:03:38] [Info] [nanotrack_0] [handle] process_fps=30.16
+[2026-03-22 14:03:38] [Info] [osd_0] [handle] process_fps=30.19
+[2026-03-22 14:03:38] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=4776
+[2026-03-22 14:03:38] [Info] [yolo26_0] [handle] process_fps=29.96
+[2026-03-22 14:03:38] [Info] [screen_des_0] [handle] process_fps=29.87
+[2026-03-22 14:03:38] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:03:39] [Info] [yolo26_pre_0] [handle] process_fps=30.54
+[2026-03-22 14:03:39] [Info] [video_des_0] [handle] process_fps=30.08
+[2026-03-22 14:03:39] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=4800
+[2026-03-22 14:03:39] [Info] [nanotrack_0] Frame 4800, state=SEARCHING, score=0.000
+[2026-03-22 14:03:39] [Info] [file_src_0] run done ok=1 frames=4801 avg_fps=30.00
+[2026-03-22 14:03:39] [Info] [file_src_0] demux ready w=1920 h=1080 fps=30 codec=7
+[2026-03-22 14:03:39] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:03:39] [Info] [osd_0] [handle] process_fps=29.94
+[2026-03-22 14:03:39] [Info] [nanotrack_0] TRACKING started: bbox=[1596.0, 555.0, 28.0, 15.0]
+[2026-03-22 14:03:39] [Info] [yolo26_0] [handle] process_fps=28.68
+[2026-03-22 14:03:39] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:39] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:39] [Info] [nanotrack_0] TRACKING started: bbox=[1534.0, 545.0, 24.0, 12.0]
+[2026-03-22 14:03:39] [Info] [screen_des_0] [handle] process_fps=30.82
+[2026-03-22 14:03:39] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:39] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:39] [Info] [nanotrack_0] TRACKING started: bbox=[1508.0, 542.0, 20.0, 10.0]
+[2026-03-22 14:03:39] [Info] [file_src_0] [dispatch] process_fps=28.77
+[2026-03-22 14:03:40] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:40] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:40] [Info] [nanotrack_0] TRACKING started: bbox=[1466.0, 533.0, 23.0, 13.0]
+[2026-03-22 14:03:40] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:40] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:40] [Info] [nanotrack_0] TRACKING started: bbox=[1433.0, 527.0, 30.0, 15.0]
+[2026-03-22 14:03:40] [Info] [yolo26_pre_0] [handle] process_fps=28.54
+[2026-03-22 14:03:40] [Info] [video_des_0] [handle] process_fps=27.32
+[2026-03-22 14:03:40] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:40] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:40] [Info] [nanotrack_0] TRACKING started: bbox=[1319.0, 507.0, 22.0, 14.0]
+[2026-03-22 14:03:40] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:40] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:40] [Info] [file_src_0] current_fps=30.00 avg_fps=31.00 frames=31
+[2026-03-22 14:03:40] [Info] [nanotrack_0] TRACKING started: bbox=[1288.0, 503.0, 22.0, 12.0]
+[2026-03-22 14:03:40] [Info] [nanotrack_0] [handle] process_fps=28.52
+[2026-03-22 14:03:40] [Info] [osd_0] [handle] process_fps=28.46
+[2026-03-22 14:03:40] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:40] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:40] [Info] [nanotrack_0] TRACKING started: bbox=[1232.0, 493.0, 34.0, 17.0]
+[2026-03-22 14:03:40] [Info] [yolo26_0] [handle] process_fps=29.96
+[2026-03-22 14:03:40] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:40] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:40] [Info] [nanotrack_0] TRACKING started: bbox=[1157.0, 480.0, 23.0, 13.0]
+[2026-03-22 14:03:40] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:40] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:40] [Info] [screen_des_0] [handle] process_fps=30.39
+[2026-03-22 14:03:40] [Info] [nanotrack_0] TRACKING started: bbox=[1121.0, 473.0, 25.0, 15.0]
+[2026-03-22 14:03:40] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:03:41] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:41] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:41] [Info] [nanotrack_0] TRACKING started: bbox=[1070.0, 465.0, 25.0, 12.0]
+[2026-03-22 14:03:41] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:41] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:41] [Info] [nanotrack_0] TRACKING started: bbox=[1028.0, 457.0, 35.0, 16.0]
+[2026-03-22 14:03:41] [Info] [yolo26_pre_0] [handle] process_fps=29.61
+[2026-03-22 14:03:41] [Info] [video_des_0] [handle] process_fps=30.74
+[2026-03-22 14:03:41] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:41] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:41] [Info] [nanotrack_0] TRACKING started: bbox=[894.0, 430.0, 27.0, 18.0]
+[2026-03-22 14:03:41] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:41] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:41] [Info] [nanotrack_0] TRACKING started: bbox=[862.0, 425.0, 26.0, 17.0]
+[2026-03-22 14:03:41] [Info] [file_src_0] current_fps=29.93 avg_fps=30.46 frames=62
+[2026-03-22 14:03:41] [Info] [nanotrack_0] [handle] process_fps=29.36
+[2026-03-22 14:03:41] [Info] [osd_0] [handle] process_fps=29.25
+[2026-03-22 14:03:41] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-22 14:03:41] [Info] [screen_des_0] [handle] process_fps=28.77
+[2026-03-22 14:03:42] [Info] [file_src_0] [dispatch] process_fps=29.55
+[2026-03-22 14:03:42] [Info] [yolo26_pre_0] [handle] process_fps=30.45
+[2026-03-22 14:03:42] [Info] [video_des_0] [handle] process_fps=30.01
+[2026-03-22 14:03:42] [Info] [file_src_0] current_fps=30.07 avg_fps=30.33 frames=93
+[2026-03-22 14:03:42] [Info] [nanotrack_0] [handle] process_fps=30.45
+[2026-03-22 14:03:42] [Info] [osd_0] [handle] process_fps=30.56
+[2026-03-22 14:03:42] [Info] [yolo26_0] [handle] process_fps=30.36
+[2026-03-22 14:03:42] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:42] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:42] [Info] [nanotrack_0] TRACKING started: bbox=[270.0, 1056.0, 18.0, 7.0]
+[2026-03-22 14:03:42] [Info] [screen_des_0] [handle] process_fps=30.94
+[2026-03-22 14:03:42] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:03:42] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:03:42] [Info] [nanotrack_0] TRACKING started: bbox=[560.0, 417.0, 25.0, 16.0]
+[2026-03-22 14:03:43] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-22 14:03:43] [Info] [yolo26_pre_0] [handle] process_fps=29.53
+[2026-03-22 14:03:43] [Info] [video_des_0] [handle] process_fps=28.90
+[2026-03-22 14:03:43] [Info] [file_src_0] current_fps=30.00 avg_fps=30.24 frames=123
+[2026-03-22 14:03:43] [Info] [nanotrack_0] [handle] process_fps=30.69
+[2026-03-22 14:03:43] [Info] [osd_0] [handle] process_fps=30.60
+[2026-03-22 14:03:43] [Info] [yolo26_0] [handle] process_fps=29.47
+[2026-03-22 14:03:43] [Info] [screen_des_0] [handle] process_fps=29.50
+[2026-03-22 14:03:44] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:03:44] [Info] [yolo26_pre_0] [handle] process_fps=30.60
+[2026-03-22 14:03:44] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-22 14:03:44] [Info] [file_src_0] current_fps=30.00 avg_fps=30.20 frames=154
+[2026-03-22 14:03:44] [Info] [nanotrack_0] [handle] process_fps=28.86
+[2026-03-22 14:03:44] [Info] [osd_0] [handle] process_fps=28.94
+[2026-03-22 14:03:44] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-22 14:03:45] [Info] [screen_des_0] [handle] process_fps=29.96
+[2026-03-22 14:03:45] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:03:45] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-22 14:03:45] [Info] [video_des_0] [handle] process_fps=30.65
+[2026-03-22 14:03:45] [Info] [file_src_0] current_fps=29.97 avg_fps=30.16 frames=184
+[2026-03-22 14:03:45] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:03:45] [Info] [osd_0] [handle] process_fps=29.97
+[2026-03-22 14:03:45] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-22 14:03:46] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-22 14:03:46] [Info] [screen_des_0] [handle] process_fps=29.17
+[2026-03-22 14:03:46] [Info] [yolo26_pre_0] [handle] process_fps=29.59
+[2026-03-22 14:03:46] [Info] [video_des_0] [handle] process_fps=29.59
+[2026-03-22 14:03:46] [Info] [file_src_0] current_fps=30.02 avg_fps=30.14 frames=215
+[2026-03-22 14:03:46] [Info] [nanotrack_0] [handle] process_fps=30.33
+[2026-03-22 14:03:46] [Info] [osd_0] [handle] process_fps=30.33
+[2026-03-22 14:03:47] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-22 14:03:47] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-22 14:03:47] [Info] [screen_des_0] [handle] process_fps=31.10
+[2026-03-22 14:03:47] [Info] [yolo26_pre_0] [handle] process_fps=30.45
+[2026-03-22 14:03:47] [Info] [video_des_0] [handle] process_fps=28.63
+[2026-03-22 14:03:47] [Info] [file_src_0] current_fps=30.00 avg_fps=30.12 frames=246
+[2026-03-22 14:03:47] [Info] [nanotrack_0] [handle] process_fps=30.10
+[2026-03-22 14:03:47] [Info] [osd_0] [handle] process_fps=30.04
+[2026-03-22 14:03:48] [Info] [yolo26_0] [handle] process_fps=30.53
+[2026-03-22 14:03:48] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-22 14:03:48] [Info] [screen_des_0] [handle] process_fps=30.72
+[2026-03-22 14:03:48] [Info] [yolo26_pre_0] [handle] process_fps=29.36
+[2026-03-22 14:03:48] [Info] [video_des_0] [handle] process_fps=30.59
+[2026-03-22 14:03:48] [Info] [file_src_0] current_fps=30.00 avg_fps=30.11 frames=277
+[2026-03-22 14:03:48] [Info] [nanotrack_0] [handle] process_fps=30.94
+[2026-03-22 14:03:48] [Info] [osd_0] [handle] process_fps=30.97
+[2026-03-22 14:03:49] [Info] [yolo26_0] [handle] process_fps=29.44
+[2026-03-22 14:03:49] [Info] [file_src_0] [dispatch] process_fps=30.45
+[2026-03-22 14:03:49] [Info] [screen_des_0] [handle] process_fps=28.99
+[2026-03-22 14:03:49] [Info] [yolo26_pre_0] [handle] process_fps=30.69
+[2026-03-22 14:03:49] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=5100
+[2026-03-22 14:03:49] [Info] [nanotrack_0] Frame 5100, state=TRACKING, score=1.000
+[2026-03-22 14:03:49] [Info] [video_des_0] [handle] process_fps=31.50
+[2026-03-22 14:03:49] [Info] [file_src_0] current_fps=29.77 avg_fps=30.07 frames=308
+[2026-03-22 14:03:49] [Info] [nanotrack_0] [handle] process_fps=29.50
+[2026-03-22 14:03:49] [Info] [osd_0] [handle] process_fps=29.56
+[2026-03-22 14:03:50] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:03:50] [Info] [file_src_0] [dispatch] process_fps=29.89
+[2026-03-22 14:03:50] [Info] [screen_des_0] [handle] process_fps=30.45
+[2026-03-22 14:03:50] [Info] [yolo26_pre_0] [handle] process_fps=29.82
+[2026-03-22 14:03:50] [Info] [video_des_0] [handle] process_fps=29.79
+[2026-03-22 14:03:50] [Info] [file_src_0] current_fps=30.24 avg_fps=30.09 frames=339
+[2026-03-22 14:03:50] [Info] [nanotrack_0] [handle] process_fps=29.30
+[2026-03-22 14:03:50] [Info] [osd_0] [handle] process_fps=29.24
+[2026-03-22 14:03:51] [Info] [yolo26_0] [handle] process_fps=29.76
+[2026-03-22 14:03:51] [Info] [screen_des_0] [handle] process_fps=29.82
+[2026-03-22 14:03:51] [Info] [file_src_0] [dispatch] process_fps=29.52
+[2026-03-22 14:03:51] [Info] [yolo26_pre_0] [handle] process_fps=29.98
+[2026-03-22 14:03:51] [Info] [video_des_0] [handle] process_fps=29.41
+[2026-03-22 14:03:51] [Info] [file_src_0] current_fps=29.89 avg_fps=30.07 frames=369
+[2026-03-22 14:03:51] [Info] [nanotrack_0] [handle] process_fps=30.33
+[2026-03-22 14:03:51] [Info] [osd_0] [handle] process_fps=30.33
+[2026-03-22 14:03:52] [Info] [yolo26_0] [handle] process_fps=30.92
+[2026-03-22 14:03:52] [Info] [screen_des_0] [handle] process_fps=29.92
+[2026-03-22 14:03:52] [Info] [file_src_0] [dispatch] process_fps=30.42
+[2026-03-22 14:03:52] [Info] [yolo26_pre_0] [handle] process_fps=30.45
+[2026-03-22 14:03:52] [Info] [video_des_0] [handle] process_fps=31.19
+[2026-03-22 14:03:52] [Info] [file_src_0] current_fps=30.11 avg_fps=30.08 frames=400
+[2026-03-22 14:03:52] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:03:52] [Info] [nanotrack_0] [handle] process_fps=30.54
+[2026-03-22 14:03:53] [Info] [yolo26_0] [handle] process_fps=29.30
+[2026-03-22 14:03:53] [Info] [file_src_0] [dispatch] process_fps=29.36
+[2026-03-22 14:03:53] [Info] [screen_des_0] [handle] process_fps=29.00
+[2026-03-22 14:03:53] [Info] [yolo26_pre_0] [handle] process_fps=29.85
+[2026-03-22 14:03:53] [Info] [video_des_0] [handle] process_fps=28.49
+[2026-03-22 14:03:53] [Info] [file_src_0] current_fps=29.86 avg_fps=30.06 frames=430
+[2026-03-22 14:03:53] [Info] [osd_0] [handle] process_fps=30.51
+[2026-03-22 14:03:53] [Info] [nanotrack_0] [handle] process_fps=29.78
+[2026-03-22 14:03:54] [Info] [yolo26_0] [handle] process_fps=30.98
+[2026-03-22 14:03:54] [Info] [screen_des_0] [handle] process_fps=31.90
+[2026-03-22 14:03:54] [Info] [file_src_0] [dispatch] process_fps=30.39
+[2026-03-22 14:03:54] [Info] [yolo26_pre_0] [handle] process_fps=29.62
+[2026-03-22 14:03:54] [Info] [video_des_0] [handle] process_fps=31.13
+[2026-03-22 14:03:54] [Info] [file_src_0] current_fps=30.14 avg_fps=30.07 frames=461
+[2026-03-22 14:03:54] [Info] [nanotrack_0] [handle] process_fps=29.33
+[2026-03-22 14:03:54] [Info] [osd_0] [handle] process_fps=29.14
+[2026-03-22 14:03:55] [Info] [yolo26_0] [handle] process_fps=29.59
+[2026-03-22 14:03:55] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-22 14:03:55] [Info] [screen_des_0] [handle] process_fps=27.88
+[2026-03-22 14:03:55] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:03:55] [Info] [video_des_0] [handle] process_fps=29.56
+[2026-03-22 14:03:55] [Info] [file_src_0] current_fps=29.90 avg_fps=30.06 frames=491
+[2026-03-22 14:03:55] [Info] [nanotrack_0] [handle] process_fps=30.97
+[2026-03-22 14:03:55] [Info] [osd_0] [handle] process_fps=31.00
+[2026-03-22 14:03:56] [Info] [yolo26_0] [handle] process_fps=29.73
+[2026-03-22 14:03:56] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-22 14:03:56] [Info] [screen_des_0] [handle] process_fps=30.86
+[2026-03-22 14:03:56] [Info] [yolo26_pre_0] [handle] process_fps=30.04
+[2026-03-22 14:03:56] [Info] [video_des_0] [handle] process_fps=29.59
+[2026-03-22 14:03:56] [Info] [file_src_0] current_fps=30.03 avg_fps=30.05 frames=522
+[2026-03-22 14:03:57] [Info] [nanotrack_0] [handle] process_fps=29.92
+[2026-03-22 14:03:57] [Info] [osd_0] [handle] process_fps=29.69
+[2026-03-22 14:03:57] [Info] [yolo26_0] [handle] process_fps=30.19
+[2026-03-22 14:03:57] [Info] [file_src_0] [dispatch] process_fps=29.88
+[2026-03-22 14:03:57] [Info] [screen_des_0] [handle] process_fps=30.91
+[2026-03-22 14:03:57] [Info] [yolo26_pre_0] [handle] process_fps=29.89
+[2026-03-22 14:03:57] [Info] [video_des_0] [handle] process_fps=30.33
+[2026-03-22 14:03:57] [Info] [file_src_0] current_fps=30.06 avg_fps=30.05 frames=553
+[2026-03-22 14:03:58] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:03:58] [Info] [osd_0] [handle] process_fps=30.19
+[2026-03-22 14:03:58] [Info] [yolo26_0] [handle] process_fps=30.48
+[2026-03-22 14:03:58] [Info] [file_src_0] [dispatch] process_fps=29.70
+[2026-03-22 14:03:58] [Info] [screen_des_0] [handle] process_fps=29.27
+[2026-03-22 14:03:58] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:03:58] [Info] [video_des_0] [handle] process_fps=29.84
+[2026-03-22 14:03:58] [Info] [file_src_0] current_fps=29.96 avg_fps=30.05 frames=583
+[2026-03-22 14:03:59] [Info] [nanotrack_0] [handle] process_fps=29.56
+[2026-03-22 14:03:59] [Info] [osd_0] [handle] process_fps=29.47
+[2026-03-22 14:03:59] [Info] [yolo26_0] [handle] process_fps=30.02
+[2026-03-22 14:03:59] [Info] [file_src_0] [dispatch] process_fps=30.19
+[2026-03-22 14:03:59] [Info] [screen_des_0] [handle] process_fps=31.00
+[2026-03-22 14:03:59] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=5400
+[2026-03-22 14:03:59] [Info] [nanotrack_0] Frame 5400, state=TRACKING, score=1.000
+[2026-03-22 14:03:59] [Info] [yolo26_pre_0] [handle] process_fps=30.57
+[2026-03-22 14:03:59] [Info] [video_des_0] [handle] process_fps=30.45
+[2026-03-22 14:03:59] [Info] [file_src_0] current_fps=29.98 avg_fps=30.05 frames=614
+[2026-03-22 14:04:00] [Info] [nanotrack_0] [handle] process_fps=30.25
+[2026-03-22 14:04:00] [Info] [osd_0] [handle] process_fps=30.25
+[2026-03-22 14:04:00] [Info] [yolo26_0] [handle] process_fps=29.35
+[2026-03-22 14:04:00] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:04:00] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-22 14:04:00] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-22 14:04:00] [Info] [video_des_0] [handle] process_fps=30.13
+[2026-03-22 14:04:01] [Info] [file_src_0] current_fps=30.06 avg_fps=30.05 frames=645
+[2026-03-22 14:04:01] [Info] [nanotrack_0] [handle] process_fps=30.69
+[2026-03-22 14:04:01] [Info] [osd_0] [handle] process_fps=30.66
+[2026-03-22 14:04:01] [Info] [yolo26_0] [handle] process_fps=30.19
+[2026-03-22 14:04:01] [Info] [screen_des_0] [handle] process_fps=29.79
+[2026-03-22 14:04:01] [Info] [file_src_0] [dispatch] process_fps=29.87
+[2026-03-22 14:04:01] [Info] [yolo26_pre_0] [handle] process_fps=29.81
+[2026-03-22 14:04:01] [Info] [video_des_0] [handle] process_fps=29.64
+[2026-03-22 14:04:02] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=676
+[2026-03-22 14:04:02] [Info] [nanotrack_0] [handle] process_fps=29.67
+[2026-03-22 14:04:02] [Info] [osd_0] [handle] process_fps=29.69
+[2026-03-22 14:04:02] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:04:02] [Info] [yolo26_0] [handle] process_fps=30.05
+[2026-03-22 14:04:02] [Info] [screen_des_0] [handle] process_fps=28.57
+[2026-03-22 14:04:02] [Info] [yolo26_pre_0] [handle] process_fps=30.10
+[2026-03-22 14:04:02] [Info] [video_des_0] [handle] process_fps=29.33
+[2026-03-22 14:04:03] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=707
+[2026-03-22 14:04:03] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:04:03] [Info] [osd_0] [handle] process_fps=30.00
+[2026-03-22 14:04:03] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-22 14:04:03] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:04:03] [Info] [screen_des_0] [handle] process_fps=30.91
+[2026-03-22 14:04:03] [Info] [yolo26_pre_0] [handle] process_fps=30.27
+[2026-03-22 14:04:03] [Info] [video_des_0] [handle] process_fps=31.53
+[2026-03-22 14:04:04] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=737
+[2026-03-22 14:04:04] [Info] [osd_0] [handle] process_fps=30.91
+[2026-03-22 14:04:04] [Info] [nanotrack_0] [handle] process_fps=29.99
+[2026-03-22 14:04:04] [Info] [file_src_0] [dispatch] process_fps=30.13
+[2026-03-22 14:04:04] [Info] [screen_des_0] [handle] process_fps=29.15
+[2026-03-22 14:04:04] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-22 14:04:04] [Info] [yolo26_pre_0] [handle] process_fps=29.38
+[2026-03-22 14:04:04] [Info] [video_des_0] [handle] process_fps=29.64
+[2026-03-22 14:04:05] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=768
+[2026-03-22 14:04:05] [Info] [osd_0] [handle] process_fps=29.97
+[2026-03-22 14:04:05] [Info] [nanotrack_0] [handle] process_fps=30.57
+[2026-03-22 14:04:05] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-22 14:04:05] [Info] [screen_des_0] [handle] process_fps=29.87
+[2026-03-22 14:04:05] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-22 14:04:05] [Info] [yolo26_pre_0] [handle] process_fps=30.57
+[2026-03-22 14:04:05] [Info] [video_des_0] [handle] process_fps=29.79
+[2026-03-22 14:04:06] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=799
+[2026-03-22 14:04:06] [Info] [osd_0] [handle] process_fps=29.59
+[2026-03-22 14:04:06] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-22 14:04:06] [Info] [file_src_0] [dispatch] process_fps=29.62
+[2026-03-22 14:04:06] [Info] [screen_des_0] [handle] process_fps=30.10
+[2026-03-22 14:04:06] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:04:06] [Info] [yolo26_pre_0] [handle] process_fps=29.87
+[2026-03-22 14:04:06] [Info] [video_des_0] [handle] process_fps=29.64
+[2026-03-22 14:04:07] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:04:07] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:07] [Info] [nanotrack_0] TRACKING started: bbox=[531.0, 373.0, 23.0, 7.0]
+[2026-03-22 14:04:07] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:04:07] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:07] [Info] [nanotrack_0] TRACKING started: bbox=[519.0, 355.0, 30.0, 11.0]
+[2026-03-22 14:04:07] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=829
+[2026-03-22 14:04:07] [Info] [osd_0] [handle] process_fps=29.41
+[2026-03-22 14:04:07] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:04:07] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:07] [Info] [nanotrack_0] TRACKING started: bbox=[495.0, 318.0, 25.0, 8.0]
+[2026-03-22 14:04:07] [Info] [nanotrack_0] [handle] process_fps=29.75
+[2026-03-22 14:04:07] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:04:07] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:07] [Info] [nanotrack_0] TRACKING started: bbox=[480.0, 294.0, 24.0, 7.0]
+[2026-03-22 14:04:07] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:04:07] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:07] [Info] [nanotrack_0] TRACKING started: bbox=[469.0, 276.0, 25.0, 8.0]
+[2026-03-22 14:04:07] [Info] [file_src_0] [dispatch] process_fps=29.98
+[2026-03-22 14:04:07] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:04:07] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:07] [Info] [screen_des_0] [handle] process_fps=32.35
+[2026-03-22 14:04:07] [Info] [yolo26_0] [handle] process_fps=29.35
+[2026-03-22 14:04:07] [Info] [nanotrack_0] TRACKING started: bbox=[452.0, 247.0, 28.0, 11.0]
+[2026-03-22 14:04:07] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:04:07] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:07] [Info] [nanotrack_0] TRACKING started: bbox=[436.0, 225.0, 36.0, 16.0]
+[2026-03-22 14:04:07] [Info] [yolo26_pre_0] [handle] process_fps=29.44
+[2026-03-22 14:04:07] [Info] [video_des_0] [handle] process_fps=30.72
+[2026-03-22 14:04:08] [Info] [file_src_0] current_fps=30.00 avg_fps=30.04 frames=859
+[2026-03-22 14:04:08] [Info] [osd_0] [handle] process_fps=30.75
+[2026-03-22 14:04:08] [Info] [nanotrack_0] [handle] process_fps=29.70
+[2026-03-22 14:04:08] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-22 14:04:08] [Info] [screen_des_0] [handle] process_fps=28.91
+[2026-03-22 14:04:08] [Info] [yolo26_0] [handle] process_fps=30.74
+[2026-03-22 14:04:08] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:04:09] [Info] [video_des_0] [handle] process_fps=29.53
+[2026-03-22 14:04:09] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:04:09] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:09] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=890
+[2026-03-22 14:04:09] [Info] [osd_0] [handle] process_fps=29.78
+[2026-03-22 14:04:09] [Info] [nanotrack_0] [handle] process_fps=30.05
+[2026-03-22 14:04:09] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=5700
+[2026-03-22 14:04:09] [Info] [nanotrack_0] Frame 5700, state=SEARCHING, score=0.000
+[2026-03-22 14:04:09] [Info] [file_src_0] [dispatch] process_fps=29.52
+[2026-03-22 14:04:09] [Info] [screen_des_0] [handle] process_fps=30.39
+[2026-03-22 14:04:09] [Info] [yolo26_0] [handle] process_fps=29.53
+[2026-03-22 14:04:09] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:04:10] [Info] [video_des_0] [handle] process_fps=30.97
+[2026-03-22 14:04:10] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=921
+[2026-03-22 14:04:10] [Info] [osd_0] [handle] process_fps=30.16
+[2026-03-22 14:04:10] [Info] [nanotrack_0] [handle] process_fps=30.33
+[2026-03-22 14:04:10] [Info] [file_src_0] [dispatch] process_fps=30.24
+[2026-03-22 14:04:10] [Info] [screen_des_0] [handle] process_fps=29.73
+[2026-03-22 14:04:10] [Info] [yolo26_0] [handle] process_fps=30.08
+[2026-03-22 14:04:10] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-22 14:04:11] [Info] [video_des_0] [handle] process_fps=30.94
+[2026-03-22 14:04:11] [Info] [file_src_0] current_fps=29.88 avg_fps=30.03 frames=951
+[2026-03-22 14:04:11] [Info] [osd_0] [handle] process_fps=30.13
+[2026-03-22 14:04:11] [Info] [nanotrack_0] [handle] process_fps=29.96
+[2026-03-22 14:04:11] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-22 14:04:11] [Info] [screen_des_0] [handle] process_fps=30.45
+[2026-03-22 14:04:11] [Info] [yolo26_0] [handle] process_fps=30.42
+[2026-03-22 14:04:11] [Info] [yolo26_pre_0] [handle] process_fps=30.36
+[2026-03-22 14:04:12] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-22 14:04:12] [Info] [file_src_0] current_fps=30.12 avg_fps=30.03 frames=982
+[2026-03-22 14:04:12] [Info] [osd_0] [handle] process_fps=30.25
+[2026-03-22 14:04:12] [Info] [nanotrack_0] [handle] process_fps=29.85
+[2026-03-22 14:04:12] [Info] [file_src_0] [dispatch] process_fps=30.72
+[2026-03-22 14:04:12] [Info] [screen_des_0] [handle] process_fps=29.04
+[2026-03-22 14:04:12] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:04:12] [Info] [yolo26_0] [handle] process_fps=29.56
+[2026-03-22 14:04:13] [Info] [video_des_0] [handle] process_fps=28.66
+[2026-03-22 14:04:13] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1012
+[2026-03-22 14:04:13] [Info] [osd_0] [handle] process_fps=29.38
+[2026-03-22 14:04:13] [Info] [nanotrack_0] [handle] process_fps=30.42
+[2026-03-22 14:04:13] [Info] [screen_des_0] [handle] process_fps=30.66
+[2026-03-22 14:04:13] [Info] [file_src_0] [dispatch] process_fps=29.41
+[2026-03-22 14:04:13] [Info] [yolo26_pre_0] [handle] process_fps=29.94
+[2026-03-22 14:04:13] [Info] [yolo26_0] [handle] process_fps=30.42
+[2026-03-22 14:04:14] [Info] [video_des_0] [handle] process_fps=30.91
+[2026-03-22 14:04:14] [Info] [file_src_0] current_fps=30.01 avg_fps=30.03 frames=1043
+[2026-03-22 14:04:14] [Info] [osd_0] [handle] process_fps=30.22
+[2026-03-22 14:04:14] [Info] [nanotrack_0] [handle] process_fps=29.64
+[2026-03-22 14:04:14] [Info] [screen_des_0] [handle] process_fps=28.49
+[2026-03-22 14:04:14] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-22 14:04:14] [Info] [yolo26_pre_0] [handle] process_fps=29.95
+[2026-03-22 14:04:14] [Info] [yolo26_0] [handle] process_fps=29.56
+[2026-03-22 14:04:15] [Info] [video_des_0] [handle] process_fps=29.97
+[2026-03-22 14:04:15] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1073
+[2026-03-22 14:04:15] [Info] [osd_0] [handle] process_fps=30.51
+[2026-03-22 14:04:15] [Info] [nanotrack_0] [handle] process_fps=30.25
+[2026-03-22 14:04:15] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:04:15] [Info] [screen_des_0] [handle] process_fps=30.92
+[2026-03-22 14:04:15] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-22 14:04:16] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-22 14:04:16] [Info] [video_des_0] [handle] process_fps=29.84
+[2026-03-22 14:04:16] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1104
+[2026-03-22 14:04:16] [Info] [osd_0] [handle] process_fps=29.53
+[2026-03-22 14:04:16] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:04:16] [Info] [file_src_0] [dispatch] process_fps=29.53
+[2026-03-22 14:04:16] [Info] [screen_des_0] [handle] process_fps=30.36
+[2026-03-22 14:04:16] [Info] [yolo26_pre_0] [handle] process_fps=30.51
+[2026-03-22 14:04:17] [Info] [yolo26_0] [handle] process_fps=30.02
+[2026-03-22 14:04:17] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-22 14:04:17] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1135
+[2026-03-22 14:04:17] [Info] [osd_0] [handle] process_fps=30.53
+[2026-03-22 14:04:17] [Info] [nanotrack_0] [handle] process_fps=30.48
+[2026-03-22 14:04:17] [Info] [screen_des_0] [handle] process_fps=30.30
+[2026-03-22 14:04:17] [Info] [file_src_0] [dispatch] process_fps=30.07
+[2026-03-22 14:04:17] [Info] [yolo26_pre_0] [handle] process_fps=30.00
+[2026-03-22 14:04:18] [Info] [video_des_0] [handle] process_fps=30.97
+[2026-03-22 14:04:18] [Info] [yolo26_0] [handle] process_fps=29.96
+[2026-03-22 14:04:18] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1166
+[2026-03-22 14:04:18] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-22 14:04:18] [Info] [screen_des_0] [handle] process_fps=28.94
+[2026-03-22 14:04:18] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-22 14:04:18] [Info] [yolo26_pre_0] [handle] process_fps=29.82
+[2026-03-22 14:04:18] [Info] [nanotrack_0] [handle] process_fps=29.44
+[2026-03-22 14:04:19] [Info] [video_des_0] [handle] process_fps=28.80
+[2026-03-22 14:04:19] [Info] [yolo26_0] [handle] process_fps=30.36
+[2026-03-22 14:04:19] [Info] [file_src_0] current_fps=30.00 avg_fps=30.03 frames=1196
+[2026-03-22 14:04:19] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=6000
+[2026-03-22 14:04:19] [Info] [nanotrack_0] Frame 6000, state=SEARCHING, score=0.000
+[2026-03-22 14:04:19] [Info] [osd_0] [handle] process_fps=31.00
+[2026-03-22 14:04:19] [Info] [file_src_0] [dispatch] process_fps=30.91
+[2026-03-22 14:04:19] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-22 14:04:19] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-22 14:04:20] [Info] [nanotrack_0] [handle] process_fps=30.25
+[2026-03-22 14:04:20] [Info] [video_des_0] [handle] process_fps=30.45
+[2026-03-22 14:04:20] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-22 14:04:20] [Info] [file_src_0] current_fps=29.98 avg_fps=30.02 frames=1227
+[2026-03-22 14:04:20] [Info] [osd_0] [handle] process_fps=29.16
+[2026-03-22 14:04:20] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:04:20] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-22 14:04:20] [Info] [yolo26_pre_0] [handle] process_fps=29.59
+[2026-03-22 14:04:21] [Info] [nanotrack_0] [handle] process_fps=30.02
+[2026-03-22 14:04:21] [Info] [video_des_0] [handle] process_fps=29.73
+[2026-03-22 14:04:21] [Info] [yolo26_0] [handle] process_fps=29.30
+[2026-03-22 14:04:21] [Info] [file_src_0] current_fps=29.50 avg_fps=30.01 frames=1257
+[2026-03-22 14:04:21] [Info] [osd_0] [handle] process_fps=29.73
+[2026-03-22 14:04:21] [Info] [file_src_0] [dispatch] process_fps=29.50
+[2026-03-22 14:04:21] [Info] [screen_des_0] [handle] process_fps=30.82
+[2026-03-22 14:04:22] [Info] [yolo26_pre_0] [handle] process_fps=30.66
+[2026-03-22 14:04:22] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-22 14:04:22] [Info] [video_des_0] [handle] process_fps=29.79
+[2026-03-22 14:04:22] [Info] [yolo26_0] [handle] process_fps=30.53
+[2026-03-22 14:04:22] [Info] [file_src_0] current_fps=30.39 avg_fps=30.02 frames=1288
+[2026-03-22 14:04:22] [Info] [osd_0] [handle] process_fps=30.33
+[2026-03-22 14:04:22] [Info] [screen_des_0] [handle] process_fps=28.49
+[2026-03-22 14:04:22] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-22 14:04:23] [Info] [yolo26_pre_0] [handle] process_fps=29.76
+[2026-03-22 14:04:23] [Info] [nanotrack_0] [handle] process_fps=30.45
+[2026-03-22 14:04:23] [Info] [video_des_0] [handle] process_fps=30.27
+[2026-03-22 14:04:23] [Info] [yolo26_0] [handle] process_fps=29.96
+[2026-03-22 14:04:23] [Info] [file_src_0] current_fps=29.89 avg_fps=30.02 frames=1319
+[2026-03-22 14:04:23] [Info] [nanotrack_0] TRACKING started: bbox=[1008.0, 32.0, 41.0, 18.0]
+[2026-03-22 14:04:23] [Info] [osd_0] [handle] process_fps=28.96
+[2026-03-22 14:04:23] [Info] [file_src_0] [dispatch] process_fps=29.88
+[2026-03-22 14:04:23] [Info] [screen_des_0] [handle] process_fps=30.36
+[2026-03-22 14:04:24] [Info] [yolo26_pre_0] [handle] process_fps=30.10
+[2026-03-22 14:04:24] [Info] [nanotrack_0] [handle] process_fps=29.15
+[2026-03-22 14:04:24] [Info] [video_des_0] [handle] process_fps=29.38
+[2026-03-22 14:04:24] [Info] [yolo26_0] [handle] process_fps=29.82
+[2026-03-22 14:04:24] [Info] [file_src_0] current_fps=29.90 avg_fps=30.01 frames=1350
+[2026-03-22 14:04:24] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-22 14:04:24] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-22 14:04:24] [Info] [screen_des_0] [handle] process_fps=29.38
+[2026-03-22 14:04:25] [Info] [yolo26_pre_0] [handle] process_fps=29.79
+[2026-03-22 14:04:25] [Info] [nanotrack_0] [handle] process_fps=30.00
+[2026-03-22 14:04:25] [Info] [video_des_0] [handle] process_fps=30.13
+[2026-03-22 14:04:25] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-22 14:04:25] [Info] [file_src_0] current_fps=30.34 avg_fps=30.02 frames=1381
+[2026-03-22 14:04:25] [Info] [osd_0] [handle] process_fps=29.89
+[2026-03-22 14:04:25] [Info] [file_src_0] [dispatch] process_fps=29.62
+[2026-03-22 14:04:25] [Info] [screen_des_0] [handle] process_fps=30.88
+[2026-03-22 14:04:26] [Info] [yolo26_pre_0] [handle] process_fps=30.21
+[2026-03-22 14:04:26] [Info] [nanotrack_0] [handle] process_fps=30.72
+[2026-03-22 14:04:26] [Info] [video_des_0] [handle] process_fps=30.33
+[2026-03-22 14:04:26] [Info] [yolo26_0] [handle] process_fps=29.07
+[2026-03-22 14:04:26] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1412
+[2026-03-22 14:04:26] [Info] [osd_0] [handle] process_fps=29.73
+[2026-03-22 14:04:26] [Info] [screen_des_0] [handle] process_fps=30.91
+[2026-03-22 14:04:26] [Info] [file_src_0] [dispatch] process_fps=30.39
+[2026-03-22 14:04:27] [Info] [yolo26_pre_0] [handle] process_fps=29.59
+[2026-03-22 14:04:27] [Info] [nanotrack_0] [handle] process_fps=29.56
+[2026-03-22 14:04:27] [Info] [video_des_0] [handle] process_fps=30.10
+[2026-03-22 14:04:27] [Info] [yolo26_0] [handle] process_fps=30.74
+[2026-03-22 14:04:27] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1443
+[2026-03-22 14:04:27] [Info] [osd_0] [handle] process_fps=30.42
+[2026-03-22 14:04:27] [Info] [screen_des_0] [handle] process_fps=29.00
+[2026-03-22 14:04:27] [Info] [file_src_0] [dispatch] process_fps=29.91
+[2026-03-22 14:04:28] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-22 14:04:28] [Info] [nanotrack_0] [handle] process_fps=29.89
+[2026-03-22 14:04:28] [Info] [video_des_0] [handle] process_fps=29.50
+[2026-03-22 14:04:28] [Info] [yolo26_0] [handle] process_fps=30.00
+[2026-03-22 14:04:28] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1473
+[2026-03-22 14:04:28] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:04:29] [Info] [osd_0] [handle] process_fps=29.98
+[2026-03-22 14:04:29] [Info] [screen_des_0] [handle] process_fps=29.25
+[2026-03-22 14:04:29] [Info] [yolo26_pre_0] [handle] process_fps=30.04
+[2026-03-22 14:04:29] [Info] [nanotrack_0] [handle] process_fps=30.72
+[2026-03-22 14:04:29] [Info] [video_des_0] [handle] process_fps=29.97
+[2026-03-22 14:04:29] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=6300
+[2026-03-22 14:04:29] [Info] [nanotrack_0] Frame 6300, state=TRACKING, score=1.000
+[2026-03-22 14:04:29] [Info] [file_src_0] current_fps=29.99 avg_fps=30.02 frames=1504
+[2026-03-22 14:04:29] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-22 14:04:30] [Info] [file_src_0] [dispatch] process_fps=30.19
+[2026-03-22 14:04:30] [Info] [osd_0] [handle] process_fps=29.41
+[2026-03-22 14:04:30] [Info] [screen_des_0] [handle] process_fps=30.95
+[2026-03-22 14:04:30] [Info] [yolo26_pre_0] [handle] process_fps=29.67
+[2026-03-22 14:04:30] [Info] [nanotrack_0] [handle] process_fps=29.25
+[2026-03-22 14:04:30] [Info] [video_des_0] [handle] process_fps=30.33
+[2026-03-22 14:04:30] [Info] [yolo26_0] [handle] process_fps=29.47
+[2026-03-22 14:04:30] [Info] [file_src_0] current_fps=30.02 avg_fps=30.02 frames=1535
+[2026-03-22 14:04:31] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-22 14:04:31] [Info] [file_src_0] [dispatch] process_fps=29.56
+[2026-03-22 14:04:31] [Info] [screen_des_0] [handle] process_fps=29.78
+[2026-03-22 14:04:31] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:04:31] [Info] [nanotrack_0] [handle] process_fps=30.66
+[2026-03-22 14:04:31] [Info] [video_des_0] [handle] process_fps=29.27
+[2026-03-22 14:04:31] [Info] [file_src_0] current_fps=29.86 avg_fps=30.02 frames=1566
+[2026-03-22 14:04:31] [Info] [yolo26_0] [handle] process_fps=30.10
+[2026-03-22 14:04:32] [Info] [osd_0] [handle] process_fps=30.69
+[2026-03-22 14:04:32] [Info] [file_src_0] [dispatch] process_fps=30.51
+[2026-03-22 14:04:32] [Info] [screen_des_0] [handle] process_fps=29.00
+[2026-03-22 14:04:32] [Info] [yolo26_pre_0] [handle] process_fps=29.79
+[2026-03-22 14:04:32] [Info] [nanotrack_0] [handle] process_fps=28.65
+[2026-03-22 14:04:32] [Info] [video_des_0] [handle] process_fps=29.88
+[2026-03-22 14:04:32] [Info] [file_src_0] current_fps=30.14 avg_fps=30.02 frames=1597
+[2026-03-22 14:04:32] [Info] [yolo26_0] [handle] process_fps=29.59
+[2026-03-22 14:04:33] [Info] [file_src_0] [dispatch] process_fps=29.85
+[2026-03-22 14:04:33] [Info] [osd_0] [handle] process_fps=29.50
+[2026-03-22 14:04:33] [Info] [screen_des_0] [handle] process_fps=30.89
+[2026-03-22 14:04:33] [Info] [yolo26_pre_0] [handle] process_fps=30.85
+[2026-03-22 14:04:33] [Info] [nanotrack_0] [handle] process_fps=31.01
+[2026-03-22 14:04:33] [Info] [video_des_0] [handle] process_fps=31.01
+[2026-03-22 14:04:33] [Info] [file_src_0] current_fps=29.87 avg_fps=30.02 frames=1627
+[2026-03-22 14:04:33] [Info] [yolo26_0] [handle] process_fps=30.68
+[2026-03-22 14:04:34] [Info] [file_src_0] [dispatch] process_fps=30.07
+[2026-03-22 14:04:34] [Info] [osd_0] [handle] process_fps=29.80
+[2026-03-22 14:04:34] [Info] [screen_des_0] [handle] process_fps=30.74
+[2026-03-22 14:04:34] [Info] [yolo26_pre_0] [handle] process_fps=29.62
+[2026-03-22 14:04:34] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:04:34] [Info] [video_des_0] [handle] process_fps=29.59
+[2026-03-22 14:04:34] [Info] [file_src_0] current_fps=30.12 avg_fps=30.02 frames=1658
+[2026-03-22 14:04:34] [Info] [yolo26_0] [handle] process_fps=29.24
+[2026-03-22 14:04:35] [Info] [file_src_0] [dispatch] process_fps=29.98
+[2026-03-22 14:04:35] [Info] [screen_des_0] [handle] process_fps=30.00
+[2026-03-22 14:04:35] [Info] [osd_0] [handle] process_fps=30.33
+[2026-03-22 14:04:35] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-22 14:04:35] [Info] [nanotrack_0] [handle] process_fps=30.69
+[2026-03-22 14:04:35] [Info] [video_des_0] [handle] process_fps=30.94
+[2026-03-22 14:04:35] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1688
+[2026-03-22 14:04:35] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:04:35] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:35] [Info] [nanotrack_0] TRACKING started: bbox=[1065.0, 304.0, 21.0, 7.0]
+[2026-03-22 14:04:35] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-22 14:04:35] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:04:35] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:35] [Info] [nanotrack_0] TRACKING started: bbox=[1065.0, 314.0, 24.0, 8.0]
+[2026-03-22 14:04:36] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-22 14:04:36] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:04:36] [Info] [osd_0] [handle] process_fps=30.78
+[2026-03-22 14:04:36] [Info] [yolo26_pre_0] [handle] process_fps=29.81
+[2026-03-22 14:04:36] [Info] [nanotrack_0] [handle] process_fps=28.80
+[2026-03-22 14:04:36] [Info] [video_des_0] [handle] process_fps=28.68
+[2026-03-22 14:04:36] [Info] [file_src_0] current_fps=29.93 avg_fps=30.02 frames=1719
+[2026-03-22 14:04:36] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-22 14:04:37] [Info] [file_src_0] [dispatch] process_fps=29.95
+[2026-03-22 14:04:37] [Info] [osd_0] [handle] process_fps=29.73
+[2026-03-22 14:04:37] [Info] [screen_des_0] [handle] process_fps=28.89
+[2026-03-22 14:04:37] [Info] [yolo26_pre_0] [handle] process_fps=29.52
+[2026-03-22 14:04:37] [Info] [nanotrack_0] [handle] process_fps=31.00
+[2026-03-22 14:04:37] [Info] [video_des_0] [handle] process_fps=31.01
+[2026-03-22 14:04:37] [Info] [file_src_0] current_fps=29.86 avg_fps=30.01 frames=1750
+[2026-03-22 14:04:37] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:04:38] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:04:38] [Info] [osd_0] [handle] process_fps=29.87
+[2026-03-22 14:04:38] [Info] [screen_des_0] [handle] process_fps=31.19
+[2026-03-22 14:04:38] [Info] [yolo26_pre_0] [handle] process_fps=30.57
+[2026-03-22 14:04:38] [Info] [nanotrack_0] [handle] process_fps=29.72
+[2026-03-22 14:04:38] [Info] [video_des_0] [handle] process_fps=29.64
+[2026-03-22 14:04:38] [Info] [file_src_0] current_fps=30.22 avg_fps=30.02 frames=1781
+[2026-03-22 14:04:39] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-22 14:04:39] [Info] [file_src_0] [dispatch] process_fps=30.10
+[2026-03-22 14:04:39] [Info] [osd_0] [handle] process_fps=29.59
+[2026-03-22 14:04:39] [Info] [screen_des_0] [handle] process_fps=29.61
+[2026-03-22 14:04:39] [Info] [yolo26_pre_0] [handle] process_fps=30.27
+[2026-03-22 14:04:39] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-22 14:04:39] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=6600
+[2026-03-22 14:04:39] [Info] [nanotrack_0] Frame 6600, state=TRACKING, score=0.980
+[2026-03-22 14:04:39] [Info] [video_des_0] [handle] process_fps=30.85
+[2026-03-22 14:04:39] [Info] [file_src_0] current_fps=29.91 avg_fps=30.02 frames=1812
+[2026-03-22 14:04:40] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:04:40] [Info] [file_src_0] [dispatch] process_fps=29.15
+[2026-03-22 14:04:40] [Info] [osd_0] [handle] process_fps=30.42
+[2026-03-22 14:04:40] [Info] [screen_des_0] [handle] process_fps=30.69
+[2026-03-22 14:04:40] [Info] [yolo26_pre_0] [handle] process_fps=29.62
+[2026-03-22 14:04:40] [Info] [nanotrack_0] [handle] process_fps=30.91
+[2026-03-22 14:04:40] [Info] [video_des_0] [handle] process_fps=28.52
+[2026-03-22 14:04:40] [Info] [file_src_0] current_fps=30.09 avg_fps=30.02 frames=1843
+[2026-03-22 14:04:41] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-22 14:04:41] [Info] [file_src_0] [dispatch] process_fps=30.82
+[2026-03-22 14:04:41] [Info] [screen_des_0] [handle] process_fps=30.07
+[2026-03-22 14:04:41] [Info] [yolo26_pre_0] [handle] process_fps=30.36
+[2026-03-22 14:04:41] [Info] [osd_0] [handle] process_fps=29.77
+[2026-03-22 14:04:41] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-22 14:04:41] [Info] [video_des_0] [handle] process_fps=30.56
+[2026-03-22 14:04:41] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1873
+[2026-03-22 14:04:42] [Info] [yolo26_0] [handle] process_fps=30.00
+[2026-03-22 14:04:42] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-22 14:04:42] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-22 14:04:42] [Info] [screen_des_0] [handle] process_fps=28.76
+[2026-03-22 14:04:42] [Info] [yolo26_pre_0] [handle] process_fps=30.01
+[2026-03-22 14:04:42] [Info] [nanotrack_0] [handle] process_fps=29.22
+[2026-03-22 14:04:42] [Info] [video_des_0] [handle] process_fps=29.79
+[2026-03-22 14:04:42] [Info] [file_src_0] current_fps=29.90 avg_fps=30.01 frames=1903
+[2026-03-22 14:04:43] [Info] [yolo26_0] [handle] process_fps=29.59
+[2026-03-22 14:04:43] [Info] [file_src_0] [dispatch] process_fps=29.52
+[2026-03-22 14:04:43] [Info] [osd_0] [handle] process_fps=28.94
+[2026-03-22 14:04:43] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:04:43] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:04:43] [Info] [nanotrack_0] [handle] process_fps=30.16
+[2026-03-22 14:04:43] [Info] [video_des_0] [handle] process_fps=30.60
+[2026-03-22 14:04:43] [Info] [file_src_0] current_fps=30.10 avg_fps=30.02 frames=1934
+[2026-03-22 14:04:44] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-22 14:04:44] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-22 14:04:44] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-22 14:04:44] [Info] [osd_0] [handle] process_fps=30.19
+[2026-03-22 14:04:44] [Info] [screen_des_0] [handle] process_fps=30.94
+[2026-03-22 14:04:44] [Info] [nanotrack_0] [handle] process_fps=30.54
+[2026-03-22 14:04:44] [Info] [video_des_0] [handle] process_fps=29.87
+[2026-03-22 14:04:45] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1965
+[2026-03-22 14:04:45] [Info] [yolo26_0] [handle] process_fps=30.16
+[2026-03-22 14:04:45] [Info] [file_src_0] [dispatch] process_fps=29.53
+[2026-03-22 14:04:45] [Info] [yolo26_pre_0] [handle] process_fps=29.82
+[2026-03-22 14:04:45] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:04:45] [Info] [osd_0] [handle] process_fps=29.30
+[2026-03-22 14:04:45] [Info] [nanotrack_0] [handle] process_fps=29.94
+[2026-03-22 14:04:45] [Info] [video_des_0] [handle] process_fps=29.79
+[2026-03-22 14:04:46] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=1995
+[2026-03-22 14:04:46] [Info] [yolo26_0] [handle] process_fps=29.76
+[2026-03-22 14:04:46] [Info] [file_src_0] [dispatch] process_fps=30.48
+[2026-03-22 14:04:46] [Info] [yolo26_pre_0] [handle] process_fps=29.55
+[2026-03-22 14:04:46] [Info] [screen_des_0] [handle] process_fps=29.53
+[2026-03-22 14:04:46] [Info] [osd_0] [handle] process_fps=30.95
+[2026-03-22 14:04:46] [Info] [nanotrack_0] [handle] process_fps=29.87
+[2026-03-22 14:04:46] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:04:46] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:46] [Info] [video_des_0] [handle] process_fps=30.98
+[2026-03-22 14:04:46] [Info] [nanotrack_0] TRACKING started: bbox=[1205.0, 969.0, 19.0, 6.0]
+[2026-03-22 14:04:47] [Info] [file_src_0] current_fps=30.00 avg_fps=30.02 frames=2025
+[2026-03-22 14:04:47] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-22 14:04:47] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:04:47] [Info] [yolo26_pre_0] [handle] process_fps=30.75
+[2026-03-22 14:04:47] [Info] [osd_0] [handle] process_fps=30.75
+[2026-03-22 14:04:47] [Info] [screen_des_0] [handle] process_fps=30.16
+[2026-03-22 14:04:47] [Info] [nanotrack_0] [handle] process_fps=30.63
+[2026-03-22 14:04:47] [Info] [video_des_0] [handle] process_fps=29.41
+[2026-03-22 14:04:48] [Info] [file_src_0] current_fps=29.99 avg_fps=30.01 frames=2056
+[2026-03-22 14:04:48] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:04:48] [Info] [file_src_0] [dispatch] process_fps=30.07
+[2026-03-22 14:04:48] [Info] [yolo26_pre_0] [handle] process_fps=29.47
+[2026-03-22 14:04:48] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:04:48] [Info] [screen_des_0] [handle] process_fps=29.81
+[2026-03-22 14:04:48] [Info] [nanotrack_0] [handle] process_fps=29.88
+[2026-03-22 14:04:48] [Info] [video_des_0] [handle] process_fps=29.47
+[2026-03-22 14:04:49] [Info] [file_src_0] current_fps=29.97 avg_fps=30.01 frames=2087
+[2026-03-22 14:04:49] [Info] [yolo26_0] [handle] process_fps=30.42
+[2026-03-22 14:04:49] [Info] [file_src_0] [dispatch] process_fps=29.30
+[2026-03-22 14:04:49] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=6900
+[2026-03-22 14:04:49] [Info] [nanotrack_0] Frame 6900, state=TRACKING, score=1.000
+[2026-03-22 14:04:49] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-22 14:04:49] [Info] [yolo26_pre_0] [handle] process_fps=30.01
+[2026-03-22 14:04:49] [Info] [screen_des_0] [handle] process_fps=30.75
+[2026-03-22 14:04:49] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-22 14:04:49] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-22 14:04:50] [Info] [file_src_0] current_fps=30.04 avg_fps=30.01 frames=2118
+[2026-03-22 14:04:50] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:04:50] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:04:50] [Info] [yolo26_0] [handle] process_fps=29.56
+[2026-03-22 14:04:50] [Info] [file_src_0] [dispatch] process_fps=30.78
+[2026-03-22 14:04:50] [Info] [yolo26_pre_0] [handle] process_fps=29.91
+[2026-03-22 14:04:50] [Info] [osd_0] [handle] process_fps=30.45
+[2026-03-22 14:04:50] [Info] [screen_des_0] [handle] process_fps=30.00
+[2026-03-22 14:04:50] [Info] [nanotrack_0] [handle] process_fps=30.24
+[2026-03-22 14:04:50] [Info] [video_des_0] [handle] process_fps=31.75
+[2026-03-22 14:04:51] [Info] [file_src_0] current_fps=29.86 avg_fps=30.01 frames=2148
+[2026-03-22 14:04:51] [Info] [yolo26_0] [handle] process_fps=30.86
+[2026-03-22 14:04:51] [Info] [file_src_0] [dispatch] process_fps=30.04
+[2026-03-22 14:04:51] [Info] [yolo26_pre_0] [handle] process_fps=30.16
+[2026-03-22 14:04:51] [Info] [screen_des_0] [handle] process_fps=30.16
+[2026-03-22 14:04:51] [Info] [osd_0] [handle] process_fps=29.74
+[2026-03-22 14:04:51] [Info] [nanotrack_0] [handle] process_fps=30.10
+[2026-03-22 14:04:51] [Info] [video_des_0] [handle] process_fps=29.76
+[2026-03-22 14:04:52] [Info] [file_src_0] current_fps=30.14 avg_fps=30.01 frames=2179
+[2026-03-22 14:04:52] [Info] [yolo26_0] [handle] process_fps=29.88
+[2026-03-22 14:04:52] [Info] [file_src_0] [dispatch] process_fps=29.47
+[2026-03-22 14:04:52] [Info] [yolo26_pre_0] [handle] process_fps=30.39
+[2026-03-22 14:04:52] [Info] [screen_des_0] [handle] process_fps=29.52
+[2026-03-22 14:04:52] [Info] [osd_0] [handle] process_fps=30.51
+[2026-03-22 14:04:52] [Info] [nanotrack_0] [handle] process_fps=30.97
+[2026-03-22 14:04:52] [Info] [video_des_0] [handle] process_fps=29.18
+[2026-03-22 14:04:53] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2210
+[2026-03-22 14:04:53] [Info] [yolo26_0] [handle] process_fps=29.73
+[2026-03-22 14:04:53] [Info] [file_src_0] [dispatch] process_fps=30.57
+[2026-03-22 14:04:53] [Info] [yolo26_pre_0] [handle] process_fps=30.04
+[2026-03-22 14:04:53] [Info] [osd_0] [handle] process_fps=29.67
+[2026-03-22 14:04:53] [Info] [nanotrack_0] [handle] process_fps=28.91
+[2026-03-22 14:04:53] [Info] [screen_des_0] [handle] process_fps=29.68
+[2026-03-22 14:04:53] [Info] [video_des_0] [handle] process_fps=30.36
+[2026-03-22 14:04:54] [Info] [file_src_0] current_fps=29.92 avg_fps=30.01 frames=2240
+[2026-03-22 14:04:54] [Info] [yolo26_0] [handle] process_fps=29.73
+[2026-03-22 14:04:54] [Info] [file_src_0] [dispatch] process_fps=29.88
+[2026-03-22 14:04:54] [Info] [yolo26_pre_0] [handle] process_fps=29.95
+[2026-03-22 14:04:54] [Info] [osd_0] [handle] process_fps=30.51
+[2026-03-22 14:04:54] [Info] [screen_des_0] [handle] process_fps=31.56
+[2026-03-22 14:04:54] [Info] [nanotrack_0] [handle] process_fps=30.10
+[2026-03-22 14:04:54] [Info] [video_des_0] [handle] process_fps=30.97
+[2026-03-22 14:04:55] [Info] [file_src_0] current_fps=30.08 avg_fps=30.01 frames=2271
+[2026-03-22 14:04:55] [Info] [yolo26_0] [handle] process_fps=30.25
+[2026-03-22 14:04:55] [Info] [file_src_0] [dispatch] process_fps=29.59
+[2026-03-22 14:04:55] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-22 14:04:55] [Info] [osd_0] [handle] process_fps=29.56
+[2026-03-22 14:04:55] [Info] [screen_des_0] [handle] process_fps=28.74
+[2026-03-22 14:04:55] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-22 14:04:55] [Info] [video_des_0] [handle] process_fps=28.35
+[2026-03-22 14:04:56] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2302
+[2026-03-22 14:04:56] [Info] [yolo26_0] [handle] process_fps=29.76
+[2026-03-22 14:04:56] [Info] [file_src_0] [dispatch] process_fps=29.87
+[2026-03-22 14:04:56] [Info] [yolo26_pre_0] [handle] process_fps=30.30
+[2026-03-22 14:04:56] [Info] [osd_0] [handle] process_fps=29.91
+[2026-03-22 14:04:56] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:04:57] [Info] [nanotrack_0] [handle] process_fps=29.71
+[2026-03-22 14:04:57] [Info] [video_des_0] [handle] process_fps=30.83
+[2026-03-22 14:04:57] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2332
+[2026-03-22 14:04:57] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:04:57] [Info] [yolo26_0] [handle] process_fps=30.51
+[2026-03-22 14:04:57] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:04:57] [Info] [screen_des_0] [handle] process_fps=31.40
+[2026-03-22 14:04:57] [Info] [osd_0] [handle] process_fps=30.39
+[2026-03-22 14:04:58] [Info] [video_des_0] [handle] process_fps=30.00
+[2026-03-22 14:04:58] [Info] [nanotrack_0] [handle] process_fps=30.02
+[2026-03-22 14:04:58] [Info] [file_src_0] current_fps=29.82 avg_fps=30.01 frames=2363
+[2026-03-22 14:04:58] [Info] [file_src_0] [dispatch] process_fps=30.69
+[2026-03-22 14:04:58] [Info] [yolo26_0] [handle] process_fps=29.44
+[2026-03-22 14:04:58] [Info] [yolo26_pre_0] [handle] process_fps=29.44
+[2026-03-22 14:04:58] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-22 14:04:58] [Info] [screen_des_0] [handle] process_fps=28.38
+[2026-03-22 14:04:59] [Info] [video_des_0] [handle] process_fps=29.62
+[2026-03-22 14:04:59] [Info] [nanotrack_0] [handle] process_fps=30.08
+[2026-03-22 14:04:59] [Info] [file_src_0] current_fps=30.18 avg_fps=30.01 frames=2394
+[2026-03-22 14:04:59] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=7200
+[2026-03-22 14:04:59] [Info] [nanotrack_0] Frame 7200, state=SEARCHING, score=0.000
+[2026-03-22 14:04:59] [Info] [file_src_0] [dispatch] process_fps=29.62
+[2026-03-22 14:04:59] [Info] [yolo26_0] [handle] process_fps=30.08
+[2026-03-22 14:04:59] [Info] [yolo26_pre_0] [handle] process_fps=30.60
+[2026-03-22 14:04:59] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-22 14:04:59] [Info] [osd_0] [handle] process_fps=30.16
+[2026-03-22 14:05:00] [Info] [video_des_0] [handle] process_fps=30.62
+[2026-03-22 14:05:00] [Info] [nanotrack_0] [handle] process_fps=30.19
+[2026-03-22 14:05:00] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2425
+[2026-03-22 14:05:00] [Info] [file_src_0] [dispatch] process_fps=30.36
+[2026-03-22 14:05:00] [Info] [yolo26_0] [handle] process_fps=30.59
+[2026-03-22 14:05:00] [Info] [yolo26_pre_0] [handle] process_fps=29.61
+[2026-03-22 14:05:00] [Info] [screen_des_0] [handle] process_fps=30.42
+[2026-03-22 14:05:00] [Info] [osd_0] [handle] process_fps=29.82
+[2026-03-22 14:05:01] [Info] [video_des_0] [handle] process_fps=29.76
+[2026-03-22 14:05:01] [Info] [nanotrack_0] [handle] process_fps=29.76
+[2026-03-22 14:05:01] [Info] [file_src_0] current_fps=29.96 avg_fps=30.01 frames=2455
+[2026-03-22 14:05:01] [Info] [file_src_0] [dispatch] process_fps=29.81
+[2026-03-22 14:05:01] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:05:01] [Info] [yolo26_pre_0] [handle] process_fps=30.42
+[2026-03-22 14:05:01] [Info] [screen_des_0] [handle] process_fps=29.89
+[2026-03-22 14:05:02] [Info] [osd_0] [handle] process_fps=29.80
+[2026-03-22 14:05:02] [Info] [video_des_0] [handle] process_fps=29.76
+[2026-03-22 14:05:02] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-22 14:05:02] [Info] [file_src_0] current_fps=29.84 avg_fps=30.01 frames=2486
+[2026-03-22 14:05:02] [Info] [nanotrack_0] TRACKING started: bbox=[1209.0, 1061.0, 18.0, 6.0]
+[2026-03-22 14:05:02] [Info] [file_src_0] [dispatch] process_fps=29.41
+[2026-03-22 14:05:02] [Info] [yolo26_0] [handle] process_fps=29.27
+[2026-03-22 14:05:02] [Info] [yolo26_pre_0] [handle] process_fps=29.62
+[2026-03-22 14:05:02] [Info] [screen_des_0] [handle] process_fps=30.78
+[2026-03-22 14:05:03] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-22 14:05:03] [Info] [video_des_0] [handle] process_fps=29.35
+[2026-03-22 14:05:03] [Info] [nanotrack_0] [handle] process_fps=29.50
+[2026-03-22 14:05:03] [Info] [file_src_0] current_fps=30.20 avg_fps=30.01 frames=2517
+[2026-03-22 14:05:03] [Info] [file_src_0] [dispatch] process_fps=30.97
+[2026-03-22 14:05:03] [Info] [yolo26_0] [handle] process_fps=29.99
+[2026-03-22 14:05:03] [Info] [yolo26_pre_0] [handle] process_fps=29.81
+[2026-03-22 14:05:03] [Info] [screen_des_0] [handle] process_fps=29.33
+[2026-03-22 14:05:04] [Info] [osd_0] [handle] process_fps=29.53
+[2026-03-22 14:05:04] [Info] [video_des_0] [handle] process_fps=30.97
+[2026-03-22 14:05:04] [Info] [nanotrack_0] [handle] process_fps=29.62
+[2026-03-22 14:05:04] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2547
+[2026-03-22 14:05:04] [Info] [file_src_0] [dispatch] process_fps=29.64
+[2026-03-22 14:05:04] [Info] [yolo26_0] [handle] process_fps=30.92
+[2026-03-22 14:05:04] [Info] [yolo26_pre_0] [handle] process_fps=30.75
+[2026-03-22 14:05:04] [Info] [screen_des_0] [handle] process_fps=30.72
+[2026-03-22 14:05:05] [Info] [osd_0] [handle] process_fps=30.25
+[2026-03-22 14:05:05] [Info] [video_des_0] [handle] process_fps=29.70
+[2026-03-22 14:05:05] [Info] [nanotrack_0] [handle] process_fps=30.92
+[2026-03-22 14:05:05] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2577
+[2026-03-22 14:05:05] [Info] [file_src_0] [dispatch] process_fps=29.67
+[2026-03-22 14:05:05] [Info] [yolo26_0] [handle] process_fps=29.82
+[2026-03-22 14:05:05] [Info] [yolo26_pre_0] [handle] process_fps=29.38
+[2026-03-22 14:05:06] [Info] [screen_des_0] [handle] process_fps=29.03
+[2026-03-22 14:05:06] [Info] [osd_0] [handle] process_fps=29.94
+[2026-03-22 14:05:06] [Info] [video_des_0] [handle] process_fps=29.44
+[2026-03-22 14:05:06] [Info] [nanotrack_0] [handle] process_fps=29.30
+[2026-03-22 14:05:06] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2608
+[2026-03-22 14:05:06] [Info] [file_src_0] [dispatch] process_fps=30.66
+[2026-03-22 14:05:06] [Info] [yolo26_0] [handle] process_fps=29.91
+[2026-03-22 14:05:06] [Info] [yolo26_pre_0] [handle] process_fps=30.63
+[2026-03-22 14:05:07] [Info] [screen_des_0] [handle] process_fps=30.63
+[2026-03-22 14:05:07] [Info] [osd_0] [handle] process_fps=30.60
+[2026-03-22 14:05:07] [Info] [video_des_0] [handle] process_fps=30.66
+[2026-03-22 14:05:07] [Info] [nanotrack_0] [handle] process_fps=30.27
+[2026-03-22 14:05:07] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2638
+[2026-03-22 14:05:07] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:05:07] [Info] [yolo26_0] [handle] process_fps=29.41
+[2026-03-22 14:05:07] [Info] [yolo26_pre_0] [handle] process_fps=29.73
+[2026-03-22 14:05:08] [Info] [screen_des_0] [handle] process_fps=30.69
+[2026-03-22 14:05:08] [Info] [osd_0] [handle] process_fps=29.52
+[2026-03-22 14:05:08] [Info] [video_des_0] [handle] process_fps=30.00
+[2026-03-22 14:05:08] [Info] [nanotrack_0] [handle] process_fps=30.48
+[2026-03-22 14:05:08] [Info] [file_src_0] current_fps=29.87 avg_fps=30.01 frames=2668
+[2026-03-22 14:05:08] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:05:08] [Info] [yolo26_0] [handle] process_fps=30.68
+[2026-03-22 14:05:09] [Info] [yolo26_pre_0] [handle] process_fps=30.33
+[2026-03-22 14:05:09] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:05:09] [Info] [osd_0] [handle] process_fps=30.85
+[2026-03-22 14:05:09] [Info] [video_des_0] [handle] process_fps=29.50
+[2026-03-22 14:05:09] [Info] [nanotrack_0] [handle] process_fps=29.82
+[2026-03-22 14:05:09] [Info] [file_src_0] current_fps=30.13 avg_fps=30.01 frames=2699
+[2026-03-22 14:05:09] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=7500
+[2026-03-22 14:05:09] [Info] [nanotrack_0] Frame 7500, state=TRACKING, score=0.959
+[2026-03-22 14:05:09] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-22 14:05:10] [Info] [yolo26_0] [handle] process_fps=29.85
+[2026-03-22 14:05:10] [Info] [yolo26_pre_0] [handle] process_fps=30.07
+[2026-03-22 14:05:10] [Info] [screen_des_0] [handle] process_fps=29.97
+[2026-03-22 14:05:10] [Info] [osd_0] [handle] process_fps=29.78
+[2026-03-22 14:05:10] [Info] [video_des_0] [handle] process_fps=29.68
+[2026-03-22 14:05:10] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:10] [Info] [nanotrack_0] TRACKING started: bbox=[1080.0, 417.0, 25.0, 9.0]
+[2026-03-22 14:05:10] [Info] [nanotrack_0] [handle] process_fps=29.76
+[2026-03-22 14:05:10] [Info] [file_src_0] current_fps=29.87 avg_fps=30.01 frames=2729
+[2026-03-22 14:05:10] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:10] [Info] [nanotrack_0] TRACKING started: bbox=[1075.0, 396.0, 23.0, 8.0]
+[2026-03-22 14:05:10] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:10] [Info] [nanotrack_0] TRACKING started: bbox=[1072.0, 382.0, 25.0, 7.0]
+[2026-03-22 14:05:10] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:10] [Info] [nanotrack_0] TRACKING started: bbox=[1066.0, 361.0, 28.0, 9.0]
+[2026-03-22 14:05:10] [Info] [file_src_0] [dispatch] process_fps=29.79
+[2026-03-22 14:05:10] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:10] [Info] [nanotrack_0] TRACKING started: bbox=[1063.0, 341.0, 27.0, 9.0]
+[2026-03-22 14:05:10] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:10] [Info] [nanotrack_0] TRACKING started: bbox=[1060.0, 321.0, 24.0, 7.0]
+[2026-03-22 14:05:10] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:10] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [yolo26_0] [handle] process_fps=29.94
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[1056.0, 299.0, 22.0, 7.0]
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[1053.0, 285.0, 21.0, 8.0]
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [screen_des_0] [handle] process_fps=29.89
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[1045.0, 265.0, 27.0, 9.0]
+[2026-03-22 14:05:11] [Info] [osd_0] [handle] process_fps=29.62
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[1038.0, 236.0, 31.0, 10.0]
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[1037.0, 216.0, 25.0, 9.0]
+[2026-03-22 14:05:11] [Info] [video_des_0] [handle] process_fps=31.31
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [nanotrack_0] [handle] process_fps=30.75
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[1029.0, 186.0, 25.0, 8.0]
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [file_src_0] current_fps=30.12 avg_fps=30.01 frames=2760
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[1025.0, 164.0, 24.0, 8.0]
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[1011.0, 127.0, 35.0, 12.0]
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[1006.0, 102.0, 35.0, 13.0]
+[2026-03-22 14:05:11] [Info] [file_src_0] [dispatch] process_fps=30.01
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:11] [Info] [nanotrack_0] TRACKING started: bbox=[995.0, 63.0, 39.0, 15.0]
+[2026-03-22 14:05:11] [Warn] [nanotrack_0] TRACKING exit: no detection with IoU >= 0.300
+[2026-03-22 14:05:11] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:12] [Info] [nanotrack_0] TRACKING started: bbox=[985.0, 18.0, 38.0, 14.0]
+[2026-03-22 14:05:12] [Info] [yolo26_pre_0] [handle] process_fps=30.00
+[2026-03-22 14:05:12] [Info] [yolo26_0] [handle] process_fps=30.36
+[2026-03-22 14:05:12] [Info] [screen_des_0] [handle] process_fps=29.94
+[2026-03-22 14:05:12] [Info] [osd_0] [handle] process_fps=29.64
+[2026-03-22 14:05:12] [Info] [video_des_0] [handle] process_fps=28.93
+[2026-03-22 14:05:12] [Info] [nanotrack_0] [handle] process_fps=28.97
+[2026-03-22 14:05:12] [Info] [file_src_0] current_fps=30.01 avg_fps=30.01 frames=2791
+[2026-03-22 14:05:12] [Info] [file_src_0] [dispatch] process_fps=30.19
+[2026-03-22 14:05:13] [Warn] [nanotrack_0] TRACKING exit: 30 consecutive frames without detection
+[2026-03-22 14:05:13] [Info] [nanotrack_0] State -> SEARCHING
+[2026-03-22 14:05:13] [Info] [yolo26_pre_0] [handle] process_fps=30.00
+[2026-03-22 14:05:13] [Info] [yolo26_0] [handle] process_fps=29.82
+[2026-03-22 14:05:13] [Info] [screen_des_0] [handle] process_fps=29.97
+[2026-03-22 14:05:13] [Info] [osd_0] [handle] process_fps=31.13
+[2026-03-22 14:05:13] [Info] [video_des_0] [handle] process_fps=30.54
+[2026-03-22 14:05:13] [Info] [nanotrack_0] [handle] process_fps=31.16
+[2026-03-22 14:05:13] [Info] [file_src_0] current_fps=29.99 avg_fps=30.01 frames=2821
+[2026-03-22 14:05:13] [Info] [file_src_0] [dispatch] process_fps=29.62
+[2026-03-22 14:05:14] [Info] [yolo26_pre_0] [handle] process_fps=29.81
+[2026-03-22 14:05:14] [Info] [yolo26_0] [handle] process_fps=30.02
+[2026-03-22 14:05:14] [Info] [screen_des_0] [handle] process_fps=28.71
+[2026-03-22 14:05:14] [Info] [osd_0] [handle] process_fps=30.00
+[2026-03-22 14:05:14] [Info] [video_des_0] [handle] process_fps=31.90
+[2026-03-22 14:05:14] [Info] [file_src_0] current_fps=30.01 avg_fps=30.01 frames=2852
+[2026-03-22 14:05:14] [Info] [nanotrack_0] [handle] process_fps=30.19
+[2026-03-22 14:05:14] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:05:15] [Info] [yolo26_pre_0] [handle] process_fps=30.54
+[2026-03-22 14:05:15] [Info] [yolo26_0] [handle] process_fps=29.97
+[2026-03-22 14:05:15] [Info] [screen_des_0] [handle] process_fps=31.53
+[2026-03-22 14:05:15] [Info] [osd_0] [handle] process_fps=30.97
+[2026-03-22 14:05:15] [Info] [video_des_0] [handle] process_fps=28.86
+[2026-03-22 14:05:15] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2882
+[2026-03-22 14:05:15] [Info] [nanotrack_0] [handle] process_fps=30.08
+[2026-03-22 14:05:15] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:05:16] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-22 14:05:16] [Info] [screen_des_0] [handle] process_fps=29.94
+[2026-03-22 14:05:16] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-22 14:05:16] [Info] [osd_0] [handle] process_fps=28.88
+[2026-03-22 14:05:16] [Info] [video_des_0] [handle] process_fps=30.16
+[2026-03-22 14:05:16] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2913
+[2026-03-22 14:05:16] [Info] [nanotrack_0] [handle] process_fps=29.62
+[2026-03-22 14:05:16] [Info] [file_src_0] [dispatch] process_fps=29.87
+[2026-03-22 14:05:17] [Info] [yolo26_pre_0] [handle] process_fps=30.01
+[2026-03-22 14:05:17] [Info] [screen_des_0] [handle] process_fps=29.30
+[2026-03-22 14:05:17] [Info] [yolo26_0] [handle] process_fps=30.02
+[2026-03-22 14:05:17] [Info] [osd_0] [handle] process_fps=30.51
+[2026-03-22 14:05:17] [Info] [video_des_0] [handle] process_fps=29.89
+[2026-03-22 14:05:17] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=2944
+[2026-03-22 14:05:17] [Info] [nanotrack_0] [handle] process_fps=30.22
+[2026-03-22 14:05:17] [Info] [file_src_0] [dispatch] process_fps=30.72
+[2026-03-22 14:05:18] [Info] [yolo26_pre_0] [handle] process_fps=29.59
+[2026-03-22 14:05:18] [Info] [screen_des_0] [handle] process_fps=30.68
+[2026-03-22 14:05:18] [Info] [yolo26_0] [handle] process_fps=29.59
+[2026-03-22 14:05:18] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-22 14:05:18] [Info] [video_des_0] [handle] process_fps=29.88
+[2026-03-22 14:05:18] [Info] [file_src_0] current_fps=29.87 avg_fps=30.01 frames=2974
+[2026-03-22 14:05:18] [Info] [nanotrack_0] [handle] process_fps=29.64
+[2026-03-22 14:05:18] [Info] [file_src_0] [dispatch] process_fps=29.88
+[2026-03-22 14:05:19] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:05:19] [Info] [screen_des_0] [handle] process_fps=30.01
+[2026-03-22 14:05:19] [Info] [yolo26_0] [handle] process_fps=30.48
+[2026-03-22 14:05:19] [Info] [osd_0] [handle] process_fps=29.82
+[2026-03-22 14:05:19] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=7800
+[2026-03-22 14:05:19] [Info] [nanotrack_0] Frame 7800, state=SEARCHING, score=0.000
+[2026-03-22 14:05:19] [Info] [video_des_0] [handle] process_fps=30.10
+[2026-03-22 14:05:19] [Info] [file_src_0] current_fps=30.12 avg_fps=30.01 frames=3005
+[2026-03-22 14:05:19] [Info] [nanotrack_0] [handle] process_fps=30.92
+[2026-03-22 14:05:19] [Info] [file_src_0] [dispatch] process_fps=29.72
+[2026-03-22 14:05:20] [Info] [yolo26_pre_0] [handle] process_fps=29.89
+[2026-03-22 14:05:20] [Info] [screen_des_0] [handle] process_fps=28.96
+[2026-03-22 14:05:20] [Info] [yolo26_0] [handle] process_fps=29.53
+[2026-03-22 14:05:20] [Info] [osd_0] [handle] process_fps=29.73
+[2026-03-22 14:05:20] [Info] [video_des_0] [handle] process_fps=30.91
+[2026-03-22 14:05:20] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3036
+[2026-03-22 14:05:20] [Info] [nanotrack_0] [handle] process_fps=29.62
+[2026-03-22 14:05:20] [Info] [file_src_0] [dispatch] process_fps=29.97
+[2026-03-22 14:05:21] [Info] [yolo26_pre_0] [handle] process_fps=30.04
+[2026-03-22 14:05:21] [Info] [screen_des_0] [handle] process_fps=30.97
+[2026-03-22 14:05:21] [Info] [yolo26_0] [handle] process_fps=30.25
+[2026-03-22 14:05:21] [Info] [osd_0] [handle] process_fps=30.30
+[2026-03-22 14:05:21] [Info] [video_des_0] [handle] process_fps=28.97
+[2026-03-22 14:05:21] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3066
+[2026-03-22 14:05:21] [Info] [nanotrack_0] [handle] process_fps=29.94
+[2026-03-22 14:05:21] [Info] [file_src_0] [dispatch] process_fps=29.94
+[2026-03-22 14:05:22] [Info] [yolo26_pre_0] [handle] process_fps=30.19
+[2026-03-22 14:05:22] [Info] [screen_des_0] [handle] process_fps=29.44
+[2026-03-22 14:05:22] [Info] [yolo26_0] [handle] process_fps=29.77
+[2026-03-22 14:05:22] [Info] [osd_0] [handle] process_fps=29.71
+[2026-03-22 14:05:22] [Info] [video_des_0] [handle] process_fps=29.94
+[2026-03-22 14:05:22] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3097
+[2026-03-22 14:05:22] [Info] [nanotrack_0] [handle] process_fps=29.73
+[2026-03-22 14:05:22] [Info] [file_src_0] [dispatch] process_fps=30.42
+[2026-03-22 14:05:23] [Info] [yolo26_pre_0] [handle] process_fps=29.44
+[2026-03-22 14:05:23] [Info] [screen_des_0] [handle] process_fps=29.84
+[2026-03-22 14:05:23] [Info] [yolo26_0] [handle] process_fps=29.96
+[2026-03-22 14:05:23] [Info] [osd_0] [handle] process_fps=29.99
+[2026-03-22 14:05:23] [Info] [video_des_0] [handle] process_fps=29.88
+[2026-03-22 14:05:23] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3127
+[2026-03-22 14:05:23] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-22 14:05:24] [Info] [file_src_0] [dispatch] process_fps=29.69
+[2026-03-22 14:05:24] [Info] [yolo26_pre_0] [handle] process_fps=30.48
+[2026-03-22 14:05:24] [Info] [screen_des_0] [handle] process_fps=29.82
+[2026-03-22 14:05:24] [Info] [video_des_0] [handle] process_fps=30.85
+[2026-03-22 14:05:24] [Info] [yolo26_0] [handle] process_fps=30.62
+[2026-03-22 14:05:24] [Info] [osd_0] [handle] process_fps=30.39
+[2026-03-22 14:05:24] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3158
+[2026-03-22 14:05:24] [Info] [nanotrack_0] [handle] process_fps=30.19
+[2026-03-22 14:05:25] [Info] [file_src_0] [dispatch] process_fps=30.42
+[2026-03-22 14:05:25] [Info] [yolo26_pre_0] [handle] process_fps=29.22
+[2026-03-22 14:05:25] [Info] [screen_des_0] [handle] process_fps=30.39
+[2026-03-22 14:05:25] [Info] [yolo26_0] [handle] process_fps=29.62
+[2026-03-22 14:05:25] [Info] [osd_0] [handle] process_fps=29.76
+[2026-03-22 14:05:25] [Info] [video_des_0] [handle] process_fps=29.41
+[2026-03-22 14:05:25] [Info] [file_src_0] current_fps=29.99 avg_fps=30.01 frames=3188
+[2026-03-22 14:05:25] [Info] [nanotrack_0] [handle] process_fps=29.77
+[2026-03-22 14:05:26] [Info] [file_src_0] [dispatch] process_fps=29.67
+[2026-03-22 14:05:26] [Info] [yolo26_pre_0] [handle] process_fps=31.00
+[2026-03-22 14:05:26] [Info] [screen_des_0] [handle] process_fps=30.39
+[2026-03-22 14:05:26] [Info] [video_des_0] [handle] process_fps=30.94
+[2026-03-22 14:05:26] [Info] [yolo26_0] [handle] process_fps=30.39
+[2026-03-22 14:05:26] [Info] [osd_0] [handle] process_fps=30.42
+[2026-03-22 14:05:26] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3219
+[2026-03-22 14:05:27] [Info] [nanotrack_0] [handle] process_fps=30.25
+[2026-03-22 14:05:27] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:05:27] [Info] [yolo26_pre_0] [handle] process_fps=29.95
+[2026-03-22 14:05:27] [Info] [screen_des_0] [handle] process_fps=29.81
+[2026-03-22 14:05:27] [Info] [yolo26_0] [handle] process_fps=29.97
+[2026-03-22 14:05:27] [Info] [osd_0] [handle] process_fps=30.00
+[2026-03-22 14:05:27] [Info] [video_des_0] [handle] process_fps=29.50
+[2026-03-22 14:05:27] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3250
+[2026-03-22 14:05:28] [Info] [nanotrack_0] [handle] process_fps=30.56
+[2026-03-22 14:05:28] [Info] [file_src_0] [dispatch] process_fps=30.60
+[2026-03-22 14:05:28] [Info] [yolo26_pre_0] [handle] process_fps=29.97
+[2026-03-22 14:05:28] [Info] [screen_des_0] [handle] process_fps=29.89
+[2026-03-22 14:05:28] [Info] [yolo26_0] [handle] process_fps=29.76
+[2026-03-22 14:05:28] [Info] [osd_0] [handle] process_fps=29.70
+[2026-03-22 14:05:28] [Info] [video_des_0] [handle] process_fps=29.73
+[2026-03-22 14:05:28] [Info] [file_src_0] current_fps=29.99 avg_fps=30.01 frames=3280
+[2026-03-22 14:05:29] [Info] [nanotrack_0] [handle] process_fps=29.56
+[2026-03-22 14:05:29] [Info] [file_src_0] [dispatch] process_fps=30.00
+[2026-03-22 14:05:29] [Info] [yolo26_pre_0] [handle] process_fps=29.85
+[2026-03-22 14:05:29] [Info] [yolo26_pre_0] backend=rga size=960x960 frame=8100
+[2026-03-22 14:05:29] [Info] [nanotrack_0] Frame 8100, state=SEARCHING, score=0.000
+[2026-03-22 14:05:29] [Info] [screen_des_0] [handle] process_fps=29.99
+[2026-03-22 14:05:29] [Info] [video_des_0] [handle] process_fps=29.62
+[2026-03-22 14:05:29] [Info] [yolo26_0] [handle] process_fps=30.30
+[2026-03-22 14:05:29] [Info] [osd_0] [handle] process_fps=30.42
+[2026-03-22 14:05:29] [Info] [file_src_0] current_fps=30.01 avg_fps=30.01 frames=3311
+[2026-03-22 14:05:30] [Info] [nanotrack_0] [handle] process_fps=30.91
+[2026-03-22 14:05:30] [Info] [file_src_0] [dispatch] process_fps=29.61
+[2026-03-22 14:05:30] [Info] [yolo26_pre_0] [handle] process_fps=30.21
+[2026-03-22 14:05:30] [Info] [osd_0] [handle] process_fps=30.97
+[2026-03-22 14:05:30] [Info] [screen_des_0] [handle] process_fps=29.80
+[2026-03-22 14:05:30] [Info] [video_des_0] [handle] process_fps=30.80
+[2026-03-22 14:05:30] [Info] [yolo26_0] [handle] process_fps=30.05
+[2026-03-22 14:05:30] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3341
+[2026-03-22 14:05:31] [Info] [nanotrack_0] [handle] process_fps=29.14
+[2026-03-22 14:05:31] [Info] [file_src_0] [dispatch] process_fps=30.01
+[2026-03-22 14:05:31] [Info] [yolo26_pre_0] [handle] process_fps=29.88
+[2026-03-22 14:05:31] [Info] [screen_des_0] [handle] process_fps=29.91
+[2026-03-22 14:05:31] [Info] [osd_0] [handle] process_fps=28.27
+[2026-03-22 14:05:31] [Info] [video_des_0] [handle] process_fps=28.74
+[2026-03-22 14:05:31] [Info] [yolo26_0] [handle] process_fps=29.41
+[2026-03-22 14:05:31] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3372
+[2026-03-22 14:05:32] [Info] [nanotrack_0] [handle] process_fps=29.97
+[2026-03-22 14:05:32] [Info] [file_src_0] [dispatch] process_fps=29.92
+[2026-03-22 14:05:32] [Info] [yolo26_pre_0] [handle] process_fps=29.92
+[2026-03-22 14:05:32] [Info] [screen_des_0] [handle] process_fps=30.66
+[2026-03-22 14:05:32] [Info] [osd_0] [handle] process_fps=30.98
+[2026-03-22 14:05:32] [Info] [video_des_0] [handle] process_fps=31.40
+[2026-03-22 14:05:32] [Info] [yolo26_0] [handle] process_fps=30.71
+[2026-03-22 14:05:32] [Info] [file_src_0] current_fps=30.00 avg_fps=30.01 frames=3402
+[2026-03-22 14:05:33] [Info] [nanotrack_0] [handle] process_fps=30.30
+[2026-03-22 14:05:33] [Info] [file_src_0] [dispatch] process_fps=29.89
+[2026-03-22 14:05:33] [Info] [yolo26_pre_0] [handle] process_fps=29.79
+[2026-03-22 14:05:33] [Info] [screen_des_0] [handle] process_fps=30.04
+[2026-03-22 14:05:33] [Info] [osd_0] [handle] process_fps=29.53
+[2026-03-22 14:05:33] [Info] [video_des_0] [handle] process_fps=29.62
+[2026-03-22 14:05:33] [Info] [yolo26_0] [handle] process_fps=29.56
+[2026-03-22 14:05:33] [Info] [file_src_0] current_fps=29.90 avg_fps=30.01 frames=3432
+[2026-03-22 14:05:34] [Info] [nanotrack_0] [handle] process_fps=29.64
+[2026-03-22 14:05:34] [Info] [file_src_0] [dispatch] process_fps=30.54
+[2026-03-22 14:05:34] [Info] [yolo26_pre_0] [handle] process_fps=30.45
+[2026-03-22 14:05:34] [Info] [osd_0] [handle] process_fps=31.00
+[2026-03-22 14:05:34] [Info] [video_des_0] [handle] process_fps=30.00
+[2026-03-22 14:05:34] [Info] [screen_des_0] [handle] process_fps=29.38
+[2026-03-22 14:05:34] [Info] [yolo26_0] [handle] process_fps=30.27
+[2026-03-22 14:05:34] [Info] [file_src_0] current_fps=30.10 avg_fps=30.01 frames=3463
+[2026-03-22 14:05:35] [Info] [nanotrack_0] [handle] process_fps=29.91
+[2026-03-22 14:05:35] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-22 14:05:35] [Info] [yolo26_pre_0] [handle] process_fps=29.62
+[2026-03-22 14:05:35] [Info] [osd_0] [handle] process_fps=29.88
+[2026-03-22 14:05:35] [Info] [video_des_0] [handle] process_fps=30.82
+[2026-03-22 14:05:35] [Info] [screen_des_0] [handle] process_fps=30.97
+[2026-03-22 14:05:35] [Info] [yolo26_0] [handle] process_fps=29.64
+[2026-03-22 14:05:35] [Info] [file_src_0] current_fps=29.87 avg_fps=30.01 frames=3493
+[2026-03-22 14:05:36] [Info] [nanotrack_0] [handle] process_fps=29.99
+[2026-03-22 14:05:36] [Info] [file_src_0] [dispatch] process_fps=29.52
+[2026-03-22 14:05:36] [Info] [yolo26_pre_0] [handle] process_fps=29.89
+[2026-03-22 14:05:36] [Info] [osd_0] [handle] process_fps=29.00
+[2026-03-22 14:05:36] [Info] [video_des_0] [handle] process_fps=29.85
+[2026-03-22 14:05:36] [Info] [screen_des_0] [handle] process_fps=29.47
+[2026-03-22 14:05:36] [Info] [file_src_0] current_fps=30.12 avg_fps=30.01 frames=3524
+[2026-03-22 14:05:37] [Info] [yolo26_0] [handle] process_fps=30.22
+[2026-03-22 14:05:37] [Info] [main] ESC detected from terminal, exiting...
+[2026-03-22 14:05:37] [Info] [file_src_0] [dispatch] process_fps=30.16
+[2026-03-22 14:05:37] [Info] [nanotrack_0] NanoTrack node destroyed
+[2026-03-22 14:05:37] [Info] [file_src_0] run done ok=0 frames=3542 avg_fps=30.01

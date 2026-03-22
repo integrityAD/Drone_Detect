@@ -1,0 +1,3 @@
+[2026-03-13 16:29:18] [Info] [main] file=./video/test.mp4 sdl_video_driver=auto sdl_render_driver=auto yolo26_cfg=assets/configs/yolo26.json nanotrack_cfg=assets/configs/nanotrack.json sink=autovideosink
+[2026-03-13 16:29:18] [Info] [file_src_0] file=./video/test.mp4 cycle=1 pace=1 decode_only=1 nv12_output=1
+[2026-03-13 16:29:18] [Warn] [] Failed to load config from assets/configs/nanotrack.json, using defaults

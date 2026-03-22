@@ -1,0 +1,13 @@
+{
+    "model_path": "./model/yolo26_mucis_960_rk3576.rknn",
+    "labels": ["uav"],
+    "alarm_labels": ["uav"],
+    "model_type": "YOLO26",
+    "input_width": 960,
+    "input_height": 960,
+    "conf_threshold": 0.5,
+    "nms_threshold": 0.45,
+    "infer_skip_frames": 1,
+    "preprocess_debug_log_interval": 300,
+    "npu_core": 1
+}

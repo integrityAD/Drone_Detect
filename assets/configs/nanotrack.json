@@ -1,0 +1,13 @@
+{
+    "backbone_path": "assets/models/nanotrack_backbone.rknn",
+    "backbone_search_path": "assets/models/nanotrack_backbone_search.rknn",
+    "head_path": "assets/models/nanotrack_head.rknn",
+    "labels": ["target"],
+    "npu_core": 2,
+    "preprocess_debug_log_interval": 300,
+    "target_class_id": -1,
+    "selection_conf_threshold": 0.5,
+    "exit_conf_threshold": 0.3,
+    "iou_threshold": 0.3,
+    "max_no_detection_frames": 30
+}
